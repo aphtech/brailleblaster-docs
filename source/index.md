@@ -182,6 +182,8 @@ the use of keyboard shortcuts.
 
 When creating a new document, go to File \> New or use the shortcut
 (Ctrl + N) to begin working in a new blank tab/page.
+If another document is already open, it stays open in its own tab. See
+{ref}`Working with Multiple Documents <working-with-multiple-documents>`.
 
 ##### Pasting Text
 
@@ -202,7 +204,9 @@ you create your document.
 
 If you want to open a file in BrailleBlaster or continue working on a
 file you have already created, go to File \> Open or use the keyboard
-shortcut (Ctrl + O) to open the file.  
+shortcut (Ctrl + O) to open the file. If another document is already
+open, the file opens in a new tab. See
+{ref}`Working with Multiple Documents <working-with-multiple-documents>`.  
 BrailleBlaster opens many different types of files. When you select Open
 in the File menu, a list of the recognized file types is displayed.
 
@@ -351,6 +355,78 @@ window and allows you to name your file.
 For more information about BRFs within BrailleBlaster, see
 \[\[#Previewing Your File as an Embossed Braille Document\|Previewing
 Your File as an Embossed Braille Document\]\].
+
+(working-with-multiple-documents)=
+#### Working with Multiple Documents
+
+You can have more than one document open in BrailleBlaster at the same
+time. Each open document has its own tab at the top of the main window,
+labeled with the document's file name. A new document that has not been
+saved yet is labeled "New Document." Up to 10 documents can be open at
+once.
+
+##### Opening More Than One Document
+
+To open another document while one is already open, use any of these:
+
+- **File \> New (Ctrl + N)** opens a new blank document.
+- **File \> Open (Ctrl + O)** opens a file you choose.
+- **File \> Recent Documents** opens a file you used recently.
+
+The document you open becomes the active document, and keyboard focus
+moves to its Print view. The documents that were already open stay open.
+
+**Note:** If the only open document is a blank new document that you
+have not changed, BrailleBlaster closes it when you open a file.
+
+##### Switching Between Documents
+
+The active document is the one that typing, pasting, saving, printing,
+embossing, and every other command act on. To make a different document
+active:
+
+- **Keyboard:** Press F6 to go to the next document (the tab to the
+  right). Press Shift + F6 to go to the previous document (the tab to the
+  left). Both wrap around: F6 on the last document goes to the first
+  document, and Shift + F6 on the first document goes to the last
+  document. With only one document open, F6 and Shift + F6 do nothing.
+- **Menu:** Go to Window \> Next Document or Window \> Previous
+  Document.
+- **Mouse:** Click the document's tab.
+
+After you switch, keyboard focus goes to the same view you were using in
+the document you left: Print, Braille, or Style. If that view is not
+shown, focus goes to the Print view. Screen readers announce the view
+that receives focus in the newly active document.
+
+F6 and Shift + F6 work from the Print view, the Braille view, and the
+Style view. They do not work while a dialog is open, such as the Book
+Tree. Close the dialog first.
+
+##### Closing One Document
+
+To close only the active document, go to File \> Close or press
+Ctrl + W. You can also click the close button (X) on a document's tab to
+close that document. The other documents stay open.
+
+If the document has unsaved changes, BrailleBlaster asks whether you
+want to save them before it closes the document.
+
+After a document closes, the document in the next tab to the right
+becomes active. If you closed the last tab, the document to its left
+becomes active. If you close the only open document, BrailleBlaster
+opens a new blank document.
+
+##### Saving and Quitting with Several Documents Open
+
+Each document is saved on its own. File \> Save (Ctrl + S) and File \>
+Save As (Ctrl + Shift + S) save only the active document, so switch to
+each document you want to save.
+
+When you quit BrailleBlaster (File \> Exit or Alt + F4), it closes the
+open documents one at a time. For each document with unsaved changes,
+BrailleBlaster asks whether you want to save it. If you choose Cancel,
+BrailleBlaster stops quitting and the remaining documents stay open.
 
 #### Navigating Files
 
@@ -3582,6 +3658,8 @@ Within the Miscellaneous Styles are several options for Boxes.
 | CTRL + Up | Go to the Previous Element |
 | Page Up | Next Page |
 | Page Down | Previous Page |
+| F6 | Go to the next open document |
+| SHIFT + F6 | Go to the previous open document |
 | TYPEFORMS |  |
 | CTRL + B | Bold |
 | CTRL + I | Italic |
