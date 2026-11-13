@@ -3135,3 +3135,6 @@ different options and some recommended values for some embosser models.
 | BrailleBox V5 | \r\n        | \f          | \x1a   |
 | BrailleBox V4 | \r\n        | \f          | \x1a   |
 | Fanfold V5    | \r\n        | \f          | \x1a   |
+
+```{include} command_line.md
+```
