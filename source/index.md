@@ -3059,7 +3059,7 @@ embosser.
 ### Tweak Advanced Embosser Options
 
 If generic text embosser support has not resolved your embossing issue,
-then it is possible to adjust how generic text embossing support works  
+then it is possible to adjust how generic text embossing support works
 by altering the advanced embosser options. The values to be used depend
 upon the embosser being used. Below is some information about the
 different options and some recommended values for some embosser models.
