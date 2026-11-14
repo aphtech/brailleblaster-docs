@@ -5,7 +5,7 @@ the command line you can:
 
 - Open BrailleBlaster with a file already loaded.
 - Convert a document to BRF, PEF, or eBraille without using the menus.
-- Choose which Braille translation (Braille profile) to use for a
+- Choose which braille translation (braille profile) to use for a
   conversion.
 - Display the BrailleBlaster version or a summary of the available
   commands.
@@ -51,7 +51,7 @@ brailleblaster-cli export ebraille [--braille-profile <profile>] <input-file> <o
 | `export brf`                  | Converts a document to a Braille Ready File (BRF).                    |
 | `export pef`                  | Converts a document to a Portable Embosser Format file (PEF).         |
 | `export ebraille`             | Converts a document to an eBraille file.                              |
-| `--braille-profile <profile>` | Sets the Braille translation for an export. See Braille Profiles below. |
+| `--braille-profile <profile>` | Sets the braille translation for an export. See Braille Profiles below. |
 
 Command names and option names must be typed in lowercase.
 
@@ -111,7 +111,7 @@ choose whether to continue without opening the file.
 
 ### Converting Files
 
-The `export` command converts a document to Braille and saves the
+The `export` command converts a document to braille and saves the
 result without opening the BrailleBlaster window for editing. Type
 `export`, then the format (`brf`, `pef`, or `ebraille`), then the file
 to convert, then the name of the file to create.
@@ -131,7 +131,7 @@ an error and a list of the formats.
 The document is translated and formatted exactly as it would be if you
 opened it in BrailleBlaster, using:
 
-- the Braille translation saved in the document, or your default
+- the braille translation saved in the document, or your default
   translation if the document has none (unless you use
   `--braille-profile`); and
 - the page settings saved in the document, or your default page
@@ -189,7 +189,7 @@ brailleblaster-cli export ebraille novel.epub novel.ebrl
 
 ### Braille Profiles
 
-By default, an export uses the Braille translation saved in the
+By default, an export uses the braille translation saved in the
 document, or your default translation from Settings \> Translation
 Settings. To choose a different translation for one conversion, add
 `--braille-profile` followed by a profile name:
@@ -252,7 +252,7 @@ Scripts can check the exit code to find out whether a command worked:
 | Exit code | Meaning                                                                                   |
 |-----------|-------------------------------------------------------------------------------------------|
 | `0`       | Success.                                                                                  |
-| `1`       | The file could not be opened or converted, or the Braille profile was not found.         |
+| `1`       | The file could not be opened or converted, or the braille profile was not found.         |
 | `2`       | The command was typed incorrectly, such as a missing file name or an unknown option.     |
 
 When a command is typed incorrectly, BrailleBlaster prints what was
