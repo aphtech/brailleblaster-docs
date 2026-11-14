@@ -269,7 +269,7 @@ a BRF. You can also save your file in the Portable Embosser Format
 changes before saving as BRF or PEF. You can download BrailleZephyr (a
 free and simple BRF editor) to edit BRFs.
 
-To save a BRF or PEF, go to File \> Save BRF/PEF. Selecting this option
+To save a BRF or PEF, go to File \> Export \> Save BRF/PEF. Selecting this option
 saves your entire document as a single BRF or PEF. It opens the Save
 window and allows you to name your file.
 
