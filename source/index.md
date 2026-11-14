@@ -997,7 +997,7 @@ To edit a line number:
 
 1.  Click on the text that contains the line number you want to edit.
 2.  Select Edit Line Number from the Line Number Tools toolbar OR use
-    the keyboard shortcut (Ctrl + Shift +F2). This action opens a window
+    the keyboard shortcut (Ctrl + Shift + F2). This action opens a window
     for editing the line number.
 3.  Type the new number in the text field, or delete it to remove the
     line number completely.
@@ -1734,10 +1734,10 @@ To add a blank page:
 3.  Click on the New Pages Before or New Pages After style option.
 
 If you chose New Pages Before, the highlighted element will move to a
-new page. You can then press Ctrl+Enter before the element to add a
+new page. You can then press Ctrl + Enter before the element to add a
 blank page.  
 If you chose New Pages After, the text after the highlighted element
-will move to a new page. You can then press Ctrl+Enter after the element
+will move to a new page. You can then press Ctrl + Enter after the element
 to add a blank page.
 
 ### Working with Page Numbers
@@ -2005,7 +2005,7 @@ Emphasis menu.
 - Bold (Ctrl + B): Adds Bold to a symbol, word, or passage.
 - Italics (Ctrl + I): Adds Italics to a symbol, word, or passage.
 - Underline (Ctrl + U): Adds an Underline to a symbol, word, or passage.
-- Script (Alt + Shift + S): Adds Script indicators to a symbol, word, or
+- Script (Shift + Alt + S): Adds Script indicators to a symbol, word, or
   passage that mimic handwriting in print. The selected text appears
   light pink in the print view.
 - Transcriber Note Symbols: Although Transcriber’s Note (TN) indicators
@@ -2958,74 +2958,74 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Key Combination | Description |
 |----|----|
 | FILE OPERATIONS |  |
-| CTRL + N | Create a new document |
-| CTRL + O | Open a document |
-| CTRL + W | Close a document |
-| ALT + F4 | Quit BrailleBlaster |
-| CTRL + S | Save the document |
-| CTRL+SHIFT+S | Save the document in a custom location |
-| CTRL + P | Print a document |
-| CTRL + E | Emboss a document |
-| ALT + HOME | Open the Braille Preview |
-| SHIFT + F10 | Open the context menu (same action as when you right click) |
+| Ctrl + N | Create a new document |
+| Ctrl + O | Open a document |
+| Ctrl + W | Close a document |
+| Alt + F4 | Quit BrailleBlaster |
+| Ctrl + S | Save the document |
+| Ctrl + Shift + S | Save the document in a custom location |
+| Ctrl + P | Print a document |
+| Ctrl + E | Emboss a document |
+| Alt + Home | Open the Braille Preview |
+| Shift + F10 | Open the context menu (same action as when you right click) |
 | CTRL + + | Increase font size 1 point |
 | CTRL + - | Decrease font size 1 point |
 | EDITING |  |
-| CTRL + Z | Undo the last action |
-| CTRL + Y | Redo the last action |
-| CTRL + X | Cut the selected text |
-| CTRL + C | Copy the selected text |
-| CTRL + V | Paste copied text |
-| CTRL + F | Open the Find and Replace window |
+| Ctrl + Z | Undo the last action |
+| Ctrl + Y | Redo the last action |
+| Ctrl + X | Cut the selected text |
+| Ctrl + C | Copy the selected text |
+| Ctrl + V | Paste copied text |
+| Ctrl + F | Open the Find and Replace window |
 | F3 | Repeat the last search |
-| SHIFT + ENTER | Insert Line Break |
-| CTRL + ENTER | Insert Page Break |
-| CTRL + 5 | Convert text to Print Page Number |
+| Shift + Enter | Insert Line Break |
+| Ctrl + Enter | Insert Page Break |
+| Ctrl + 5 | Convert text to Print Page Number |
 | F7 | Spell check |
-| CTRL + SPACE | Insert non-breaking space (represented as a white rectangle with a black outline in the print view) |
-| CTRL + R | Repeat last style applied |
-| CTRL + T | Correct Braille translation |
-| ALT + X | Six-Key Mode |
-| CTRL + M | Math Translation Toggle |
-| CTRL + D | Direct Translation |
-| CTRL + SHIFT + T | Uncontracted Translation |
-| CTRL + F2 | Wrap Prose |
-| CTRL + SHIFT + F2 | Edit Line Number |
+| Ctrl + Space | Insert non-breaking space (represented as a white rectangle with a black outline in the print view) |
+| Ctrl + R | Repeat last style applied |
+| Ctrl + T | Correct Braille translation |
+| Alt + X | Six-Key Mode |
+| Ctrl + M | Math Translation Toggle |
+| Ctrl + D | Direct Translation |
+| Ctrl + Shift + T | Uncontracted Translation |
+| Ctrl + F2 | Wrap Prose |
+| Ctrl + Shift + F2 | Edit Line Number |
 | NAVIGATION |  |
-| ALT + P | Toggle Print View |
-| CTRL + G | Open the Go To Page window |
-| CTRL + HOME | Go to the beginning of the current document |
-| CTRL + END | Go to the end of the current document |
-| ALT + END | Open the Book Tree |
-| CTRL + Down | Go to the Next Element |
-| CTRL + Up | Go to the Previous Element |
+| Alt + P | Toggle Print View |
+| Ctrl + G | Open the Go To Page window |
+| Ctrl + Home | Go to the beginning of the current document |
+| Ctrl + End | Go to the end of the current document |
+| Alt + End | Open the Book Tree |
+| Ctrl + Down | Go to the Next Element |
+| Ctrl + Up | Go to the Previous Element |
 | Page Up | Previous Page |
 | Page Down | Next Page |
 | F6 | Go to the next open document |
-| SHIFT + F6 | Go to the previous open document |
+| Shift + F6 | Go to the previous open document |
 | TYPEFORMS |  |
-| CTRL + B | Bold |
-| CTRL + I | Italic |
-| CTRL + U | Underline |
-| ALT + SHIFT + S | Script |
-| SHIFT + ALT + 1 | Transcriber-Defined Typeform 1 |
-| SHIFT + ALT + 2 | Transcriber-Defined Typeform 2 |
-| SHIFT + ALT + 3 | Transcriber-Defined Typeform 3 |
-| SHIFT + ALT + 4 | Transcriber-Defined Typeform 4 |
-| SHIFT + ALT + 5 | Transcriber-Defined Typeform 5 |
+| Ctrl + B | Bold |
+| Ctrl + I | Italic |
+| Ctrl + U | Underline |
+| Shift + Alt + S | Script |
+| Shift + Alt + 1 | Transcriber-Defined Typeform 1 |
+| Shift + Alt + 2 | Transcriber-Defined Typeform 2 |
+| Shift + Alt + 3 | Transcriber-Defined Typeform 3 |
+| Shift + Alt + 4 | Transcriber-Defined Typeform 4 |
+| Shift + Alt + 5 | Transcriber-Defined Typeform 5 |
 | LOADOUTS |  |
-| CTRL + SHIFT + M | Set Miscellaneous style loadout |
-| CTRL + SHIFT + B | Set Basic style loadout |
-| CTRL + SHIFT + C | Set Caption style loadout |
-| CTRL + SHIFT + H | Set Heading style loadout |
-| CTRL + SHIFT + L | Set Lists style loadout |
-| CTRL + SHIFT + P | Set Poetry style loadout |
-| CTRL + SHIFT + A | Set Plays style loadout |
-| CTRL + SHIFT + G | Set Glossary style loadout |
-| CTRL + SHIFT + E | Set Exercise Material style loadout |
-| CTRL + SHIFT + I | Set Index style loadout |
-| CTRL + SHIFT + U | Set Numeric style loadout |
-| CTRL + SHIFT + N | Set Notes style loadout |
+| Ctrl + Shift + M | Set Miscellaneous style loadout |
+| Ctrl + Shift + B | Set Basic style loadout |
+| Ctrl + Shift + C | Set Caption style loadout |
+| Ctrl + Shift + H | Set Heading style loadout |
+| Ctrl + Shift + L | Set Lists style loadout |
+| Ctrl + Shift + P | Set Poetry style loadout |
+| Ctrl + Shift + A | Set Plays style loadout |
+| Ctrl + Shift + G | Set Glossary style loadout |
+| Ctrl + Shift + E | Set Exercise Material style loadout |
+| Ctrl + Shift + I | Set Index style loadout |
+| Ctrl + Shift + U | Set Numeric style loadout |
+| Ctrl + Shift + N | Set Notes style loadout |
 | ALT + NUMBER 1-8 | Apply the style level corresponding to that number for the current loadout |
 | MISCELLANEOUS |  |
 | F1 | Open BrailleBlaster User Guide |
