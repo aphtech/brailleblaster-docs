@@ -3042,7 +3042,7 @@ selected in the bottom text box.
 
 <li>
 
-Select Done to return to the Find and Replace window.
+Select Close Formatting to return to the Find and Replace window.
 
 <p>
 
@@ -3055,7 +3055,7 @@ with.
 
 <li>
 
-When finished, click Close to exit the Find/Replace window.
+When finished, click Close to exit the Find and Replace window.
 
 </li>
 
@@ -3289,10 +3289,10 @@ changes again.
 One of the most important things to do if an exception happens is to
 report it with the Exception Reporting Service. Please help improve
 BrailleBlaster for other users by taking advantage of this feature. When
-an exception pop-up appears, send the exception to APH with the Tell APH
-About This Error So They Can Fix It button, or click OK to close the
-exception. We encourage you to report these exceptions rather than
-dismiss them so BrailleBlaster continues to improve.
+an exception pop-up appears, send the exception to APH with the Send Report
+button, or click Don’t Send Report to close the exception. We encourage
+you to report these exceptions rather than dismiss them so
+BrailleBlaster continues to improve.
 
 View Log and Reset BB are both tools that can be found in the Help menu
 to report other potential BrailleBlaster errors. View Log provides the
