@@ -42,15 +42,15 @@ brailleblaster-cli export pef      [--braille-profile <profile>] <input-file> <o
 brailleblaster-cli export ebraille [--braille-profile <profile>] <input-file> <output-file>
 ```
 
-| Command or option             | What it does                                                          |
-|-------------------------------|-----------------------------------------------------------------------|
-| *(no command)*                | Starts BrailleBlaster normally.                                       |
-| `<input-file>`                | With no command, opens this file when BrailleBlaster starts.          |
-| `-h`, `--help`                | Shows help for the command it follows, then exits.                    |
-| `-v`, `--version`             | Shows the BrailleBlaster version, then exits.                         |
-| `export brf`                  | Converts a document to a Braille Ready File (BRF).                    |
-| `export pef`                  | Converts a document to a Portable Embosser Format file (PEF).         |
-| `export ebraille`             | Converts a document to an eBraille file.                              |
+| Command or option             | What it does                                                            |
+|-------------------------------|-------------------------------------------------------------------------|
+| *(no command)*                | Starts BrailleBlaster normally.                                         |
+| `<input-file>`                | With no command, opens this file when BrailleBlaster starts.            |
+| `-h`, `--help`                | Shows help for the command it follows, then exits.                      |
+| `-v`, `--version`             | Shows the BrailleBlaster version, then exits.                           |
+| `export brf`                  | Converts a document to a Braille Ready File (BRF).                      |
+| `export pef`                  | Converts a document to a Portable Embosser Format file (PEF).           |
+| `export ebraille`             | Converts a document to an eBraille file.                                |
 | `--braille-profile <profile>` | Sets the braille translation for an export. See Braille Profiles below. |
 
 Command names and option names must be typed in lowercase.
@@ -215,17 +215,17 @@ The profile you choose:
 The following profiles are included with BrailleBlaster. Type the name
 exactly as shown, in capital letters.
 
-| Profile name                    | Translation                       |
-|---------------------------------|-----------------------------------|
-| `UEB`                           | UEB (contracted)                  |
-| `UEB-UNCONTRACTED`              | UEB Uncontracted                  |
-| `UEB-PLUS-NEMETH`               | UEB with Nemeth                   |
-| `UEB-UNCONTRACTED-PLUS-NEMETH`  | UEB Uncontracted with Nemeth      |
-| `EBAE`                          | EBAE (contracted)                 |
-| `EBAE-UNCONTRACTED`             | EBAE Uncontracted                 |
-| `SPANISH-US`                    | Spanish US (uncontracted)         |
-| `SPANISH-US-CONTRACTED`         | Spanish US contracted             |
-| `CHEROKEE-PLUS-NEMETH`          | Cherokee Plus Nemeth              |
+| Profile name                   | Translation                  |
+|--------------------------------|------------------------------|
+| `UEB`                          | UEB (contracted)             |
+| `UEB-UNCONTRACTED`             | UEB Uncontracted             |
+| `UEB-PLUS-NEMETH`              | UEB with Nemeth              |
+| `UEB-UNCONTRACTED-PLUS-NEMETH` | UEB Uncontracted with Nemeth |
+| `EBAE`                         | EBAE (contracted)            |
+| `EBAE-UNCONTRACTED`            | EBAE Uncontracted            |
+| `SPANISH-US`                   | Spanish US (uncontracted)    |
+| `SPANISH-US-CONTRACTED`        | Spanish US contracted        |
+| `CHEROKEE-PLUS-NEMETH`         | Cherokee Plus Nemeth         |
 
 If the profile name is not recognized, nothing is converted and this
 message is shown:
@@ -239,21 +239,21 @@ No Braille profile of 'UEB-CONTRACTED' exists.
 When a conversion succeeds, nothing is printed and the output file is
 created. When it fails, a short message is printed:
 
-| Message                                           | Meaning                                                      |
-|---------------------------------------------------|--------------------------------------------------------------|
-| `Unable to open file`                             | The input file could not be opened.                          |
-| `There was a problem converting your file to BRF` | The BRF could not be created.                                |
-| `Unable to convert to PEF`                        | The PEF could not be created.                                |
-| `Unable to convert file`                          | The eBraille file could not be created.                      |
-| `No Braille profile of '<name>' exists.`          | The name given to `--braille-profile` is not a known profile.|
+| Message                                           | Meaning                                                       |
+|---------------------------------------------------|---------------------------------------------------------------|
+| `Unable to open file`                             | The input file could not be opened.                           |
+| `There was a problem converting your file to BRF` | The BRF could not be created.                                 |
+| `Unable to convert to PEF`                        | The PEF could not be created.                                 |
+| `Unable to convert file`                          | The eBraille file could not be created.                       |
+| `No Braille profile of '<name>' exists.`          | The name given to `--braille-profile` is not a known profile. |
 
 Scripts can check the exit code to find out whether a command worked:
 
-| Exit code | Meaning                                                                                   |
-|-----------|-------------------------------------------------------------------------------------------|
-| `0`       | Success.                                                                                  |
-| `1`       | The file could not be opened or converted, or the braille profile was not found.         |
-| `2`       | The command was typed incorrectly, such as a missing file name or an unknown option.     |
+| Exit code | Meaning                                                                              |
+|-----------|--------------------------------------------------------------------------------------|
+| `0`       | Success.                                                                             |
+| `1`       | The file could not be opened or converted, or the braille profile was not found.     |
+| `2`       | The command was typed incorrectly, such as a missing file name or an unknown option. |
 
 When a command is typed incorrectly, BrailleBlaster prints what was
 wrong followed by the help for that command.
