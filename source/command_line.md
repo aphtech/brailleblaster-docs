@@ -146,8 +146,7 @@ never saved or modified.
 brailleblaster-cli export brf <input-file> <output-file>
 ```
 
-Creates a Braille Ready File, the same as File \> Save As with the BRF
-file type.
+Creates a Braille Ready File, the same as File \> Export \> Save BRF/PEF.
 
 Example:
 
