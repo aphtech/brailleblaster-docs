@@ -2882,7 +2882,10 @@ To insert the Note Separation line:
     beginning of the footnote, the Note Separation Line appears after
     the footnote.
 2.  Go to Insert \> Note Separation Line.
-3.  The Note Separation Line appears as the ASCII in the print view.
+3.  The Note Separation Line appears in the print view as the ASCII
+    characters `"333333` (a quotation mark followed by six 3s). It is
+    inserted as Direct translation, so it is highlighted the same way as
+    other Direct text.
 
 Incidental notes, with and without a heading, can also be used for cross
 references as they have the same margins (BF 2016 Section 9.6).
