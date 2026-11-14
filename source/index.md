@@ -2917,7 +2917,7 @@ while Verse appears like poetry in print (BF 2016 Section 13).
 | Prose Play 1-3 | The first paragraph by a speaker in a prose play | 1-3 | None |
 | Prose Play 5-3 | Additional paragraphs immediately following the first by the same speaker in a prose play | 5-3 | None |
 | Stage Directions 7-7 | The first paragraph of stage directions in a prose or verse play | 7-7 | None |
-| Stage Directions 9-7 | Additional paragraphs immediately following the first paragraph of stage directions in a prose or verse play | 7-9 | None |
+| Stage Directions 9-7 | Additional paragraphs immediately following the first paragraph of stage directions in a prose or verse play | 9-7 | None |
 | Verse Play 1-5 | The first line by a speaker in a verse play | 1-5 | None |
 | Verse Play 3-5 | Additional lines immediately following the first by the same speaker in a verse play | 3-5 | None |
 
