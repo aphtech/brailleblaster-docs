@@ -478,7 +478,7 @@ for no running head, as it is not needed for all transcriptions.
 **Note:** Before entering the Running Head, you should confirm that the
 running head length fits at the top of the page and works for all print
 page numbers as required by [Braille Formats,
-2016](http://www.brailleauthority.org/formats/formats2016.html).
+2016](https://www.brailleauthority.org/formats/formats2016.html).
 
 ### Printing and Embossing
 
@@ -714,7 +714,7 @@ needs.
   selected translation table, just without contractions.
 
 - Math Translation is used when you need to create linear math. For
-  this BrailleBlaster uses [ASCII Math](http://asciimath.org/).
+  this BrailleBlaster uses [ASCII Math](https://asciimath.org/).
 
 Note: The keyboard shortcuts for creating Emphasis and making
 Translation changes are the same in the Table Editor as they are in the
@@ -731,7 +731,7 @@ BrailleBlaster can automatically create many types of tables, which can
 be selected from the drop-down menu labeled Table type in the lower left
 corner. These are arranged to match the formatting of tables outlined in
 [Braille Formats
-2016](http://www.brailleauthority.org/formats/formats2016.html).
+2016](https://www.brailleauthority.org/formats/formats2016.html).
 
 ##### Make a Simple Table
 
@@ -1014,7 +1014,7 @@ Line Number window automatically closes.
 ### Making Math
 
 BrailleBlaster uses ASCII Math to create mathematical equations. If you
-are unfamiliar with ASCII Math, you can visit http://www.asciimath.org
+are unfamiliar with ASCII Math, you can visit [asciimath.org](https://asciimath.org/)
 for a better understanding of how it works.
 
 Check out our [Basic Math with BrailleBlaster
@@ -1494,7 +1494,7 @@ and off. See {ref}`Toggle Views <toggle-views>` for details.
 
 BrailleBlaster’s formatting is contextual, and the Styles conform to the
 rules laid out in [Braille Formats
-2016](http://www.brailleauthority.org/formats/formats2016.html). How
+2016](https://www.brailleauthority.org/formats/formats2016.html). How
 each style functions in BrailleBlaster is detailed in the {ref}`Style Appendix <appendix-a-formatting-styles>`.
 
 To apply a style:
@@ -1846,7 +1846,7 @@ To change a print page indicator:
 
 **Note:** The options for Runover Page Numbers are based on rules for
 print page numbers found in [Braille Formats, 2016 Section
-1.11](http://www.brailleauthority.org/formats/formats2016.html).
+1.11](https://www.brailleauthority.org/formats/formats2016.html).
 
 6.  After you have selected the Runover Page Number option that is
     appropriate for your document, select Ok to save your changes or Cancel
@@ -1993,7 +1993,7 @@ common forms of print emphasis to those unique to braille. Each type of
 emphasis is explained in Section 9 of the Rules of Unified English
 Braille, and when to use or ignore font attributes is detailed in
 [Braille Formats, 2016, Section 5:
-Typeforms](http://www.brailleauthority.org/formats/formats2016.html).
+Typeforms](https://www.brailleauthority.org/formats/formats2016.html).
 
 #### Adding Emphasis
 
@@ -2079,7 +2079,7 @@ require it after using this tool.
 
 Print often adds emphasis to the entries in indexes and glossaries, but
 [Braille Formats,
-2016](http://www.brailleauthority.org/formats/formats2016.html) says to
+2016](https://www.brailleauthority.org/formats/formats2016.html) says to
 ignore such font attributes unless they are needed for distinction, such
 as foreign words or book titles. BrailleBlaster allows you to remove the
 emphasis from all of the entry words in those sections designated as a
@@ -2664,7 +2664,7 @@ toolbar.
 There are many Style options BrailleBlaster supports that are accessed
 from the buttons on the toolbar or from the Styles menu. Refer to
 [Braille Formats,
-2016](http://www.brailleauthority.org/formats/formats2016.html) for
+2016](https://www.brailleauthority.org/formats/formats2016.html) for
 further instruction on when to use each style.
 
 Margins are presented as a hyphenated number with the indent listed
@@ -2713,7 +2713,7 @@ ranging from 1 to 11.
 
 These styles follow the hierarchy of headings according to [Braille
 Formats,
-2016](http://www.brailleauthority.org/formats/formats2016.html). For
+2016](https://www.brailleauthority.org/formats/formats2016.html). For
 details on inserting a Running Head, see {ref}`Setting a Running Head <setting-a-running-head>`.
 
 ![heading styles menu](headingbuttondropdown.jpg "heading styles menu")
@@ -2758,7 +2758,7 @@ After the number there is a letter indicating the separate margins in
 each level. For example, an exercise that is only an open-ended question
 has one level, while a question with answer choices has two levels. See
 [Braille Formats, 2016 Section
-10](http://www.brailleauthority.org/formats/formats2016.html) for more
+10](https://www.brailleauthority.org/formats/formats2016.html) for more
 information.
 
 ![exercise material styles menu](styleexercisemenu.jpg "exercise material styles menu")
