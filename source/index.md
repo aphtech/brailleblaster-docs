@@ -1569,9 +1569,9 @@ add various style rules to the text.
 
 ##### Setting Your Own Margin
 
-There are times when you have text that doesn’t conform to
+There are times when you have text that does not conform to
 BrailleBlaster’s existing style options. There are many oddities when
-formatting braille and they can’t all be covered by a predetermined
+formatting braille and they cannot all be covered by a predetermined
 style. For these situations, you can use Set Cell Position, which allows
 you to set the indentation for the line of text at the cursor’s
 position.
@@ -1594,7 +1594,7 @@ only applied to one line at a time.
 
 Hitting Enter moves the text down to the next line, but it treats it
 as a new element, like a new paragraph in Body Text or a new item in a
-List. When you don’t want a new element, but need text to stay together,
+List. When you do not want a new element, but need text to stay together,
 you can insert a Line Break. This inserts a break at the location of the
 cursor, dropping all text following the cursor down to the next braille
 line.
@@ -1701,7 +1701,7 @@ on within interpoint documents. This is useful when you have graphics or
 material that needs to appear on facing pages, such as tables or
 question and answer choices. When formatting decisions cause an element
 to move, the selected material continues to appear on the type of page
-selected. If the page side isn’t significant, and you just need a blank
+selected. If the page side is not significant, and you just need a blank
 page added, see {ref}`Adding Blank Pages <adding-blank-pages>`.
 
 To create facing pages:
@@ -2116,7 +2116,7 @@ the six dots of a braille cell.
 | K      | 5          |
 | L      | 6          |
 
-**Note:** If you find this feature doesn’t work for you, it is most
+**Note:** If you find this feature does not work for you, it is most
 likely your keyboard. Not all keyboards allow more than one letter to be
 pressed at a time.
 
@@ -2133,7 +2133,7 @@ To use Six Key Mode:
 
 #### Changing the Text Translation
 
-Even after you’ve designated your translation settings, you can change
+Even after you have designated your translation settings, you can change
 how part of the text is translated, ranging from a word to multiple
 pages. Change Translation offers two translation options for a selection
 of text: Uncontracted and Direct.
@@ -2526,7 +2526,7 @@ to View \> Toggle Views \> Breadcrumbs.
 **Close** (Ctrl + W): Closes the current document, but BrailleBlaster
 (and any other documents) remains open. Clicking the X in the tab above
 the print view where the file name appears (or New Document if you
-haven’t saved it with a new name yet) has the same result—closing only
+have not saved it with a new name yet) has the same result—closing only
 that document.
 
 **Container:** BrailleBlaster automatically views some styles as being
