@@ -592,7 +592,7 @@ users to print the braille view for quick review.
 
 1.  Go to File \> Print or use the keyboard shortcut (Ctrl + P) to open
     the Print window.
-2.  Under Select Printer any printer connected to your computer should
+2.  Under Select Printer, any printer connected to your computer should
     automatically be listed. However, if your printer does not show up,
     use the Find Printer button.
 
@@ -770,9 +770,9 @@ advanced options.
 
 For the options which accept byte string values, you should enter text
 representing the bytes to be sent to the embosser for that option. For
-most ASCII characters you can just type the character itself. However
-for characters which may not be easy to type there are a few escape
-sequences which are given in the below list.
+most ASCII characters you can just type the character itself. However,
+for characters which may not be easy to type, there are a few escape
+sequences which are given in the following list.
 
 - \\ to enter a backslash.
 - \r to enter carriage return
@@ -780,7 +780,7 @@ sequences which are given in the below list.
 - \t to enter tab.
 - \f to enter form feed.
 - \x followed by two hexadecimal characters to enter any byte. For
-  example to enter the byte with hexadecimal value 1B (sometimes known
+  example, to enter the byte with hexadecimal value 1B (sometimes known
   as escape) you would enter \x1b into the option.
 
 #### Embossing a Document ![Emboss icon](embossicon.PNG "Emboss icon")
@@ -1094,7 +1094,7 @@ that precedes the table, informing the reader of the Stairstep format.
 The text defaults to “Table changes as follows:” but may be edited as
 needed.
 
-1-1, 3-3, 5-5, etc: These next fields proceed in the standard Stairstep
+1-1, 3-3, 5-5, etc.: These next fields proceed in the standard Stairstep
 format. Each of these fields can be edited as needed.
 
 {{html
@@ -1304,7 +1304,7 @@ not require LaTeX software to be installed on the system.
 In some cases there may be packages or specific LaTeX notation not
 supported by BrailleBlaster. If you encounter this, we suggest that you
 convert the document to HTML using another application, and then open
-the HTML file in BrailleBlaster. TeX4ht, is an example of a
+the HTML file in BrailleBlaster. TeX4ht is an example of a
 LaTeX-to-HTML conversion tool. It integrates with the standard LaTeX
 compiler, thus offering very good LaTeX support.
 
@@ -1375,8 +1375,8 @@ described:
 1.  Highlight the text you want to be a numeric series.
 2.  Go to Math \> Numeric Series.
 
-This action places dot 5’s where the spaces previously were. If there
-are two spaces, there are two Dot 5’s.
+This action places dot 5s where the spaces previously were. If there
+are two spaces, there are two dot 5s.
 
 ##### Get Math Help
 
@@ -1503,7 +1503,7 @@ on.
 **Row:** Allows you to customize the rows needed for your Spatial Math
 with three buttons:
 
-Previous: Allows you to move to the previous number in the list
+Previous: Allows you to move to the previous number in the list.
 
 Next: Allows you to add more rows or move to the next row number in the
 list.
@@ -1513,7 +1513,7 @@ Delete: Removes a row from list.
 **Column:** Allows you to customize the columns needed for your Spatial
 Math with three buttons:
 
-Previous: Allows you to move to the previous number in the list
+Previous: Allows you to move to the previous number in the list.
 
 Next: Allows you to add more columns or move to the next column number
 in the list.
@@ -1658,7 +1658,7 @@ the settings to ensure the best translation.
   how you set up your document in \[\[#Adjusting Page Properties and
   Margins\|Page Properties\]\]. You have two overflow options:
   - Block and Blank Line: Makes each cell of the Matrix into a block
-    with the overflow of text appearing vertically in the block
+    with the overflow of text appearing vertically in the block.
   - Indent Columns: Formats each of the Matrix columns into a block and
     indents each column by two braille cells.
 
@@ -1703,8 +1703,8 @@ review the settings to ensure the best translation.
 
 - Solution: Allows you to enter the solution for the equation to your
   template.
-  - False: No solution is shown
-  - True: You can enter the solution, which is shown
+  - False: No solution is shown.
+  - True: You can enter the solution, which is shown.
 
 #### Making Grids with Regular Text
 
@@ -2024,13 +2024,13 @@ To remove text from lines with page numbers:
 1.  Go to Styles \> Options \> Skip Number Lines.
 2.  Choose one of the following options:
     - Top: Prevents the element from appearing on the top line of the
-      braille page
+      braille page.
     - Bottom: Prevents the element from appearing on the bottom line of
-      the braille page
+      the braille page.
     - Both: Causes the element to skip both the top and bottom lines of
-      the braille page
+      the braille page.
     - None: Removes other Skip Number Line options if they are no longer
-      needed
+      needed.
 
 Once the style has been selected, it is immediately applied.
 
@@ -2246,7 +2246,7 @@ Enter the appropriate changes into one or both of the textbox fields.
 fields to fill in:
 
 Continuation Letter: You can use this textbox to change the Continuation
-Letter from what is shown (i.e., b) to whatever letter is needed (i.e.,
+Letter from what is shown (e.g., b) to whatever letter is needed (e.g.,
 c). All page number runovers that follow automatically update
 accordingly. This is useful if your agency has special requirements for
 numbering blank pages.
@@ -2605,7 +2605,7 @@ not allow it otherwise.
 Correct Braille Translation allows you to submit translation corrections
 for the program LibLouis. This ensures quick and easy recognition of
 undefined print characters. The most common corrections are for Unicode
-characters (i.e., Unicode: U + 25B6 for a black right-pointing
+characters (e.g., Unicode: U + 25B6 for a black right-pointing
 triangle), proper nouns, and non-English words, though you may find a
 translation mistake on occasion.  
 When you encounter an undefined Unicode character in the translation,
@@ -3159,7 +3159,7 @@ To navigate using the Book Tree:
 ## Glossary
 
 **ASCII:** Stands for the American Standard Code for Information
-Interchange but it is simplest to think of it as the print symbols that
+Interchange, but it is simplest to think of it as the print symbols that
 can be created by a keyboard.
 
 **Book Tree:** The Book Tree is similar to a table of contents, showing
@@ -3607,7 +3607,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Box | Selected text appears within a top and bottom box line | Before the top box line & After the bottom box line |
 | Color Box | Selected text appears within a top and bottom box line, and the color you type in the pop-up appears within transcriber’s notes on the top line | Before the top box line & After the bottom box line |
 | Full Box | Selected text appears within a top and bottom full box line (the exterior borders for a set of nested boxes) | Before the top box line & After the bottom box line |
-| Full Color Box | Selected text appears within a top and bottom full box line (the exterior borders for a set of nested boxes), and the color you type in the pop up window appears within transcriber’s notes on the top full box line | Before the top box line & After the bottom box line |
+| Full Color Box | Selected text appears within a top and bottom full box line (the exterior borders for a set of nested boxes), and the color you type in the pop-up window appears within transcriber’s notes on the top full box line | Before the top box line & After the bottom box line |
 
 ## Appendix B: Shortcut Key Combinations
 
@@ -3721,7 +3721,7 @@ embosser.
 If generic text embosser support has not resolved your embossing issue,
 then it is possible to adjust how generic text embossing support works  
 by altering the advanced embosser options. The values to be used depend
-upon the embosser being used, below is some information about the
+upon the embosser being used. Below is some information about the
 different options and some recommended values for some embosser models.
 
 #### Advanced embosser options
@@ -3745,14 +3745,14 @@ different options and some recommended values for some embosser models.
   embossers set this to \r\n but for some embossers \n may be required.
   See the below list of embossers for embosser specific recommendations.
 - End of page: The byte sequence for the end of a page. For many
-  embossers this should be set to \f however some models may need a
+  embossers this should be set to \f; however, some models may need a
   different value, see the below embosser specific recommendations.
 - Header: A byte sequence which will be sent to the embosser before the
   Braille. This may be useful if your embosser needs a sequence of bytes
   to configure a mode/setting or simply state the start of an emboss
   job. In most cases it is recommended to keep this empty.
 - Footer: A byte sequence to be sent at the end of an emboss job. For
-  most embossers this should be left blank, however some embossers do
+  most embossers this should be left blank; however, some embossers do
   require a value, see the below embosser specific list for details.
 
 #### Embosser specific recommended values
