@@ -2978,7 +2978,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | CTRL + X | Cut the selected text |
 | CTRL + C | Copy the selected text |
 | CTRL + V | Paste copied text |
-| CTRL + F | Open the find/replace pane |
+| CTRL + F | Open the Find and Replace window |
 | F3 | Repeat the last search |
 | SHIFT + ENTER | Insert Line Break |
 | CTRL + ENTER | Insert Page Break |
@@ -2995,9 +2995,9 @@ Within the Miscellaneous Styles are several options for Boxes.
 | CTRL + SHIFT + F2 | Edit Line Number |
 | NAVIGATION |  |
 | ALT + P | Toggle Print View |
-| CTRL + G | Open the page selection options |
-| CTRL + HOME | Go to the first page of the current document |
-| CTRL + END | Go to the last page of the current document |
+| CTRL + G | Open the Go To Page window |
+| CTRL + HOME | Go to the beginning of the current document |
+| CTRL + END | Go to the end of the current document |
 | ALT + END | Open the Book Tree |
 | CTRL + Down | Go to the Next Element |
 | CTRL + Up | Go to the Previous Element |
