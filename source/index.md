@@ -257,9 +257,9 @@ saves as a BBZ. This allows images to remain in the file.
 **BrailleBlaster XML File (BBX):** XML stands for eXtensible Markup
 Language. BBX was the previous file standard for BrailleBlaster. Now it
 saves everything as a BBZ, see below. However, if you have a BBX
-document, it should be able to be opened in BrailleBlaster V2. Note that
+document, it should be able to be opened in BrailleBlaster. Note that
 support for this feature is limited and a very complex BBX file may not
-open in V2.
+open.
 
 **Braille Ready File (BRF):** BrailleBlaster allows files to be saved as
 a BRF. You can also save your file in the Portable Embosser Format
@@ -483,8 +483,8 @@ page numbers as required by [Braille Formats,
 ### Printing and Embossing
 
 Note that when BrailleBlaster prints, it prints the Print View. When it
-embosses, it embosses the braille view. We are working on a way to allow
-users to print the braille view for quick review.
+embosses, it embosses the braille view. Printing the braille view is not
+currently available.
 
 #### Setting up a Printer
 
@@ -668,7 +668,7 @@ the Manage Embossers button, which opens {ref}`Embosser Settings <setting-up-an-
 ### Working with Tables
 
 The Table tool and Table Editor in BrailleBlaster can help you create
-and reformat braille tables more efficiently than ever before.
+and reformat braille tables.
 
 Check out our [Tables in BrailleBlaster
 video](https://www.youtube.com/watch?v=zWnds0ioekc)!
@@ -1443,7 +1443,7 @@ are important for adding tactile graphics to interpoint documents.
 
 #### Attaching Images to Image Placeholders
 
-Blank lines can be associated with an image now.
+Blank lines can be associated with an image.
 
 Go to Insert \> Image Placeholder and insert the number of blank lines
 in the dialog box to account for the graphic.
@@ -2641,7 +2641,7 @@ ability to view or save a software error log in the event that
 BrailleBlaster encounters an unexpected problem. This log can be
 provided to the technical support staff at APH to assist them in
 troubleshooting.  
-Reset BB is included with early releases because of potential conflicts
+Reset BB is included because of potential conflicts
 that can occur when updating the program. If documents do not open after
 updating, but the previous version of BrailleBlaster worked fine, it is
 likely caused by one of these conflicts.
