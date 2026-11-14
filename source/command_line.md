@@ -53,7 +53,7 @@ brailleblaster-cli export ebraille [--braille-profile <profile>] <input-file> <o
 | `export ebraille`             | Converts a document to an eBraille file.                              |
 | `--braille-profile <profile>` | Sets the Braille translation for an export. See Braille Profiles below. |
 
-Command names and option names must be typed in lower case.
+Command names and option names must be typed in lowercase.
 
 ### Getting Help and Version Information
 
