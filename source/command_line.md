@@ -89,7 +89,7 @@ commit, and the build date, for example:
 BrailleBlaster 3.2.5 commit: 1a2b3c4 built: 2026-10-01 14:30:00
 ```
 
-### Opening a File when BrailleBlaster Starts
+### Opening a File When BrailleBlaster Starts
 
 Type the name of a file after the launcher name to start BrailleBlaster
 with that file open. This works with any file type BrailleBlaster can
@@ -275,13 +275,13 @@ wrong followed by the help for that command.
 
 ### Examples
 
-#### Convert one Word document to BRF
+#### Convert One Word Document to BRF
 
 ```text
 brailleblaster-cli export brf report.docx report.brf
 ```
 
-#### Convert one file to all three formats
+#### Convert One File to All Three Formats
 
 ```text
 brailleblaster-cli export brf lesson.bbz lesson.brf
@@ -289,14 +289,14 @@ brailleblaster-cli export pef lesson.bbz lesson.pef
 brailleblaster-cli export ebraille lesson.bbz lesson.ebrl
 ```
 
-#### Make an uncontracted and a contracted copy
+#### Make an Uncontracted and a Contracted Copy
 
 ```text
 brailleblaster-cli export brf --braille-profile UEB-UNCONTRACTED story.docx story-uncontracted.brf
 brailleblaster-cli export brf --braille-profile UEB story.docx story-contracted.brf
 ```
 
-#### Convert every Word document in a folder (Windows PowerShell)
+#### Convert Every Word Document in a Folder (Windows PowerShell)
 
 ```powershell
 Get-ChildItem *.docx | ForEach-Object {
@@ -306,7 +306,7 @@ Get-ChildItem *.docx | ForEach-Object {
 }
 ```
 
-#### Convert every Word document in a folder (Windows Command Prompt)
+#### Convert Every Word Document in a Folder (Windows Command Prompt)
 
 ```bat
 for %f in (*.docx) do brailleblaster-cli export brf "%f" "%~nf.brf"
@@ -314,7 +314,7 @@ for %f in (*.docx) do brailleblaster-cli export brf "%f" "%~nf.brf"
 
 In a `.bat` file, type `%%f` and `%%~nf` instead of `%f` and `%~nf`.
 
-#### Convert every EPUB in a folder to eBraille (macOS or Linux)
+#### Convert Every EPUB in a Folder to eBraille (macOS or Linux)
 
 ```bash
 for f in *.epub; do
@@ -323,7 +323,7 @@ for f in *.epub; do
 done
 ```
 
-#### Convert Spanish documents to contracted Spanish BRF (macOS or Linux)
+#### Convert Spanish Documents to Contracted Spanish BRF (macOS or Linux)
 
 ```bash
 for f in spanish/*.docx; do
