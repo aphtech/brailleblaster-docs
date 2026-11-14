@@ -670,9 +670,6 @@ the Manage Embossers button, which opens the {ref}`Embosser Settings <setting-up
 The Table tool and Table Editor in BrailleBlaster can help you create
 and reformat braille tables.
 
-Check out our [Tables in BrailleBlaster
-video](https://www.youtube.com/watch?v=zWnds0ioekc)!
-
 #### Inserting/Creating an Unformatted Table
 
 To create a table manually:
@@ -1017,9 +1014,6 @@ BrailleBlaster uses ASCII Math to create mathematical equations. If you
 are unfamiliar with ASCII Math, you can visit [asciimath.org](https://asciimath.org/)
 for a better understanding of how it works.
 
-Check out our [Basic Math with BrailleBlaster
-video](https://www.youtube.com/watch?v=a0Ddg3UlXvo)!
-
 BrailleBlaster provides support for both UEB Technical Material and UEB
 in Nemeth Contexts. You can select your default math translation table
 from the Settings \> Translation Settings menu item.
@@ -1182,9 +1176,6 @@ Editor.
 **Note:** You cannot edit spatial math in the Print View. Instead, place
 your cursor in the spatial math you want to change, open the Spatial
 Math Editor, and make any changes needed.
-
-Check out our [Spatial Math in BrailleBlaster
-video](https://www.youtube.com/watch?v=yz9vefDsj1g)!
 
 ![spatial math editor window](spatialmatheditor.PNG "spatial math editor window")
 
