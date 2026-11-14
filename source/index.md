@@ -1729,8 +1729,9 @@ stays facing.
 
 To add a blank page:
 
-1.  Go to Styles \> Options.
-2.  Click on the New Pages Before or New Pages After style option.
+1.  Highlight the element you want the blank page to go before or after.
+2.  Go to Styles \> Options.
+3.  Click on the New Pages Before or New Pages After style option.
 
 If you chose New Pages Before, the highlighted element will move to a
 new page. You can then press Ctrl+Enter before the element to add a
