@@ -422,8 +422,10 @@ Go to Settings \> Translation Settings
 
 The default translation setting for BrailleBlaster is UEB, but other
 translation options include: UEB Uncontracted, UEB with Nemeth
-(Contracted and Uncontracted), EBAE (Contracted and Uncontracted),
-Spanish US, and Cherokee Plus Nemeth.
+(Contracted and Uncontracted), Spanish US (Uncontracted and
+Contracted), Cherokee Plus Nemeth, and EBAE (Contracted and
+Uncontracted). The EBAE options are older translations and are marked
+"(Legacy)" in the list.
 
 #### Setting Page Numbering
 
