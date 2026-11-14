@@ -2284,14 +2284,8 @@ To replace text in your document:
 
     - Match Case: Only searches for the text as you type it in regard to
       capitalization.  
-      (Optional step) Check the Match case checkbox to maintain the
-      capitalization of the original text.  
-      **Example:** If you enter “even” in the Find Text box and “odd” in the
-      Replace with box with Match case checked, “even” is replaced with
-      “odd,” “Even” is replaced with “Odd,” and “EVEN” with “ODD.”  
-      **Note:** Match case only works with lowercase, all uppercase, and
-      initial case but not with camel-capped words or oddly capped words
-      (e.g., BrailleBlaster or BrAiLLeBlASTer).
+      **Example:** If you enter “even” in the Find textbox with Match Case
+      checked, BrailleBlaster finds “even” but skips “Even” and “EVEN.”
     - Whole Word: Only searches for instances of the text that are preceded
       and followed by a space, rather than instances of the characters
       within a longer word.  
