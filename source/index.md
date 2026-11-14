@@ -3073,11 +3073,11 @@ different options and some recommended values for some embosser models.
 - Add margins: Whether BrailleBlaster should insert spaces and new lines
   in the embossed output to emulate the margins. If you set this to
   true, then your embosser should expect the lines to be longer than the
-  Braille and the number of lines per page to be greater to account for
+  braille and the number of lines per page to be greater to account for
   the margins. It is recommended to set this to false and configure
   margins in your embosser’s internal settings.
 - Pad page: When set to true, for pages which do not have all lines used
-  by Braille, BrailleBlaster will insert new line characters for each
+  by braille, BrailleBlaster will insert new line characters for each
   empty line at the end of the page. This option is most useful for
   embossers which do not use form feed characters to identify new pages
   and instead rely on counting number of lines. For most embossers you
@@ -3092,7 +3092,7 @@ different options and some recommended values for some embosser models.
   embossers this should be set to \f; however, some models may need a
   different value, see the below embosser specific recommendations.
 - Header: A byte sequence which will be sent to the embosser before the
-  Braille. This may be useful if your embosser needs a sequence of bytes
+  braille. This may be useful if your embosser needs a sequence of bytes
   to configure a mode/setting or simply state the start of an emboss
   job. In most cases it is recommended to keep this empty.
 - Footer: A byte sequence to be sent at the end of an emboss job. For
