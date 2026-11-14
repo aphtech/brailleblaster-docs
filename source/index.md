@@ -1756,10 +1756,10 @@ To add print pages:
 
 1.  Type the print page number into your document where a print page
     break should occur.
-2.  Highlight that number and go to Styles \> Miscellaneous \> Page or
-    use the
+2.  Highlight that number and go to Styles \> Miscellaneous \> Page, use
+    the
     ![miscellaneous icon](miscellaneousicon.PNG "miscellaneous icon")
-    button on the Styles toolbar.
+    button on the Styles toolbar, or use the keyboard shortcut (Ctrl + 5).
 
 If the number is in the middle of a braille page, a print page change
 indicator appears across the page with the print page number at the
@@ -2499,7 +2499,7 @@ headings. It shows the defined section levels listed in the NIMAS file.
 
 To navigate using the Book Tree:
 
-1.  Go to Navigate \> Book Tree.
+1.  Go to Navigate \> Book Tree or use the keyboard shortcut (Alt + End).
 2.  To display and navigate through ALL of the levels in ALL of the
     sections, select the right-facing arrow to the left of the file
     name.
