@@ -32,7 +32,7 @@ also dependent on Icon Size.
 To change how the toolbar buttons are displayed:
 
 1.  Go to View \> Toolbar. The buttons that are currently shown on the
-    toolbar have checkmarks beside them.
+    toolbar have check marks beside them.
 2.  Check or uncheck which grouping of buttons you would like to have
     shown or hidden in the toolbar.  
     **Note:** The default for the toolbar buttons is all groupings are
@@ -530,7 +530,7 @@ currently available.
 **Name:** The name can be as long as you want to identify the embosser,
 but BrailleBlaster only displays a limited number of characters.
 
-**Embosser Device:** Select your embosser of choice from the dropdown
+**Embosser Device:** Select your embosser of choice from the drop-down
 list of all available printers and embossers.
 
 **Embosser Manufacturer:** Select your embosser’s manufacturer from the
@@ -690,7 +690,7 @@ To create a table manually:
 4.  Begin adding the text for each entry.
 
 5.  (Optional step) To add Emphasis or a different Translation, use the
-    dropdown menus from the toolbar.
+    drop-down menus from the toolbar.
 
 Tools: You can Swap Columns and Rows for better table fit; Add Emphasis
 to All or Add Math Translation to All to change all entries at once; or
@@ -1062,7 +1062,7 @@ To get to the Toggle Math Translation tool:
 
 1.  Select the text you want to designate as Math.
 2.  Go to Math \> Toggle Math Translation; or use the keyboard shortcut
-    Ctrl + M; or right click and select Math from the context menu.
+    Ctrl + M; or right-click and select Math from the context menu.
 
 Your Math text appears highlighted bright pink in the Print view.
 
@@ -1201,7 +1201,7 @@ To create spatial math:
 ##### Set Up Spatial Math
 
 Some fields are available no matter what container type you have chosen.
-Container specific settings appear under the settings menu after you
+Container-specific settings appear under the settings menu after you
 have selected that Container Type. There are general setting options and
 buttons to review before entering your spatial math.
 
@@ -1558,7 +1558,7 @@ show up to eight.
 To adjust the number of styles:
 
 1.  Go to Styles \> Configure \> Style Levels.
-2.  Select the number of levels that you wish to view in the dropdown
+2.  Select the number of levels that you wish to view in the drop-down
     menus in the Styles toolbar.
 
 #### Using Style Options
@@ -2363,11 +2363,11 @@ The three options have an Add button and Not radio buttons.
 
 **Note:** Only one style can be added or removed at a time. Clicking a
 different style and then the Add button only changes the style selected
-in the text box.
+in the textbox.
 
 5.  Click Close Formatting to return to the Find and Replace window.
 
-    The Formatting you have selected now appears in a text box under Find
+    The Formatting you have selected now appears in a textbox under Find
     Text.
 
 6.  When finished, click Close to exit the Find and Replace window.
@@ -2410,11 +2410,11 @@ To replace formatted text:
 
     Note: Only one style can be added or removed at a time. Clicking a
     different style and then the Add button simply replaces the style
-    selected in the bottom text box.
+    selected in the bottom textbox.
 
 5.  Select Close Formatting to return to the Find and Replace window.
 
-    The Formatting you have selected now appears in a text box under Replace
+    The Formatting you have selected now appears in a textbox under Replace
     with.
 
 6.  When finished, click Close to exit the Find and Replace window.
@@ -2893,7 +2893,7 @@ references as they have the same margins (BF 2016 Section 9.6).
 **Incidental Note without a Heading** can also be used for footnotes to
 a listed, linear, or stairstep table, and for speaker’s notes in a slide
 presentation. If the Incidental note has a heading, it needs to be
-designated separately as a cell-7 heading.
+designated separately as a Cell 7 Heading.
 
 ![note styles menu](stylenotesmenu.jpg "note styles menu")
 
@@ -2967,7 +2967,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Ctrl + P | Print a document |
 | Ctrl + E | Emboss a document |
 | Alt + Home | Open the Braille Preview |
-| Shift + F10 | Open the context menu (same action as when you right click) |
+| Shift + F10 | Open the context menu (same action as when you right-click) |
 | CTRL + + | Increase font size 1 point |
 | CTRL + - | Decrease font size 1 point |
 | EDITING |  |
@@ -2985,7 +2985,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Ctrl + Space | Insert non-breaking space (represented as a white rectangle with a black outline in the print view) |
 | Ctrl + R | Repeat last style applied |
 | Ctrl + T | Correct Braille translation |
-| Alt + X | Six-Key Mode |
+| Alt + X | Six Key Mode |
 | Ctrl + M | Math Translation Toggle |
 | Ctrl + D | Direct Translation |
 | Ctrl + Shift + T | Uncontracted Translation |
@@ -3087,17 +3087,17 @@ different options and some recommended values for some embosser models.
   should be set to false.
 - End of line: The byte sequence for the end of the line. For most
   embossers set this to \r\n but for some embossers \n may be required.
-  See the below list of embossers for embosser specific recommendations.
+  See the below list of embossers for embosser-specific recommendations.
 - End of page: The byte sequence for the end of a page. For many
   embossers this should be set to \f; however, some models may need a
-  different value, see the below embosser specific recommendations.
+  different value, see the below embosser-specific recommendations.
 - Header: A byte sequence which will be sent to the embosser before the
   braille. This may be useful if your embosser needs a sequence of bytes
   to configure a mode/setting or simply state the start of an emboss
   job. In most cases it is recommended to keep this empty.
 - Footer: A byte sequence to be sent at the end of an emboss job. For
   most embossers this should be left blank; however, some embossers do
-  require a value, see the below embosser specific list for details.
+  require a value, see the below embosser-specific list for details.
 
 #### Embosser-Specific Recommended Values
 
