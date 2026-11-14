@@ -2151,7 +2151,7 @@ To change text translation:
 
     - Uncontracted (Ctrl + Shift + T): Presents the selected text in grade 1
       braille, without the use of contractions. The text is highlighted in
-      green in the braille view.
+      green in the print view.
     - Direct (Ctrl + D): Presents the literal ASCII translation of the
       selected text. The text is highlighted in purple in the print view.
 
