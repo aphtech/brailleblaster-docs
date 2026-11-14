@@ -1196,7 +1196,7 @@ To create spatial math:
     - Math Templates
     - Regular Text
 
-#### Set up Spatial Math
+##### Set up Spatial Math
 
 Some fields are available no matter what container type you have chosen.
 Container specific settings appear under the settings menu after you
@@ -1236,12 +1236,12 @@ according to your edits.
 
 **Cancel:** Closes the window without saving any changes.
 
-#### Editing Math Number Lines
+##### Editing Math Number Lines
 
 Before you enter your Number Line information in the Spatial Editor,
 review the settings to ensure the best translation.
 
-##### Settings Specific to Number Lines
+###### Settings Specific to Number Lines
 
 - Reduce Fraction: Automatically reduces the fractions on your number
   line. If you want the same denominator to appear across the number
@@ -1300,7 +1300,7 @@ review the settings to ensure the best translation.
   - None:  
     ![end interval type; interval none example](spatialmathendintervalnone.PNG "end interval type; interval none example")
 
-##### Create a Number Line
+###### Create a Number Line
 
 BrailleBlaster calculates your number line automatically as long as the
 fields are filled in using numbers that make sense mathematically:
@@ -1315,12 +1315,12 @@ fields are filled in using numbers that make sense mathematically:
 Once you have filled out these fields, select Insert and the math is put
 into your file at the location of the cursor.
 
-#### Editing Matrices
+##### Editing Matrices
 
 Before you enter your Matrix information in the Spatial Editor, review
 the settings to ensure the best translation.
 
-##### Settings Specific to Matrices
+###### Settings Specific to Matrices
 
 - Translation: Allows you to choose the type of Translation for your
   Matrix:
@@ -1360,12 +1360,12 @@ Block and Blank Line formatting in order to fit the Matrix on the page.
 - Row & Column: Customizes the number of rows and columns for each
   Matrix, up to 9 for each.
 
-#### Using Math Templates
+##### Using Math Templates
 
 With Math Templates you can add Identifiers, Operators, and Operands to
 your equations and customize them to fit your needs.
 
-##### Settings Specific to Math Templates
+###### Settings Specific to Math Templates
 
 Before you enter your Math Template information in the Spatial Editor,
 review the settings to ensure the best translation.
@@ -1391,12 +1391,12 @@ review the settings to ensure the best translation.
   - False: No solution is shown.
   - True: You can enter the solution, which is shown.
 
-#### Making Grids with Regular Text
+##### Making Grids with Regular Text
 
 You can make a grid out of any text and can customize the position of
 that grid.
 
-##### Settings for Regular Text
+###### Settings for Regular Text
 
 Before you enter your grid information in the Spatial Editor, review the
 settings to ensure the best translation.
