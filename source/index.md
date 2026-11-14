@@ -2595,8 +2595,9 @@ section.
 
 **TOC Builder:** The tool used to build the Table of Contents (TOC).
 Complete instructions on using this feature are available in
-Building the Table of Contents.  
-Toggle: Turns something on or off. For example, clicking View \> Toggle
+Building the Table of Contents.
+
+**Toggle:** Turns something on or off. For example, clicking View \> Toggle
 Views \> Breadcrumbs turns off the Breadcrumbs, removing them from the
 toolbar. Clicking View \> Toggle Views \> Breadcrumbs a second time
 turns them on, putting them back on the toolbar.
