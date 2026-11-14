@@ -265,7 +265,7 @@ wrong followed by the help for that command.
   finished, `export` commands do not convert anything.
 - **A desktop session is required.** BrailleBlaster loads the same
   components for an export as it does when you open a file normally, so
-  commands must be run while you are logged in to a desktop. They will
+  commands must be run while you are logged in to a desktop. They do
   not work over a text-only remote connection.
 - **Messages may appear on screen.** If the input file cannot be found
   or read, a message window may appear and wait for a response, even
