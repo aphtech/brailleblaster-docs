@@ -240,7 +240,7 @@ manually to ensure the print formatting correctly matches the braille
 formatting. For example, the headings may appear bold throughout the
 print file, but this font attribute is not needed in the braille
 transcription. For more information about working with NIMAS files go to
-the {ref}`Operations Specific To NIMAS Files section <operations-specific-to-nimas-files>`.
+the {ref}`Operations Specific to NIMAS Files section <operations-specific-to-nimas-files>`.
 
 If your file contains MathML, it is converted to ASCII Math and
 translated into your chosen math braille code.
@@ -407,7 +407,7 @@ file.
 can also quickly navigate to those pages you have changed through the
 Page Change List in the Page Number Dialog. See {ref}`Viewing Page Number Changes <viewing-page-number-changes>` for more details.
 
-### Setting up Your Document
+### Setting Up Your Document
 
 Before getting started on your transcription, there are some basic
 settings you might need to adjust in your document, such as which
@@ -486,7 +486,7 @@ Note that when BrailleBlaster prints, it prints the Print View. When it
 embosses, it embosses the braille view. Printing the braille view is not
 currently available.
 
-#### Setting up a Printer
+#### Setting Up a Printer
 
 1.  Go to File \> Print or use the keyboard shortcut (Ctrl + P) to open
     the Print window.
@@ -510,7 +510,7 @@ currently available.
 4.  Click the Print button to send your file to the printer.
 
 (setting-up-an-embosser)=
-#### Setting up an Embosser
+#### Setting Up an Embosser
 
 1.  Go to Settings \> Embosser Settings to select a default embosser, or
     to add or remove an embosser.
@@ -607,7 +607,7 @@ recommended you select Generic.
 **Embosser Model:** Select from the available Embosser models, listed
 above. This varies depending on which manufacturer you chose.
 
-##### Advanced embosser options
+##### Advanced Embosser Options
 
 The options available on the advanced tab depend upon the model of
 embosser selected. These advanced options allow working around various
@@ -644,7 +644,7 @@ sequences which are given in the following list.
 
 #### Embossing a Document ![Emboss icon](embossicon.PNG "Emboss icon")
 
-After completing the steps in {ref}`Setting up an Embosser <setting-up-an-embosser>`, you can begin the process of embossing your file.
+After completing the steps in {ref}`Setting Up an Embosser <setting-up-an-embosser>`, you can begin the process of embossing your file.
 
 1.  Go to File \> Emboss or use the keyboard shortcut (Ctrl + E) to open
     the Emboss window.
@@ -652,7 +652,7 @@ After completing the steps in {ref}`Setting up an Embosser <setting-up-an-emboss
 ![emboss menu](embossmenu.PNG "emboss menu")
 
 **Note:** If you have not embossed in BrailleBlaster before, you are
-prompted to set up a profile for your embosser. See {ref}`Setting up an Embosser <setting-up-an-embosser>`.
+prompted to set up a profile for your embosser. See {ref}`Setting Up an Embosser <setting-up-an-embosser>`.
 
 2.  Select your embosser, the number of copies you wish to emboss, as well
     as the page range (All or a range between 1 and the final page of the
@@ -1198,7 +1198,7 @@ To create spatial math:
     - Math Templates
     - Regular Text
 
-##### Set up Spatial Math
+##### Set Up Spatial Math
 
 Some fields are available no matter what container type you have chosen.
 Container specific settings appear under the settings menu after you
@@ -1669,7 +1669,7 @@ To apply double-line spacing:
 1.  Highlight the desired elements to select.
 2.  Go to Styles \> Options \> Double Spaced and apply the style option.
 
-##### Removing Text From Lines with Page Numbers
+##### Removing Text from Lines with Page Numbers
 
 The style option Skip Number Lines determines whether the element should
 skip lines that contain page numbers.
@@ -2442,7 +2442,7 @@ document. If your last search also included Replace information, your
 text is replaced when you move to the next item.
 
 (operations-specific-to-nimas-files)=
-### Operations Specific To NIMAS Files
+### Operations Specific to NIMAS Files
 
 Since BrailleBlaster is intended to work hand in hand with XML and NIMAS
 files, there are some tools in BrailleBlaster that are designed to work
@@ -2485,7 +2485,7 @@ All.
 3.  Click Apply to save your choice OR Cancel to leave the window.
 
 (navigating-a-nimas-file)=
-#### Navigating A NIMAS File
+#### Navigating a NIMAS File
 
 The Book Tree allows navigation through NIMAS files via a list of nested
 headings. It shows the defined section levels listed in the NIMAS file.
@@ -3068,7 +3068,7 @@ by altering the advanced embosser options. The values to be used depend
 upon the embosser being used. Below is some information about the
 different options and some recommended values for some embosser models.
 
-#### Advanced embosser options
+#### Advanced Embosser Options
 
 - Add margins: Whether BrailleBlaster should insert spaces and new lines
   in the embossed output to emulate the margins. If you set this to
@@ -3099,7 +3099,7 @@ different options and some recommended values for some embosser models.
   most embossers this should be left blank; however, some embossers do
   require a value, see the below embosser specific list for details.
 
-#### Embosser specific recommended values
+#### Embosser-Specific Recommended Values
 
 ##### Enabling Technologies
 
