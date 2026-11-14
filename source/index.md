@@ -2342,16 +2342,16 @@ The three options have an Add button and Not radio buttons.
 
 - Add: Only finds the text you typed if it has the selected
   formatting.  
-  **Example:** If you add “Heading 1” to the Find box, your search only
-  finds the word “The” if it appears within a Heading 1 style and
-  ignores all other instances.
+  **Example:** If you type “The” in the Find textbox and add “Heading 1”
+  to the Find box, your search only finds the word “The” if it appears
+  within a Heading 1 style and ignores all other instances.
 
 - Not Radio Buttons: The behavior of the Not button is a little more
   complicated. It finds all instances of the text unless it has the
   selected formatting.  
-  **Example:** If you remove “Heading 1” to the Find box, it appears as
-  “Not Heading 1,” and search for all instances of “The” that are not
-  within Heading 1 styles.
+  **Example:** If you type “The” in the Find textbox, select Not, and add
+  “Heading 1,” the Find box shows “Not Heading 1,” and your search finds
+  all instances of “The” that are not within Heading 1 styles.
 
 ![formatting window with Heading 1 highlighted](findheading1.jpg "formatting window with Heading 1 highlighted")
 
@@ -2395,9 +2395,9 @@ To replace formatted text:
 
     - Add: Adds the selected format to any instances of the specified text
       in the Find and Replace window.  
-      **Example:** If you add “Heading 1” to the Replace box, your search
-      replaces the formatting of every instance of “The” to be within the
-      Heading 1 style.
+      **Example:** If you type “The” in the Find textbox and add “Heading 1”
+      to the Replace box, your search replaces the formatting of every
+      instance of “The” to be within the Heading 1 style.
 
     - Remove: You cannot remove a style, but you can replace it. You
       indicate the style you are looking for in Find and the style you are
