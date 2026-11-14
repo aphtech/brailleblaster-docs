@@ -1042,7 +1042,7 @@ them.
 
 To install and use TeX4ht, go to the website [Producing HTML and MathML
 from LaTeX by using
-tex4ht](http://http://www.access2science.com/latex/tutorial_txht.xhtml).
+tex4ht](https://www.access2science.com/latex/tutorial_txht.xhtml).
 
 #### Editing Math
 
