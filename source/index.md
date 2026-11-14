@@ -775,7 +775,7 @@ for characters which may not be easy to type there are a few escape
 sequences which are given in the below list.
 
 - \\ to enter a backslash.
-- \r to enter carrage return
+- \r to enter carriage return
 - \n to enter new line.
 - \t to enter tab.
 - \f to enter form feed.
@@ -1161,7 +1161,7 @@ To reformat a table:
 3.  When Yes is clicked, a new window opens, displaying a list of
     styles. Select a style to have all the table text reformatted into
     that style.  
-    ![Select window to reformmat table](reformattable.PNG "Select window to reformmat table")
+    ![Select window to reformat table](reformattable.PNG "Select window to reformat table")
 4.  Click Ok to confirm the style choice and reformat that table into
     normal text.
 
@@ -1170,7 +1170,7 @@ allows each field of the table to have a different Style applied to it
 when the table is reformatted. The text from each cell of the table
 appears and you designate the styles individually.
 
-![Select window for advanced reformmat of tables](advancedreformattable.PNG "Select window for advanced reformmat of tables")
+![Select window for advanced reformat of tables](advancedreformattable.PNG "Select window for advanced reformat of tables")
 
 If you decide you do not want to present information in a table, you can
 also remove the table completely. Within the Table Editor, go to Actions
@@ -1264,7 +1264,7 @@ To edit a line number:
 4.  Click Apply to save the change.
 5.  Click Previous or Next to cycle through the other line numbers in
     the wrapped section of text and edit as needed. Clicking these
-    buttons also applys any changes you have made to the line numbers.
+    buttons also applies any changes you have made to the line numbers.
 
 **Note:** If BrailleBlaster cannot find any more line numbers, the Edit
 Line Number window automatically closes.
@@ -1304,15 +1304,15 @@ not require LaTeX software to be installed on the system.
 In some cases there may be packages or specific LaTeX notation not
 supported by BrailleBlaster. If you encounter this, we suggest that you
 convert the document to HTML using another application, and then open
-the HTML file in BrailleBlaster. TeX4HT, is an example of a
+the HTML file in BrailleBlaster. TeX4ht, is an example of a
 LaTeX-to-HTML conversion tool. It integrates with the standard LaTeX
 compiler, thus offering very good LaTeX support.
 
-**Note:** XHTML files produced by TeX4HT have the .xht file extension.
+**Note:** XHTML files produced by TeX4ht have the .xht file extension.
 You must change the .xht extension to **.xhtml** so BrailleBlaster
 recognizes the file.
 
-To install and use TeX4HT, go to the website [Producing HTML and MathML
+To install and use TeX4ht, go to the website [Producing HTML and MathML
 from LaTeX by using
 tex4ht](http://http://www.access2science.com/latex/tutorial_txht.xhtml).
 
@@ -1396,14 +1396,14 @@ equations in a linear format.
 To make a linear equation:
 
 1.  Go to Math \> ASCII Math Hub.
-2.  From here, you can select various types of equations and mathematic
+2.  From here, you can select various types of equations and mathematical
     symbols, which are organized into tabs. You can show or hide these
     tabs by using the Show Tabs option in the ASCII Math Hub toolbar and
     selecting the tabs you want to view. The tabs include:
     - Operation Symbols: A list of mathematical symbols used in an
       operation (e.g., division sign, multiply, union, etc.).
     - Miscellaneous Symbols: A list of a variety of symbols frequently
-      used in many types of mathematic notation (e.g., absolute value,
+      used in many types of mathematical notation (e.g., absolute value,
       angle, plus minus, etc.).
     - Relation Symbols: A list of symbols that show the relationship
       between two parts of an equation (e.g., equals, greater than,
@@ -1416,16 +1416,16 @@ To make a linear equation:
     - Grouping Symbols: A list of symbols used for grouping within
       mathematical equations (e.g., left and right braces, left and
       right brackets, left and right curly braces, etc.).
-    - Arrows: A list of arrows that can be use in mathematical equations
+    - Arrows: A list of arrows that can be used in mathematical equations
       (e.g., double left arrow, down arrow, double right left arrow,
       etc.).
     - Accents: A list of accents that may appear in mathematical
       contexts (e.g., combining circumflex, dot x, double dot x, etc.).
-    - Functions: A list of function abbreviations used in mathematic
+    - Functions: A list of function abbreviations used in mathematical
       equations (e.g., cosine, cotangent, cosecant, etc.).
     - Special: Contains column vectors, complex subscripts, matrices,
       and script order templates.
-    - Examples: A list of common mathematic operations shown in ASCII
+    - Examples: A list of common mathematical operations shown in ASCII
       Math and in an image for user convenience (e.g., complex fraction,
       exponent, overbar, etc.).
     - Search: Here you can search for an ASCII Math symbol by typing it
@@ -1459,7 +1459,7 @@ Full Screen in the Settings drop-down menu.
 **Note:** Any math that you enter using the ASCII Math Hub is
 highlighted in bright pink in the Print View.
 
-**Note:** Font Size can be be increased or decreased by pressing the
+**Note:** Font Size can be increased or decreased by pressing the
 Plus(+) or Minus(-) buttons next to where it says Font Size.
 
 #### Making Spatial Math
@@ -2247,7 +2247,7 @@ fields to fill in:
 
 Continuation Letter: You can use this textbox to change the Continuation
 Letter from what is shown (i.e., b) to whatever letter is needed (i.e.,
-c). All page numbers runovers that follow automatically update
+c). All page number runovers that follow automatically update
 accordingly. This is useful if your agency has special requirements for
 numbering blank pages.
 
@@ -2732,7 +2732,7 @@ To find text in your document:
     F).
 2.  Type the text you want to search for into the Find Text textbox.
 
-![find and replace window with examplefind button selected](find.jpg "find and replace window with examplefind button selected")
+![find and replace window with example; find button selected](find.jpg "find and replace window with example; find button selected")
 
 {{html
 
@@ -3214,7 +3214,7 @@ than clicking with the mouse. See \[\[#Configuring Style
 Loadouts\|Configuring Style Loadouts\]\] for more information.
 
 **Set Cell Position:** Sets the indentation position of the text at your
-chosen curser position. A dialog box opens in which you can type the
+chosen cursor position. A dialog box opens in which you can type the
 cell number where the text at the cursor should start. If you type in a
 number lower than the cell the text is currently on, it moves to the
 next line and begins in that cell. It does not work if the cursor is at
@@ -3685,7 +3685,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | CTRL + SHIFT + N | Set Notes style loadout |
 | ALT + NUMBER 1-8 | Apply the style level corresponding to that number for the current loadout |
 | MISCELLANEOUS |  |
-| F1 | Open Braille Blaster User Guide |
+| F1 | Open BrailleBlaster User Guide |
 
 ## Appendix C: Troubleshooting Embosser Issues
 
