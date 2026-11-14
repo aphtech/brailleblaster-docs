@@ -1429,13 +1429,13 @@ required amount of space for a graphic within the text.
 **Note:** The blank lines are inserted into the document before the
 cursor.
 
-3.  Go to Insert \> Image Placeholder. This action opens a window.
+2.  Go to Insert \> Image Placeholder. This action opens a window.
 
-4.  In the window, a textbox is shown with the label: Number of lines
+3.  In the window, a textbox is shown with the label: Number of lines
     (\<25). Type the number of lines you need for the graphic, but it must
     be a number less than 25.
 
-5.  Once you have typed the number you need, select Submit to add in the
+4.  Once you have typed the number you need, select Submit to add in the
     lines or Cancel to go back to the document without making any changes.
 
 See also the sections on {ref}`Creating Facing Pages <creating-facing-pages>` and {ref}`Adding Blank Pages <adding-blank-pages>`, as these
