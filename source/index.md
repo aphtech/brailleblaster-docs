@@ -1715,7 +1715,7 @@ insert a blank braille page before or after the selected element. This
 ensures that formatting decisions made before this point in the document
 do not remove a blank page that the transcriber deems necessary. If the
 blank page is needed in order for material to appear on facing pages,
-see Creating Facing Pages, as that style option ensures your material
+see {ref}`Creating Facing Pages <creating-facing-pages>`, as that style option ensures your material
 stays facing.
 
 To add a blank page:
