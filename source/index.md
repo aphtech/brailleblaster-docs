@@ -47,18 +47,19 @@ to focus on one view or multiple views.
 1.  Go to View \> Toggle Views. This shows which views you have open in
     the main window with check marks beside the following views:
 
-![View window with Toggle Views highlighted](toggleviews.PNG "View window with Toggle Views highlighted")
+    ![View window with Toggle Views highlighted](toggleviews.PNG "View window with Toggle Views highlighted")
 
-**Print (Alt + P):** Shows the Print text
+    - **Print (Alt + P):** Shows the Print text.
 
-**Note:** You can only make changes to the text from within the Print
-View.
+      **Note:** You can only make changes to the text from within the
+      Print View.
 
-**Braille:** Shows the Braille text  
-**Style:** Shows which style is applied to the text.  
-**Breadcrumbs:** Shows what styles are applied to sections of the text
-in the bottom section of the toolbar. Like a trail of breadcrumbs, it
-shows every style used leading up to that specific piece of text.
+    - **Braille:** Shows the Braille text.
+    - **Style:** Shows which style is applied to the text.
+    - **Breadcrumbs:** Shows what styles are applied to sections of the
+      text in the bottom section of the toolbar. Like a trail of
+      breadcrumbs, it shows every style used leading up to that specific
+      piece of text.
 
 2.  Unchecking an item hides the view from the window.
 
