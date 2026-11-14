@@ -2686,9 +2686,9 @@ These styles include some of the simple styles common to transcription.
 | Blocked Text | Left justified paragraph | 1-1 | Before |
 | Body Text | Indented paragraph (default) | 3-1 | None |
 | Centered Text | Text centered on the page | Variable | None |
-| Displayed 3-5 | Multiple displayed sentences following blocked text (1-1) or body text (3-1) | 3-5 | Before and After |
-| Displayed Blocked Text | Displayed blocked paragraph following blocked text (1-1) | 3-3 | Before and After |
-| Displayed Body Text | Displayed indented paragraph following body text (3-1) | 5-3 | Before and After |
+| Displayed 3-5 | Multiple displayed sentences following blocked text (1-1) or body text (3-1) | 3-5 | Before & After |
+| Displayed Blocked Text | Displayed blocked paragraph following blocked text (1-1) | 3-3 | Before & After |
+| Displayed Body Text | Displayed indented paragraph following body text (3-1) | 5-3 | Before & After |
 
 ### Numeric Styles
 
