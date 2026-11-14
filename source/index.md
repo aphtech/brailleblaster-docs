@@ -59,26 +59,11 @@ View.
 in the bottom section of the toolbar. Like a trail of breadcrumbs, it
 shows every style used leading up to that specific piece of text.
 
-{{html
+2.  Unchecking an item hides the view from the window.
 
-<ol>
+3.  Whenever a view is hidden and then displayed it moves to the right-hand
+    side of the screen.
 
-<li value=2>
-
-Unchecking an item hides the view from the window.
-
-</li>
-
-<li>
-
-Whenever a view is hidden and then displayed it moves to the right-hand
-side of the screen.
-
-</li>
-
-</ol>
-
-}}  
 **Note:** At least one view must always be displayed.
 
 #### Rearrange Views
@@ -213,100 +198,36 @@ in the File menu, a list of the recognized file types is displayed.
 **Note:** LaTeX will be converted into ASCII Math when opened in
 BrailleBlaster **except** in NIMAS XML, TXT, BRL, and ZIP file types.
 
-{{html
+- BB XML (\*.bbx)
 
-<ul style="list-style-type:none;">
+- BB Archive (\*.bbz)
 
-<li>
+- Braille Ready File (\*.brf) **Note:** When BrailleBlaster opens a BRF,
+  it opens in the \[\[#Previewing Your File as an Embossed Braille
+  Document\|Braille Preview\]\] window and no changes can be made to the
+  file.
 
-BB XML (\*.bbx)
+- Braille text (\*.brl)
 
-</li>
+- Microsoft Word files (\*.docx)
 
-<li>
+- EPUB e-books (\*.epub)
 
-BB Archive (\*.bbz)
+- HTML files (\*.htm or \*.html)
 
-</li>
+- Markdown files (\*.md)
 
-<li>
+- Open Document files (\*.odt)
 
-Braille Ready File (\*.brf) **Note:** When BrailleBlaster opens a BRF,
-it opens in the \[\[#Previewing Your File as an Embossed Braille
-Document\|Braille Preview\]\] window and no changes can be made to the
-file.
+- LaTeX files (\*.tex)
 
-</li>
+- Text files (\*.txt)
 
-<li>
+- XHTML files (\*.xhtml or \*.xhtm or \*.xht)
 
-Braille text (\*.brl)
+- NIMAS XML files (\*.xml)
 
-</li>
-
-<li>
-
-Microsoft Word files (\*.docx)
-
-</li>
-
-<li>
-
-EPUB e-books (\*.epub)
-
-</li>
-
-<li>
-
-HTML files (\*.htm or \*.html)
-
-</li>
-
-<li>
-
-Markdown files (\*.md)
-
-</li>
-
-<li>
-
-Open Document files (\*.odt)
-
-</li>
-
-<li>
-
-LaTeX files (\*.tex)
-
-</li>
-
-<li>
-
-Text files (\*.txt)
-
-</li>
-
-<li>
-
-XHTML files (\*.xhtml or \*.xhtm or \*.xht)
-
-</li>
-
-<li>
-
-NIMAS XML files (\*.xml)
-
-</li>
-
-<li>
-
-NIMAS zipped files (\*.zip)
-
-</li>
-
-</ul>
-
-}}
+- NIMAS zipped files (\*.zip)
 
 ##### Using a NIMAS XML File
 
@@ -482,20 +403,9 @@ file.
 
 ![Go To window with Volume drop-down highlighted](gotopagevolumes.PNG "Go To window with Volume drop-down highlighted")
 
-{{html
+3.  Type the desired page number in the textbox and select Go To to complete
+    the action.
 
-<ol>
-
-<li value=3>
-
-Type the desired page number in the textbox and select Go To to complete
-the action.
-
-</li>
-
-</ol>
-
-}}  
 **Note:** If you have made changes to the page numbers in your file, you
 can also quickly navigate to those pages you have changed through the
 Page Change List in the Page Number Dialog. See \[\[#Viewing Page Number
@@ -563,19 +473,7 @@ for no running head, as it is not needed for all transcriptions.
 
 ![Running Head window; Enter Title radio button selected](runninghead.PNG "Running Head window; Enter Title radio button selected")
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Select OK to save your changes.
-
-</li>
-
-</ol>
-
-}}
+3.  Select OK to save your changes.
 
 **Note:** Before entering the Running Head, you should confirm that the
 running head length fits at the top of the page and works for all print
@@ -598,19 +496,7 @@ users to print the braille view for quick review.
 
 ![Print window; Red arrow pointing at Find Printer button](findaprinter.PNG "Print window; Red arrow pointing at Find Printer button")
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Select the Print button to print the Print View of your document.
-
-</li>
-
-</ol>
-
-}}
+3.  Select the Print button to print the Print View of your document.
 
 #### Printing a Document ![Print icon](printicon.PNG "Print icon")
 
@@ -621,19 +507,7 @@ Select the Print button to print the Print View of your document.
 
 ![Print window; printer from list selected](printmenu.PNG "Print window; printer from list selected")
 
-{{html
-
-<ol>
-
-<li value=4>
-
-Click the Print button to send your file to the printer.
-
-</li>
-
-</ol>
-
-}}
+4.  Click the Print button to send your file to the printer.
 
 #### Setting up an Embosser
 
@@ -642,27 +516,11 @@ Click the Print button to send your file to the printer.
 
 ![Settings window; Embosser tab](embossersettings.PNG "Settings window; Embosser tab")
 
-{{html
+2.  Complete the fields in the Edit embosser window to configure your
+    embosser profile.
 
-<ol>
-
-<li value=2>
-
-Complete the fields in the Edit embosser window to configure your
-embosser profile.
-
-</li>
-
-<li>
-
-Click OK to complete your embosser profile set up or click Cancel to
-close the window without saving any changes.
-
-</li>
-
-</ol>
-
-}}
+3.  Click OK to complete your embosser profile set up or click Cancel to
+    close the window without saving any changes.
 
 ![Edit embosser configuration window](editembosser.PNG "Edit embosser configuration window")
 
@@ -797,39 +655,15 @@ Embosser\]\], you can begin the process of embossing your file.
 prompted to set up a profile for your embosser. See \[\[#Setting up an
 Embosser\|Setting up an Embosser\]\].
 
-{{html
-
-<ol>
-
-<li value=2>
-
-Select your embosser, the number of copies you wish to emboss, as well
-as the page range (All or a range between 1 and the final page of the
-document).
-
-</li>
-
-</ol>
-
-}}
+2.  Select your embosser, the number of copies you wish to emboss, as well
+    as the page range (All or a range between 1 and the final page of the
+    document).
 
 **Note:** You can change the embosser settings at any time by clicking
 the Manage Embossers button, which opens \[\[#Setting up an
 Embosser\|Embosser Settings\]\] window.
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Click OK to emboss or click Cancel to close the window.
-
-</li>
-
-</ol>
-
-}}
+3.  Click OK to emboss or click Cancel to close the window.
 
 ## Automated Features and Tools
 
@@ -850,35 +684,15 @@ To create a table manually:
 
 ![table editor window](inserttable.PNG "table editor window")
 
-{{html
+3.  In the lower right corner of the screen there are two textboxes labeled
+    Rows and Columns. The default is 3 rows and 3 columns, but you can add
+    or remove rows and columns by entering the number of Rows and Columns
+    you want your table to have.
 
-<ol>
+4.  Begin adding the text for each entry.
 
-<li value=3>
-
-In the lower right corner of the screen there are two textboxes labeled
-Rows and Columns. The default is 3 rows and 3 columns, but you can add
-or remove rows and columns by entering the number of Rows and Columns
-you want your table to have.
-
-</li>
-
-<li>
-
-Begin adding the text for each entry.
-
-</li>
-
-<li>
-
-(Optional step) To add Emphasis or a different Translation, use the
-dropdown menus from the toolbar.
-
-</li>
-
-</ol>
-
-}}
+5.  (Optional step) To add Emphasis or a different Translation, use the
+    dropdown menus from the toolbar.
 
 Tools: You can Swap Columns and Rows for better table fit; Add Emphasis
 to All or Add Math Translation to All to change all entries at once; or
@@ -908,22 +722,10 @@ Note: The keyboard shortcuts for creating Emphasis and making
 Translation changes are the same in the Table Editor as they are in the
 \[\[#Toggle Views\|Print View\]\] of BrailleBlaster.
 
-{{html
-
-<ol>
-
-<li value=6>
-
-Check that the Table type in the lower left corner of the window is on
-Auto and select Save. Your table is automatically formatted into the
-style type of table BrailleBlaster thinks is the best fit for the amount
-and length of the information in your table.
-
-</li>
-
-</ol>
-
-}}
+6.  Check that the Table type in the lower left corner of the window is on
+    Auto and select Save. Your table is automatically formatted into the
+    style type of table BrailleBlaster thinks is the best fit for the amount
+    and length of the information in your table.
 
 #### Creating Formatted Tables
 
@@ -1062,19 +864,7 @@ To edit a Listed table:
 
 ![table editor window; listed table; TN heading example](listedtableTN.PNG "table editor window; listed table; TN heading example")
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Click Ok to return to the Table Editor.
-
-</li>
-
-</ol>
-
-}}
+3.  Click Ok to return to the Table Editor.
 
 ##### Edit a Stairstep Table
 
@@ -1097,19 +887,7 @@ needed.
 1-1, 3-3, 5-5, etc.: These next fields proceed in the standard Stairstep
 format. Each of these fields can be edited as needed.
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Click Ok to return to the Table Editor.
-
-</li>
-
-</ol>
-
-}}
+3.  Click Ok to return to the Table Editor.
 
 ##### Edit a Linear Table
 
@@ -1133,19 +911,7 @@ automatically placed here in order, from left to right, with a colon
 following the first column heading and a semicolon following each
 additional heading.
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Click Ok to return to the Table Editor.
-
-</li>
-
-</ol>
-
-}}
+3.  Click Ok to return to the Table Editor.
 
 #### Reformatting Tables
 
@@ -1207,20 +973,8 @@ To insert a line number to Prose:
     **Note:** Wrap Prose does not affect the text other than allowing it
     to display line numbers.
 
-{{html
-
-<ol>
-
-<li value=4>
-
-Choose how to number the lines using either the Line Number or Increment
-by fields:
-
-</li>
-
-</ol>
-
-}}
+4.  Choose how to number the lines using either the Line Number or Increment
+    by fields:
 
 Line Number: Use this field to set the initial line number for your
 text. Line numbers cannot have more than 10 digits. The default is 1.
@@ -1233,20 +987,8 @@ a line number after the first, the number increases by 5. So you have 5
 for the second line number, 10 for the third, 15 for the fourth, and so
 on.
 
-{{html
-
-<ol>
-
-<li value=5>
-
-Select Insert OR use the keyboard shortcut (F2) to place those line
-numbers in the text.
-
-</li>
-
-</ol>
-
-}}
+5.  Select Insert OR use the keyboard shortcut (F2) to place those line
+    numbers in the text.
 
 #### Editing Line Numbers
 
@@ -1269,19 +1011,7 @@ To edit a line number:
 **Note:** If BrailleBlaster cannot find any more line numbers, the Edit
 Line Number window automatically closes.
 
-{{html
-
-<ol>
-
-<li value=6>
-
-Click DONE, which closes the dialog.
-
-</li>
-
-</ol>
-
-}}
+6.  Click DONE, which closes the dialog.
 
 ### Making Math
 
@@ -1431,27 +1161,11 @@ To make a linear equation:
     - Search: Here you can search for an ASCII Math symbol by typing it
       into the textbox and clicking OK.
 
-{{html
+3.  Select the Insert button to put your text in BrailleBlaster.
 
-<ol>
-
-<li value=3>
-
-Select the Insert button to put your text in BrailleBlaster.
-
-</li>
-
-<li>
-
-(Optional step) Choose Replace Current Math to replace a previous entry
-of math that was made with your current entry. Select Previous Math or
-Next Math to navigate through the math elements in your document.
-
-</li>
-
-</ol>
-
-}}
+4.  (Optional step) Choose Replace Current Math to replace a previous entry
+    of math that was made with your current entry. Select Previous Math or
+    Next Math to navigate through the math elements in your document.
 
 **Note:** You can also make the ASCII Math Hub full screen by choosing
 Full Screen in the Settings drop-down menu.
@@ -1742,34 +1456,14 @@ required amount of space for a graphic within the text.
 **Note:** The blank lines will be inserted into the document before the
 cursor.
 
-{{html
+3.  Go to Insert \> Image Placeholder. This action will bring up a window.
 
-<ol>
+4.  In the window, a textbox is shown with the label: Number of lines
+    (\<25). Type the number of lines you need for the graphic, but it must
+    be a number less than 25.
 
-<li value=3>
-
-Go to Insert \> Image Placeholder. This action will bring up a window.
-
-</li>
-
-<li>
-
-In the window, a textbox is shown with the label: Number of lines
-(\<25). Type the number of lines you need for the graphic, but it must
-be a number less than 25.
-
-</li>
-
-<li>
-
-Once you have typed the number you need, select Submit to add in the
-lines or Cancel to go back to the document without making any changes.
-
-</li>
-
-</ol>
-
-}}
+5.  Once you have typed the number you need, select Submit to add in the
+    lines or Cancel to go back to the document without making any changes.
 
 See also the sections on \[\[#Creating Facing Pages\|Creating Facing
 Pages\]\] and \[\[#Adding Blank Pages\|Adding Blank Pages\]\], as these
@@ -1877,21 +1571,9 @@ To remove a style:
 to select. If this occurs, you must apply another style instead of using
 this tool.
 
-{{html
-
-<ol>
-
-<li value=5>
-
-After selecting Unwrap Element, the text is formatted as Body Text, the
-default style in BrailleBlaster, which presents text as indented
-paragraphs with margins of 3-1.
-
-</li>
-
-</ol>
-
-}}
+5.  After selecting Unwrap Element, the text is formatted as Body Text, the
+    default style in BrailleBlaster, which presents text as indented
+    paragraphs with margins of 3-1.
 
 ##### Adjusting the Number of Style Levels:
 
@@ -2167,38 +1849,18 @@ To change a print page indicator:
 
 ![page number dialog window; edit page number tab; print page indicator tab](pagenumberdialog.PNG "page number dialog window; edit page number tab; print page indicator tab")
 
-{{html
+3.  Change the number in the textbox (which displays the current print page
+    number) to the desired number. The page number can be presented in
+    Direct or Uncontracted braille. You can also have a print page number
+    that is a combination of two print page numbers separated by a hyphen.
+    This changes the first page number and all continuation pages.
 
-<ol>
+4.  If you have NOT inserted a hyphen into the Change Previous Print Page
+    Indicator textbox, skip steps 5 and 6: select Ok to save your changes or
+    Cancel to leave without saving.
 
-<li value=3>
-
-Change the number in the textbox (which displays the current print page
-number) to the desired number. The page number can be presented in
-Direct or Uncontracted braille. You can also have a print page number
-that is a combination of two print page numbers separated by a hyphen.
-This changes the first page number and all continuation pages.
-
-</li>
-
-<li>
-
-If you have NOT inserted a hyphen into the Change Previous Print Page
-Indicator textbox, skip steps 5 and 6: select Ok to save your changes or
-Cancel to leave without saving.
-
-</li>
-
-<li>
-
-If you HAVE inserted a hyphen into the Change Previous Print Page
-Indicator textbox, the Runover Page Numbers options become available.
-
-</li>
-
-</ol>
-
-}}
+5.  If you HAVE inserted a hyphen into the Change Previous Print Page
+    Indicator textbox, the Runover Page Numbers options become available.
 
 - Combined: This option causes the print page runovers to appear as
   hyphenated numbers.
@@ -2209,21 +1871,9 @@ Indicator textbox, the Runover Page Numbers options become available.
 print page numbers found in [Braille Formats, 2016 Section
 1.11](http://www.brailleauthority.org/formats/formats2016.html).
 
-{{html
-
-<ol>
-
-<li value=6>
-
-After you have selected the Runover Page Number option that is
-appropriate for your document, select Ok to save your changes or Cancel
-to leave without saving.
-
-</li>
-
-</ol>
-
-}}
+6.  After you have selected the Runover Page Number option that is
+    appropriate for your document, select Ok to save your changes or Cancel
+    to leave without saving.
 
 ##### Changing Print Page Numbers
 
@@ -2235,36 +1885,20 @@ To change a print page number:
 
 ![page number dialog window; edit page number tab; print page number tab](pagenumberdialogprintpage.PNG "page number dialog window; edit page number tab; print page number tab")
 
-{{html
+3.  Enter the appropriate changes into one or both of the textbox fields.
+    **Note:** All numbers must be entered in ASCII. There are two textbox
+    fields to fill in:
 
-<ol>
+    Continuation Letter: You can use this textbox to change the Continuation
+    Letter from what is shown (e.g., b) to whatever letter is needed (e.g.,
+    c). All page number runovers that follow automatically update
+    accordingly. This is useful if your agency has special requirements for
+    numbering blank pages.
 
-<li value=3>
+    Page Number: Only changes that instance of the print page number,
+    without changing the surrounding page numbers.
 
-Enter the appropriate changes into one or both of the textbox fields.
-**Note:** All numbers must be entered in ASCII. There are two textbox
-fields to fill in:
-
-Continuation Letter: You can use this textbox to change the Continuation
-Letter from what is shown (e.g., b) to whatever letter is needed (e.g.,
-c). All page number runovers that follow automatically update
-accordingly. This is useful if your agency has special requirements for
-numbering blank pages.
-
-Page Number: Only changes that instance of the print page number,
-without changing the surrounding page numbers.
-
-</li>
-
-<li>
-
-Select Ok to save your changes or Cancel to leave without saving.
-
-</li>
-
-</ol>
-
-}}
+4.  Select Ok to save your changes or Cancel to leave without saving.
 
 ##### Changing Braille Page Numbers
 
@@ -2276,26 +1910,10 @@ To change braille page numbers:
 
 ![page number dialog window; edit page number tab; braille page number tab](pagenumberdialogbraillepage.PNG "page number dialog window; edit page number tab; braille page number tab")
 
-{{html
+3.  Enter the appropriate braille page number for the current page.
 
-<ol>
-
-<li value=3>
-
-Enter the appropriate braille page number for the current page.
-
-</li>
-
-<li>
-
-Choose Yes for that page to have a \[\[#Setting a Running Head\|Running
-Head\]\], or No if not.
-
-</li>
-
-</ol>
-
-}}
+4.  Choose Yes for that page to have a \[\[#Setting a Running Head\|Running
+    Head\]\], or No if not.
 
 Sometimes you may need to change the type of braille page number you
 want for your document.
@@ -2307,45 +1925,21 @@ To change the type of braille page number:
 
 ![page number dialog window; edit page number tab; page number type tab](pagenumberdialogpagenumbertype.PNG "page number dialog window; edit page number tab; page number type tab")
 
-{{html
+2.  Select one of three options from the drop-down menu:
 
-<ol>
+    Normal: The braille page number shows the ordinal number.
 
-<li value=2>
+    T-page: The braille page number starts with the letter “t” for
+    transcriber-generated pages.
 
-Select one of three options from the drop-down menu:
-
-Normal: The braille page number shows the ordinal number.
-
-T-page: The braille page number starts with the letter “t” for
-transcriber-generated pages.
-
-P-page: The braille page number starts with the letter “p” for
-preliminary pages.
-
-</li>
-
-</ol>
-
-}}
+    P-page: The braille page number starts with the letter “p” for
+    preliminary pages.
 
 **Note:** Once you change the braille page type, the braille page
 numbers continue to appear as that type until a new braille page number
 type is selected.
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Select Ok to save your changes or Cancel to leave without saving.
-
-</li>
-
-</ol>
-
-}}
+3.  Select Ok to save your changes or Cancel to leave without saving.
 
 #### Deleting Page Numbers
 
@@ -2379,19 +1973,7 @@ To delete a print page:
 **Example:** If you delete print page c5, the current c5 no longer has a
 print page number, and the next page, d5, becomes print page c5.
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Select Ok to save your changes or Cancel to leave without saving.
-
-</li>
-
-</ol>
-
-}}
+3.  Select Ok to save your changes or Cancel to leave without saving.
 
 ![page number dialog window; edit page number tab; print page number tab; red arrow pointing at delete page button](pagenumberdialogprintpagedelete.PNG "page number dialog window; edit page number tab; print page number tab; red arrow pointing at delete page button")
 
@@ -2628,19 +2210,7 @@ To make a braille translation correction:
 
 ![correct translation window with print and braille example](correcttranslationexample.jpg "correct translation window with print and braille example")
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Choose one of three options appropriate to the correction of the text:
-
-</li>
-
-</ol>
-
-}}
+3.  Choose one of three options appropriate to the correction of the text:
 
 Define New Character: Creates a new character.
 
@@ -2648,33 +2218,13 @@ Correct Character: Corrects an improperly translated character.
 
 Correct Word: Corrects a proper noun or foreign word.
 
-{{html
+4.  Select your entry method for typing the correct braille: Six Key or
+    ASCII.
 
-<ol>
+5.  Type the corrected braille into the Braille textbox.
 
-<li value=4>
-
-Select your entry method for typing the correct braille: Six Key or
-ASCII.
-
-</li>
-
-<li>
-
-Type the corrected braille into the Braille textbox.
-
-</li>
-
-<li>
-
-Select one of two options for saving your translation correction or
-Cancel to leave without making changes:
-
-</li>
-
-</ol>
-
-}}
+6.  Select one of two options for saving your translation correction or
+    Cancel to leave without making changes:
 
 Save Translation Locally: Allows you to save to a locally designated
 file on your computer. This option is for personal translation options.
@@ -2695,29 +2245,13 @@ To view past braille translation corrections:
 
 ![corrected translations window](correcttranslationviewcorrections.PNG "corrected translations window")
 
-{{html
+2.  Select the Edit Translation button to make edits to translations you
+    have previously entered OR select a translation from the list and click
+    the Delete Entry button to delete translations that are no longer
+    needed.
 
-<ol>
-
-<li value=2>
-
-Select the Edit Translation button to make edits to translations you
-have previously entered OR select a translation from the list and click
-the Delete Entry button to delete translations that are no longer
-needed.
-
-</li>
-
-<li>
-
-Select Cancel to return to the Correct Braille Translation window
-without making any changes.
-
-</li>
-
-</ol>
-
-}}
+3.  Select Cancel to return to the Correct Braille Translation window
+    without making any changes.
 
 ### Finding and Replacing Text and Styles
 
@@ -2734,19 +2268,7 @@ To find text in your document:
 
 ![find and replace window with example; find button selected](find.jpg "find and replace window with example; find button selected")
 
-{{html
-
-<ol>
-
-<li value=3>
-
-(Optional step) Select one or both options to narrow down the search:
-
-</li>
-
-</ol>
-
-}}
+3.  (Optional step) Select one or both options to narrow down the search:
 
 - Match Case: Only searches for the text as you type it in regard to
   capitalization.  
@@ -2764,34 +2286,14 @@ To find text in your document:
   a word, and ignores results like “theater,” “them,” “bathe,” and so
   on.
 
-{{html
+4.  Select the Find button to search for an instance of the text. The next
+    instance of the text is highlighted in the Print View.
 
-<ol>
+5.  (Optional step) Continue using the Find button to cycle through the
+    document. You can also cycle through the document forwards or backwards
+    by selecting one of those options.
 
-<li value=4>
-
-Select the Find button to search for an instance of the text. The next
-instance of the text is highlighted in the Print View.
-
-</li>
-
-<li>
-
-(Optional step) Continue using the Find button to cycle through the
-document. You can also cycle through the document forwards or backwards
-by selecting one of those options.
-
-</li>
-
-<li>
-
-Select Close when finished.
-
-</li>
-
-</ol>
-
-}}
+6.  Select Close when finished.
 
 #### Replacing Text
 
@@ -2823,57 +2325,21 @@ checkboxes.
   a word, and ignores results like “theater,” “them,” “bathe,” and so
   on.
 
-{{html
+4.  Type the replacement text in the Replace With textbox.
 
-<ol>
+5.  Select the Find button to search for instances of the text.
 
-<li value=4>
-
-Type the replacement text in the Replace With textbox.
-
-</li>
-
-<li>
-
-Select the Find button to search for instances of the text.
-
-</li>
-
-<li>
-
-Select the Replace button to replace that instance of text in the Find
-box.
-
-</li>
-
-</ol>
-
-}}
+6.  Select the Replace button to replace that instance of text in the Find
+    box.
 
 ![find and replace window with example](findreplace.jpg "find and replace window with example")
 
-{{html
+7.  Pressing Replace again moves you to the next instance of the word in the
+    Find box and pressing it once more replaces the text. You can continue
+    that way, OR you can select Replace All, changing ALL of the instances
+    at once without clicking through each one.
 
-<ol>
-
-<li value=7>
-
-Pressing Replace again moves you to the next instance of the word in the
-Find box and pressing it once more replaces the text. You can continue
-that way, OR you can select Replace All, changing ALL of the instances
-at once without clicking through each one.
-
-</li>
-
-<li>
-
-Select Close when you are finished.
-
-</li>
-
-</ol>
-
-}}
+8.  Select Close when you are finished.
 
 #### Finding Formatted Text
 
@@ -2918,65 +2384,25 @@ The three options have an Add button and Not radio buttons.
 
 ![formatting window with not Heading 1 highlighted](findnotheading1.jpg "formatting window with not Heading 1 highlighted")
 
-{{html
+3.  Styles, Containers, and Text Attributes each have lists of options.
+    Select whatever Formatting is appropriate.
 
-<ol>
+4.  Click Add to add Styles, Containers or Text Attributes to the Find box.
 
-<li value=3>
-
-Styles, Containers, and Text Attributes each have lists of options.
-Select whatever Formatting is appropriate.
-
-</li>
-
-<li>
-
-Click Add to add Styles, Containers or Text Attributes to the Find box.
-
-<p>
-
-This action adds the selected item to the textbox under Find. If you
-decide you do not want an item included in your Formatting, select Reset
-to clear the Find box.
-
-</p>
-
-</li>
-
-</ol>
-
-}}
+    This action adds the selected item to the textbox under Find. If you
+    decide you do not want an item included in your Formatting, select Reset
+    to clear the Find box.
 
 **Note:** Only one style can be added or removed at a time. Clicking a
 different style and then the Add button only changes the style selected
 in the text box.
 
-{{html
+5.  Click Close Formatting to return to the Find and Replace window.
 
-<ol>
+    The Formatting you have selected now appears in a text box under Find
+    Text.
 
-<li value=5>
-
-Click Close Formatting to return to the Find and Replace window.
-
-<p>
-
-The Formatting you have selected now appears in a text box under Find
-Text.
-
-</p>
-
-</li>
-
-<li>
-
-When finished, click Close to exit the Find and Replace window.
-
-</li>
-
-</ol>
-
-}}
+6.  When finished, click Close to exit the Find and Replace window.
 
 #### Replacing Formatted Text
 
@@ -3006,62 +2432,26 @@ Radio button.
   indicate the style you are looking for in Find and the style you are
   replacing with in Replace.
 
-{{html
+3.  Styles and Text Attributes have lists of options. Select whatever
+    Formatting is appropriate.
 
-<ol>
+4.  Click on the Add button to add the Styles or Text Attributes to the
+    Replace box.
 
-<li value=3>
+    This action adds the selected item to the textbox under Replace. If you
+    decide you do not want an item included in your Formatting, select Reset
+    to clear the Replace box.
 
-Styles and Text Attributes have lists of options. Select whatever
-Formatting is appropriate.
+    Note: Only one style can be added or removed at a time. Clicking a
+    different style and then the Add button simply replaces the style
+    selected in the bottom text box.
 
-</li>
+5.  Select Close Formatting to return to the Find and Replace window.
 
-<li>
+    The Formatting you have selected now appears in a text box under Replace
+    with.
 
-Click on the Add button to add the Styles or Text Attributes to the
-Replace box.
-
-<p>
-
-This action adds the selected item to the textbox under Replace. If you
-decide you do not want an item included in your Formatting, select Reset
-to clear the Replace box.
-
-</p>
-
-<p>
-
-Note: Only one style can be added or removed at a time. Clicking a
-different style and then the Add button simply replaces the style
-selected in the bottom text box.
-
-</p>
-
-</li>
-
-<li>
-
-Select Close Formatting to return to the Find and Replace window.
-
-<p>
-
-The Formatting you have selected now appears in a text box under Replace
-with.
-
-</p>
-
-</li>
-
-<li>
-
-When finished, click Close to exit the Find and Replace window.
-
-</li>
-
-</ol>
-
-}}
+6.  When finished, click Close to exit the Find and Replace window.
 
 #### Resetting Find and Replace
 
@@ -3125,19 +2515,7 @@ To keep, hide, or remove production notes:
 depending on what you need in your file: Keep All, Hide All, or Remove
 All.
 
-{{html
-
-<ol>
-
-<li value=3>
-
-Click Apply to save your choice OR Cancel to leave the window.
-
-</li>
-
-</ol>
-
-}}
+3.  Click Apply to save your choice OR Cancel to leave the window.
 
 #### Navigating A NIMAS File
 
