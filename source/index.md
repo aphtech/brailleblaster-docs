@@ -3111,7 +3111,7 @@ different options and some recommended values for some embosser models.
 | Phoenix Silver    | \r\n        | \r\n\f      | \x1a   |
 | Cyclone           | \r\n        | \r\n\f      | \x1a   |
 | Trident           | \r\n        | \r\n\f      | \x1a   |
-| Book Maker        | \r\n        | \r\n\f      |        |
+| BookMaker         | \r\n        | \r\n\f      |        |
 | Braille Express   | \r\n        | \r\n\f      |        |
 | Thomas            | \r\n        | \r\n\f      |        |
 | Thomas Pro        | \r\n        | \r\n\f      |        |
