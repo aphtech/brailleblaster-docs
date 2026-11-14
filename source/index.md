@@ -1259,19 +1259,13 @@ review the settings to ensure the best translation.
 - Add Arrows to Line: Puts arrows on the beginning and end of your
   number line.
 
-<!-- -->
-
 - Stretch Across Page: Stretches the number line across the entire
   braille page. By default, BrailleBlaster tries to use the minimum
   number of cells to fit your number line on the page.
 
-<!-- -->
-
 - Remove Leading Zeros: When your number line has decimals, Remove
   Leading Zeros omits the zeros that appear before the decimal. For
   example, 0.5 appears as .5 in braille.
-
-<!-- -->
 
 - Number Line View: Sets whether your number line appears as math or
   plain text:
@@ -1281,15 +1275,11 @@ review the settings to ensure the best translation.
     tick marks on the number line. This adds the option Line Marker,
     which allows up to 10 markers along the number line.
 
-<!-- -->
-
 - Interval/Points: Creates either Points along the number line or an
   Interval along a segment of the number line.
   - Points: Creates points along the number line
   - Interval: Creates a line segment on the number line
   - None: Removes any Intervals or Points from the number line
-
-<!-- -->
 
 - Start Interval Type: Inserts a symbol at the start of your line
   segment. Your options are:
@@ -1299,8 +1289,6 @@ review the settings to ensure the best translation.
     ![start interval type; full circle example](spatialmathstartintervalfull.PNG "start interval type; full circle example")
   - None:  
     ![start interval type; interval none example](spatialmathstartintervalnone.PNG "start interval type; interval none example")
-
-<!-- -->
 
 - End Interval Type: Creates a symbol at the end of your line segment.
   Your options are:
@@ -1340,12 +1328,8 @@ the settings to ensure the best translation.
   - ASCII Math
   - Literary
 
-<!-- -->
-
 - Add Ellipsis to Blank Cells: Automatically adds ellipses to blank
   spaces in your Matrix.
-
-<!-- -->
 
 - Grouping Device: Allows you to change which grouping indicator
   encloses your Matrix cells. The options include:
@@ -1357,8 +1341,6 @@ the settings to ensure the best translation.
   - Big Parentheses
   - Big Brace
   - Big Vertical Bar
-
-<!-- -->
 
 - Wide Overflow Style: Automatically used when you enter large amounts
   of text in the Matrix cells or there are many Matrix cells.
@@ -1393,8 +1375,6 @@ review the settings to ensure the best translation.
   - Fraction Template
   - Division Template
 
-<!-- -->
-
 - Operator: Allows you to change the operation sign you want to use in your
   equation. You can also change your operator from the drop-down menu of
   the text area.
@@ -1402,12 +1382,8 @@ review the settings to ensure the best translation.
   - Minus
   - Multiply
 
-<!-- -->
-
 - Operands: Customizes the number of operands in your equation, up to
   20.
-
-<!-- -->
 
 - Solution: Allows you to enter the solution for the equation to your
   template.
@@ -2274,8 +2250,6 @@ To find text in your document:
   BrailleBlaster only finds instances of the fully capitalized
   characters “THE” and ignores any others, like “The” or “the.”
 
-<!-- -->
-
 - Whole word: Only searches for instances of the text that are preceded
   and followed by a space, rather than instances of the characters
   within a longer word.  
@@ -2369,8 +2343,6 @@ The three options have an Add button and Not radio buttons.
   finds the word “The” if it appears within a Heading 1 style and
   ignores all other instances.
 
-<!-- -->
-
 - Not Radio Buttons: The behavior of the Not button is a little more
   complicated. It finds all instances of the text unless it has the
   selected formatting.  
@@ -2423,8 +2395,6 @@ To replace formatted text:
       **Example:** If you add “Heading 1” to the Replace box, your search
       replaces the formatting of every instance of “The” to be within the
       Heading 1 style.
-
-    <!-- -->
 
     - Remove: You cannot remove a style, but you can replace it. You
       indicate the style you are looking for in Find and the style you are
