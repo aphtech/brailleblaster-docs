@@ -93,7 +93,7 @@ BrailleBlaster 3.2.5 commit: 1a2b3c4 built: 2026-10-01 14:30:00
 
 Type the name of a file after the launcher name to start BrailleBlaster
 with that file open. This works with any file type BrailleBlaster can
-open (see Opening Files).
+open (see {ref}`Opening Files <opening-files>`).
 
 ```text
 brailleblaster-cli "C:\Users\me\Documents\Chapter 1.docx"
