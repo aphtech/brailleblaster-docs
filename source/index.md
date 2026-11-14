@@ -2323,7 +2323,7 @@ To find formatted text:
 2.  Click Formatting to open the types of Formatting for Find and for
     Replace.
 
-The three types of formatting that can be changed are:
+The three types of formatting that can be searched for are:
 
 - Styles: Focuses on Styles of text and margins.
 - Containers: Focuses on other boxes of text such as a box or full color
