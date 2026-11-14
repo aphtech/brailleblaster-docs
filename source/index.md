@@ -1546,7 +1546,7 @@ this tool.
     default style in BrailleBlaster, which presents text as indented
     paragraphs with margins of 3-1.
 
-##### Adjusting the Number of Style Levels:
+##### Adjusting the Number of Style Levels
 
 You can adjust the number of Style Levels that appear for each style
 with multiple levels. The default number of levels displayed is five,
