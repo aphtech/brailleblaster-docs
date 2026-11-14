@@ -3108,7 +3108,7 @@ different options and some recommended values for some embosser models.
 | Model             | End of line | End of page | Footer |
 |-------------------|-------------|-------------|--------|
 | Phoenix Gold      | \r\n        | \r\n\f      | \x1a   |
-| Phoenix silver    | \r\n        | \\r\n\f     | \x1a   |
+| Phoenix Silver    | \r\n        | \r\n\f      | \x1a   |
 | Cyclone           | \r\n        | \r\n\f      | \x1a   |
 | Trident           | \r\n        | \r\n\f      | \x1a   |
 | Book Maker        | \r\n        | \r\n\f      |        |
