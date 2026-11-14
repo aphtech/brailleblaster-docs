@@ -517,7 +517,7 @@ currently available.
 
 ![Settings window; Embosser tab](embossersettings.PNG "Settings window; Embosser tab")
 
-2.  Complete the fields in the Edit embosser window to configure your
+2.  Complete the fields in the Edit embosser configuration window to configure your
     embosser profile.
 
 3.  Click OK to complete your embosser profile set up or click Cancel to
@@ -659,7 +659,7 @@ prompted to set up a profile for your embosser. See {ref}`Setting Up an Embosser
     document).
 
 **Note:** You can change the embosser settings at any time by clicking
-the Manage Embossers button, which opens {ref}`Embosser Settings <setting-up-an-embosser>` window.
+the Manage Embossers button, which opens the {ref}`Embosser Settings <setting-up-an-embosser>` window.
 
 3.  Click OK to emboss or click Cancel to close the window.
 
@@ -843,7 +843,7 @@ not exceed the width of the braille page.
 ##### Edit a Listed Table
 
 When the Listed table style is applied, a button appears to the right of
-the drop-down menu labeled Create Transcriber’s Note Heading.
+the drop-down menu labeled Create Transcriber Note Heading.
 
 ![table editor window; listed table; create transcriber note heading indicated with red arrow](tablelistedTN.PNG "table editor window; listed table; create transcriber note heading indicated with red arrow")
 
@@ -1022,7 +1022,7 @@ video](https://www.youtube.com/watch?v=a0Ddg3UlXvo)!
 
 BrailleBlaster provides support for both UEB Technical Material and UEB
 in Nemeth Contexts. You can select your default math translation table
-from the Settings \> Translation menu.
+from the Settings \> Translation Settings menu item.
 
 Document types that are supported by Pandoc and include LaTeX are also
 supported by BrailleBlaster. LaTeX documents opened in BrailleBlaster
@@ -1240,7 +1240,7 @@ according to your edits.
 
 ##### Editing Math Number Lines
 
-Before you enter your Number Line information in the Spatial Editor,
+Before you enter your Number Line information in the Spatial Math Editor,
 review the settings to ensure the best translation.
 
 ###### Settings Specific to Number Lines
@@ -1319,7 +1319,7 @@ into your file at the location of the cursor.
 
 ##### Editing Matrices
 
-Before you enter your Matrix information in the Spatial Editor, review
+Before you enter your Matrix information in the Spatial Math Editor, review
 the settings to ensure the best translation.
 
 ###### Settings Specific to Matrices
@@ -1369,7 +1369,7 @@ your equations and customize them to fit your needs.
 
 ###### Settings Specific to Math Templates
 
-Before you enter your Math Template information in the Spatial Editor,
+Before you enter your Math Template information in the Spatial Math Editor,
 review the settings to ensure the best translation.
 
 - Template Type: Changing your template type changes the layout of the
@@ -1400,7 +1400,7 @@ that grid.
 
 ###### Settings for Regular Text
 
-Before you enter your grid information in the Spatial Editor, review the
+Before you enter your grid information in the Spatial Math Editor, review the
 settings to ensure the best translation.
 
 Vertical Alignment: Aligns your grid entries vertically with options:
@@ -2242,7 +2242,7 @@ To find text in your document:
 
 1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
     F).
-2.  Type the text you want to search for into the Find Text textbox.
+2.  Type the text you want to search for into the Find textbox.
 
 ![find and replace window with example; find button selected](find.jpg "find and replace window with example; find button selected")
 
@@ -2254,10 +2254,10 @@ To find text in your document:
   BrailleBlaster only finds instances of the fully capitalized
   characters “THE” and ignores any others, like “The” or “the.”
 
-- Whole word: Only searches for instances of the text that are preceded
+- Whole Word: Only searches for instances of the text that are preceded
   and followed by a space, rather than instances of the characters
   within a longer word.  
-  **Example:** If you search for “the” with Whole word checked,
+  **Example:** If you search for “the” with Whole Word checked,
   BrailleBlaster only finds instances of “the” where it stands alone as
   a word, and ignores results like “theater,” “them,” “bathe,” and so
   on.
@@ -2422,7 +2422,7 @@ To replace formatted text:
 #### Resetting Find and Replace
 
 Click Reset to clear all selected formatting options and checkboxes. The
-most recently searched text remains in the Find Text and Replace with
+most recently searched text remains in the Find and Replace With
 fields.
 
 #### Repeating the Last Search
@@ -3048,7 +3048,7 @@ select the exact model.
 If your embosser model is not listed in BrailleBlaster, or embossing
 does not work correctly when you select your specific embosser model,
 then try the generic text embossing support. Go to Settings \> Embosser
-settings, select your embosser configuration and press the edit button.
+Settings, select your embosser configuration and press the Edit button.
 In your embosser configuration in BrailleBlaster select “Generic” for
 the manufacturer and “Text only” for model.
 
