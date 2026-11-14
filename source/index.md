@@ -1103,7 +1103,7 @@ format. Each of these fields can be edited as needed.
 
 <li value=3>
 
-3\. Click Ok to return to the Table Editor.
+Click Ok to return to the Table Editor.
 
 </li>
 
@@ -1139,7 +1139,7 @@ additional heading.
 
 <li value=3>
 
-3\. Click Ok to return to the Table Editor.
+Click Ok to return to the Table Editor.
 
 </li>
 
