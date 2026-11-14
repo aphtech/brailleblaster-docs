@@ -2996,8 +2996,8 @@ Within the Miscellaneous Styles are several options for Boxes.
 | ALT + END | Open the Book Tree |
 | CTRL + Down | Go to the Next Element |
 | CTRL + Up | Go to the Previous Element |
-| Page Up | Next Page |
-| Page Down | Previous Page |
+| Page Up | Previous Page |
+| Page Down | Next Page |
 | F6 | Go to the next open document |
 | SHIFT + F6 | Go to the previous open document |
 | TYPEFORMS |  |
