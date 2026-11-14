@@ -525,7 +525,7 @@ Go to Settings \> Page Numbers
 
 ![Settings window; Page Numbers tab](pagenumbersettings.PNG "Settings window; Page Numbers tab")
 
-Depending on your agency, they may have different requirements for Page
+Your agency may have different requirements for Page
 Numbers. You can choose the placement of both Braille and Print Page
 numbers, how you want continuation indicators for your print pages, and
 whether you want continuing pages.
@@ -539,11 +539,11 @@ Go to Settings \> Page Properties
 From here you can set your Page Size, Lines Per Page, Cells Per Line,
 and Margins of your document. You can also change whether you want your
 margins to be represented in inches or by cells or lines.  
-The Page Size default is set to 11.5” x 11”; Margins defaults are set to
+The Page Size default is set to 11.5” x 11”; Margin defaults are
 top 0.5”, bottom 0.5”, left margin 1.25”, right margin 0.48”.
 
-The option Interpoint can be set for Yes or No. Setting it for Yes will
-emboss your file on both sides of the page. Setting it for No will
+The option Interpoint can be set to Yes or No. Setting it to Yes will
+emboss your file on both sides of the page. Setting it to No will
 emboss single-sided.
 
 Once you have chosen your desired settings for the Translation Settings,
@@ -946,7 +946,7 @@ heading.
 
 The Listed table style changes the table format so that the Row fields
 become Cell 5 Headings while information in the Column Heading fields
-become the first part of each listed item, followed by a colon, which is
+becomes the first part of each listed item, followed by a colon, which is
 inserted automatically. Information in the column fields is added after
 the colon for each appropriate list item.
 
@@ -1020,11 +1020,11 @@ the drop-down menu labeled Simple Table Options.
       appears on the same line as any runovers in column 1. When
       enabled, materials in column 2 and beyond begin on the same line
       as the runover of the heading in column 1. When disabled, material
-      in column 2 and beyond begin on the same line on which the heading
+      in column 2 and beyond begins on the same line on which the heading
       starts. The default is enabled.
     - Columns widths: Allows control over the cell width of individual
       columns. Choose either default or custom. When custom is selected,
-      a set of editable fields appear below the drop-down menu, showing
+      a set of editable fields appears below the drop-down menu, showing
       each column in the table. (More about column widths following step
       2.)
 2.  Click Ok to return to the Table Editor.
@@ -1298,7 +1298,7 @@ from the Settings \> Translation menu.
 
 Document types that are supported by Pandoc and include LaTeX are also
 supported by BrailleBlaster. LaTeX documents opened in BrailleBlaster
-maintain formatting, math, and so on from the original document and does
+maintain formatting, math, and so on from the original document and do
 not require LaTeX software to be installed on the system.
 
 In some cases there may be packages or specific LaTeX notation not
@@ -1349,7 +1349,7 @@ depending on your needs.
 
 The Nemeth Indicators now appear on the line before and the line after
 your Nemeth material if you chose Nemeth Block, or they appear before
-and after the Nemeth material only separated by a space if you chose
+and after the Nemeth material separated only by a space if you chose
 Nemeth Inline.
 
 ##### Add Numeric Passages
@@ -1493,8 +1493,8 @@ Container specific settings appear under the settings menu after you
 have selected that Container Type. There are general setting options and
 buttons to review before entering your spatial math.
 
-Settings: These change based on your container type and translation. It
-allows for Nemeth Passage Indicators, Grade 1 Passage, or Numeric
+Settings: These change based on your container type and translation. They
+allow for Nemeth Passage Indicators, Grade 1 Passage, or Numeric
 Passage Indicators to be applied inline for the translation it is set
 on.
 
@@ -1503,7 +1503,7 @@ on.
 **Row:** Allows you to customize the rows needed for your Spatial Math
 with three buttons:
 
-Previous: Allows you move to the previous number in the list
+Previous: Allows you to move to the previous number in the list
 
 Next: Allows you to add more rows or move to the next row number in the
 list.
@@ -1513,7 +1513,7 @@ Delete: Removes a row from list.
 **Column:** Allows you to customize the columns needed for your Spatial
 Math with three buttons:
 
-Previous: Allows you move to the previous number in the list
+Previous: Allows you to move to the previous number in the list
 
 Next: Allows you to add more columns or move to the next column number
 in the list.
@@ -1687,7 +1687,7 @@ review the settings to ensure the best translation.
 
 <!-- -->
 
-- Operator: Allows you change the operation sign you want to use in your
+- Operator: Allows you to change the operation sign you want to use in your
   equation. You can also change your operator from the drop-down menu of
   the text area.
   - Plus
@@ -1866,7 +1866,7 @@ and Prose.
 To remove a style:
 
 1.  Have Breadcrumbs displayed in the toolbar. See \[\[#Viewing Applied
-    Styles\|Viewing Applied Styles\]\] for instructions on how this
+    Styles\|Viewing Applied Styles\]\] for instructions on how this is
     done.
 2.  Place your cursor on the text you want to Unwrap.
 3.  Select the container button for the element in Breadcrumbs. The text
@@ -1937,7 +1937,7 @@ only applied to one line at a time.
 
 ##### Keeping Text on the Same Line
 
-Hitting Enter moves the text down to the next line, but it treats it is
+Hitting Enter moves the text down to the next line, but it treats it
 as a new element, like a new paragraph in Body Text or a new item in a
 List. When you don’t want a new element, but need text to stay together,
 you can insert a Line Break. This inserts a break at the location of the
@@ -1999,7 +1999,7 @@ Centered Heading, set the Lines Before value as 3.
 
 To add blank lines:
 
-1.  Select the desired element(s) by highlight it.
+1.  Highlight the desired element(s).
 2.  Go to Styles \> Options.
 3.  Click on the Lines Before or Lines After style option.
 4.  In the window, enter the value (number of lines) in the textbox.
@@ -2184,8 +2184,8 @@ This changes the first page number and all continuation pages.
 <li>
 
 If you have NOT inserted a hyphen into the Change Previous Print Page
-Indicator textbox, you can select Ok to save your changes or Cancel to
-leave without saving and skip steps 5 and 6.
+Indicator textbox, skip steps 5 and 6: select Ok to save your changes or
+Cancel to leave without saving.
 
 </li>
 
@@ -2446,8 +2446,8 @@ Emphasis menu.
 - Bold (Ctrl + B): Adds Bold to a symbol, word, or passage.
 - Italics (Ctrl + I): Adds Italics to a symbol, word, or passage.
 - Underline (Ctrl + U): Adds an Underline to a symbol, word, or passage.
-- Script (Alt + Shift + S): Add Script indicators to a symbol, word, or
-  passage that mimics handwriting in print. The selected text appears
+- Script (Alt + Shift + S): Adds Script indicators to a symbol, word, or
+  passage that mimic handwriting in print. The selected text appears
   light pink in the print view.
 - Transcriber Note Symbols: Although Transcriber’s Note (TN) indicators
   are not a print typeform, they add a special emphasis for the braille
@@ -2491,7 +2491,7 @@ The highlighted text is no longer emphasized.
 ##### Removing All Emphasis from Headings
 
 Headings do not usually need to be emphasized in braille. You can
-manually remove emphasis for each heading, or a use tool to remove
+manually remove emphasis for each heading, or use a tool to remove
 emphasis from all headings in one action.
 
 **Note:** It is advisable to save your work before using this feature.
@@ -2537,7 +2537,7 @@ require it after using this tool.
 
 BrailleBlaster works with a program called LibLouis to give transcribers
 the most accurate translation possible, but sometimes the translation is
-inaccurate and needs be changed. BrailleBlaster has several tools for
+inaccurate and needs to be changed. BrailleBlaster has several tools for
 correcting braille text in your current document and applying it to
 future documents.
 
@@ -2770,9 +2770,8 @@ To find text in your document:
 
 <li value=4>
 
-Select the Find button to search for an instance of the text. The text
-is highlighted in the Print View of your document for further instances
-of the text.
+Select the Find button to search for an instance of the text. The next
+instance of the text is highlighted in the Print View.
 
 </li>
 
@@ -3004,7 +3003,7 @@ Radio button.
 <!-- -->
 
 - Remove: You cannot remove a style, but you can replace it. You
-  indicate the style you are looking in Find and the style you are
+  indicate the style you are looking for in Find and the style you are
   replacing with in Replace.
 
 {{html
@@ -3235,7 +3234,7 @@ found:
   with a suggested word from the list or with a word you type into the
   textbox.
 - Skip: Makes no change to the word and moves on to the next misspelled
-  word. BrailleBlaster continues to recognize the word a spelling error,
+  word. BrailleBlaster continues to recognize the word as a spelling error,
   should you use Spell Check again.
 
 **Styles:** Styles impact the margins of the braille and the use of
@@ -3261,7 +3260,7 @@ turns them on, putting them back on the toolbar.
 
 ## Help
 
-Like any new software program, it is possible to run across some
+As with any software program, you may run across some
 problems in BrailleBlaster from time to time. There are many tools in
 the program for reporting these errors as well as instructions on how to
 use the program more effectively.
@@ -3304,7 +3303,7 @@ troubleshooting.
 Reset BB is included with early releases because of potential conflicts
 that can occur when updating the program. If documents do not open after
 updating, but the previous version of BrailleBlaster worked fine, it is
-likely the cause of one of these conflicts.
+likely caused by one of these conflicts.
 
 **CAUTION:** The Reset BB feature deletes all user data, which includes
 changes to the translation, page settings, and font size. It is not
@@ -3351,7 +3350,7 @@ These styles include some of the simple styles common to transcription.
 
 ### Numeric Styles
 
-Numeric styles apply the margins selected based the indentation of the
+Numeric styles apply the margins selected based on the indentation of the
 first cell of text and the runover position used with no additional
 formatting. They are arranged in submenus based on the indentation,
 ranging from 1 to 11.
@@ -3393,7 +3392,7 @@ within the list, ranging from 1 to 5. Each style begins with the word
 List followed by the number for each level within the list. After the
 number there is a letter indicating the separate margins in each level.
 BrailleBlaster automatically moves entries within a list to immediately
-follow one another, and includes a blank before the first list entry and
+follow one another, and includes a blank line before the first list entry and
 after the last entry.
 
 ![list styles menu](listbuttondropdown.jpg "list styles menu")
@@ -3460,7 +3459,7 @@ Numbering\|Line Numbering\]\].
 
 ### Caption Styles
 
-The style caption does not include transcriber’s notes indicators. These
+The Caption style does not include transcriber’s notes indicators. These
 need to be added to captions, when appropriate.
 
 Transcriber’s Notes are automatically applied to all descriptions. For
@@ -3583,7 +3582,7 @@ while Verse appears like poetry in print (BF 2016 Section 13).
 
 ### Miscellaneous Styles
 
-This selection of style elements include those that do not fit into
+This selection of style elements includes those that do not fit into
 other categories.
 
 It includes the Transcriber’s Notes styles and Box styles. Note that
@@ -3711,7 +3710,7 @@ the manufacturer and “Text only” for model.
 
 When changing to generic text embosser support, it is important you
 correctly configure your embosser’s internal settings for the paper size
-and margins for the document you want to emboss. This will be done by
+and margins for the document you want to emboss. This is done by
 using software provided by your embosser’s manufacturer or by using the
 buttons on the embosser itself. For details on how to alter your
 embosser’s internal settings, please refer to the user guide for your
@@ -3721,7 +3720,7 @@ embosser.
 
 If generic text embosser support has not resolved your embossing issue,
 then it is possible to adjust how generic text embossing support works  
-by altering the advanced embosser options. The values to be used depends
+by altering the advanced embosser options. The values to be used depend
 upon the embosser being used, below is some information about the
 different options and some recommended values for some embosser models.
 
@@ -3752,7 +3751,7 @@ different options and some recommended values for some embosser models.
   Braille. This may be useful if your embosser needs a sequence of bytes
   to configure a mode/setting or simply state the start of an emboss
   job. In most cases it is recommended to keep this empty.
-- Footer: A byte sequence to be sent at the end of a emboss job. For
+- Footer: A byte sequence to be sent at the end of an emboss job. For
   most embossers this should be left blank, however some embossers do
   require a value, see the below embosser specific list for details.
 
