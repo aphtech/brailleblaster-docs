@@ -38,6 +38,7 @@ To change how the toolbar buttons are displayed:
     **Note:** The default for the toolbar buttons is all groupings are
     shown in the toolbar, except for the View and Math tools.
 
+(toggle-views)=
 #### Toggle Views
 
 You can choose to hide or display text views on your screen allowing you
@@ -96,6 +97,7 @@ to appear as simulated braille or ASCII.
 **View Braille Unchecked**  
 ![Braille view with lots of ASCII text](viewbrailleASCII.PNG "Braille view with lots of ASCII text")
 
+(previewing-your-file-as-an-embossed-braille-document)=
 #### Previewing Your File as an Embossed Braille Document
 
 The Braille Preview displays how the file appears as an embossed BRF.
@@ -176,8 +178,7 @@ You can copy text from another document and paste it into
 BrailleBlaster, including special symbols not available on the keyboard.
 All of the text automatically formats into the Body Text style (3-1
 margins). Add additional formatting and print page numbers to your
-document using \[\[#Formatting Styles\|Styles\]\] the \[\[#Adding Print
-Page Numbers\|Page\]\] tool.
+document using {ref}`Styles <formatting-styles>` the {ref}`Page <adding-print-page-numbers>` tool.
 
 ##### Creating an Original Document
 
@@ -203,8 +204,7 @@ BrailleBlaster **except** in NIMAS XML, TXT, BRL, and ZIP file types.
 - BB Archive (\*.bbz)
 
 - Braille Ready File (\*.brf) **Note:** When BrailleBlaster opens a BRF,
-  it opens in the \[\[#Previewing Your File as an Embossed Braille
-  Document\|Braille Preview\]\] window and no changes can be made to the
+  it opens in the {ref}`Braille Preview <previewing-your-file-as-an-embossed-braille-document>` window and no changes can be made to the
   file.
 
 - Braille text (\*.brl)
@@ -239,8 +239,7 @@ manually to ensure the print formatting correctly matches the braille
 formatting. For example, the headings may appear bold throughout the
 print file, but this font attribute is not needed in the braille
 transcription. For more information about working with NIMAS files go to
-the \[\[#Operations Specific To NIMAS Files\|Operations Specific To
-NIMAS Files section\]\].
+the {ref}`Operations Specific To NIMAS Files section <operations-specific-to-nimas-files>`.
 
 If your file contains MathML, it is converted to ASCII Math and
 translated into your chosen math braille code.
@@ -274,8 +273,7 @@ saves your entire document as a single BRF or PEF. It opens the Save
 window and allows you to name your file.
 
 For more information about BRFs within BrailleBlaster, see
-\[\[#Previewing Your File as an Embossed Braille Document\|Previewing
-Your File as an Embossed Braille Document\]\].
+{ref}`Previewing Your File as an Embossed Braille Document <previewing-your-file-as-an-embossed-braille-document>`.
 
 (working-with-multiple-documents)=
 #### Working with Multiple Documents
@@ -352,8 +350,7 @@ BrailleBlaster stops quitting and the remaining documents stay open.
 #### Navigating Files
 
 BrailleBlaster has many tools to help you successfully navigate through
-your file. If you are using a NIMAS file, the \[\[#Navigating A NIMAS
-File\|Book Tree\]\] is the most useful tool for navigation, but other
+your file. If you are using a NIMAS file, the {ref}`Book Tree <navigating-a-nimas-file>` is the most useful tool for navigation, but other
 tools can be used to navigate any file.
 
 ##### Navigating to the Beginning of Your File
@@ -376,8 +373,7 @@ last page.
 
 Go to Page allows you to navigate to a specific page in your document.
 This is helpful for long documents that are difficult to navigate simply
-by scrolling. Alternatively, you can also use the \[\[#Finding and
-Replacing Text and Styles\|Find and Replace\]\] feature to search your
+by scrolling. Alternatively, you can also use the {ref}`Find and Replace <finding-and-replacing-text-and-styles>` feature to search your
 document if you are looking for a specific word or type of formatting in
 your document.
 
@@ -408,8 +404,7 @@ file.
 
 **Note:** If you have made changes to the page numbers in your file, you
 can also quickly navigate to those pages you have changed through the
-Page Change List in the Page Number Dialog. See \[\[#Viewing Page Number
-Changes\|Viewing Page Number Changes\]\] for more details.
+Page Change List in the Page Number Dialog. See {ref}`Viewing Page Number Changes <viewing-page-number-changes>` for more details.
 
 ### Setting up Your Document
 
@@ -440,6 +435,7 @@ Numbers. You can choose the placement of both Braille and Print Page
 numbers, how you want continuation indicators for your print pages, and
 whether you want continuing pages.
 
+(adjusting-page-properties-margins-and-interpoint)=
 #### Adjusting Page Properties, Margins, and Interpoint
 
 Go to Settings \> Page Properties
@@ -461,6 +457,7 @@ Page Numbers, and Page Properties, you can select OK or Make Default if
 you want the changes to be applied to future documents. If you do not
 wish to save your changes, select Cancel.
 
+(setting-a-running-head)=
 #### Setting a Running Head
 
 The Running Head tool allows you to add a Running Head to your document
@@ -509,6 +506,7 @@ users to print the braille view for quick review.
 
 4.  Click the Print button to send your file to the printer.
 
+(setting-up-an-embosser)=
 #### Setting up an Embosser
 
 1.  Go to Settings \> Embosser Settings to select a default embosser, or
@@ -643,8 +641,7 @@ sequences which are given in the following list.
 
 #### Embossing a Document ![Emboss icon](embossicon.PNG "Emboss icon")
 
-After completing the steps in \[\[#Setting up an Embosser\|Setting up an
-Embosser\]\], you can begin the process of embossing your file.
+After completing the steps in {ref}`Setting up an Embosser <setting-up-an-embosser>`, you can begin the process of embossing your file.
 
 1.  Go to File \> Emboss or use the keyboard shortcut (Ctrl + E) to open
     the Emboss window.
@@ -652,16 +649,14 @@ Embosser\]\], you can begin the process of embossing your file.
 ![emboss menu](embossmenu.PNG "emboss menu")
 
 **Note:** If you have not embossed in BrailleBlaster before, you are
-prompted to set up a profile for your embosser. See \[\[#Setting up an
-Embosser\|Setting up an Embosser\]\].
+prompted to set up a profile for your embosser. See {ref}`Setting up an Embosser <setting-up-an-embosser>`.
 
 2.  Select your embosser, the number of copies you wish to emboss, as well
     as the page range (All or a range between 1 and the final page of the
     document).
 
 **Note:** You can change the embosser settings at any time by clicking
-the Manage Embossers button, which opens \[\[#Setting up an
-Embosser\|Embosser Settings\]\] window.
+the Manage Embossers button, which opens {ref}`Embosser Settings <setting-up-an-embosser>` window.
 
 3.  Click OK to emboss or click Cancel to close the window.
 
@@ -720,7 +715,7 @@ this BrailleBlaster uses [ASCII Math](http://asciimath.org/).
 
 Note: The keyboard shortcuts for creating Emphasis and making
 Translation changes are the same in the Table Editor as they are in the
-\[\[#Toggle Views\|Print View\]\] of BrailleBlaster.
+{ref}`Print View <toggle-views>` of BrailleBlaster.
 
 6.  Check that the Table type in the lower left corner of the window is on
     Auto and select Save. Your table is automatically formatted into the
@@ -766,8 +761,7 @@ is set at a different margin.
 
 ##### Make a Linear Table
 
-The Linear table format places the Column Headings in a \[\[#Creating
-the Transcriber’s Notes Page\|Transcriber’s Note\]\] before the text and
+The Linear table format places the Column Headings in a Transcriber’s Note before the text and
 each row is put into a linear list separated by colons and semicolons.
 
 ![linear table; print example](lineartableprint.PNG "linear table; print example")  
@@ -854,7 +848,7 @@ To edit a Listed table:
 
 1.  Select the Create Transcriber Note Heading button. This action adds
     a text field to the top of the Table Editor allowing you to create a
-    \[\[#Creating the Transcriber’s Notes Page\|Transcriber’s Note\]\]
+    Transcriber’s Note
     explaining the format of your table.
 2.  The 7-5 text field is set to the default text: “Print format is
     changed. Row headings are blocked in cell 5; column headings begin
@@ -943,6 +937,7 @@ also remove the table completely. Within the Table Editor, go to Actions
 \> Delete Table. The text of the table is completely removed from the
 Print View.
 
+(line-numbering)=
 ### Line Numbering
 
 Line Number Tools adds a set of options to the toolbar for inserting
@@ -1369,8 +1364,7 @@ the settings to ensure the best translation.
   of text in the Matrix cells or there are many Matrix cells.
   BrailleBlaster detects when a Matrix is too large to fit on one
   braille page and formats your text based on your overflow style and
-  how you set up your document in \[\[#Adjusting Page Properties and
-  Margins\|Page Properties\]\]. You have two overflow options:
+  how you set up your document in {ref}`Page Properties <adjusting-page-properties-margins-and-interpoint>`. You have two overflow options:
   - Block and Blank Line: Makes each cell of the Matrix into a block
     with the overflow of text appearing vertically in the block.
   - Indent Columns: Formats each of the Matrix columns into a block and
@@ -1465,8 +1459,7 @@ cursor.
 5.  Once you have typed the number you need, select Submit to add in the
     lines or Cancel to go back to the document without making any changes.
 
-See also the sections on \[\[#Creating Facing Pages\|Creating Facing
-Pages\]\] and \[\[#Adding Blank Pages\|Adding Blank Pages\]\], as these
+See also the sections on {ref}`Creating Facing Pages <creating-facing-pages>` and {ref}`Adding Blank Pages <adding-blank-pages>`, as these
 are important for adding tactile graphics to interpoint documents.
 
 #### Attaching Images to Image Placeholders
@@ -1484,12 +1477,14 @@ however, more are planned for the future.
 
 ## Other Editing Tools and Features
 
+(formatting-styles)=
 ### Formatting Styles
 
 Styles are an integral part of the transcription process. Giving text
 elements different styles distinguishes how the print is formatted,
 providing clarity for the braille reader.
 
+(viewing-applied-styles)=
 #### Viewing Applied Styles
 
 By using Breadcrumbs and the Style View you can see what kinds of styles
@@ -1514,15 +1509,14 @@ located at the left-most section of the document view. This view shows
 what style has been applied to the selection of text in the Print View.
 This is helpful for viewing types of formatting in the document. You can
 change where this view is located on the screen, as well as turn it on
-and off. See \[\[#Toggle Views\|Toggle Views\]\] for details.
+and off. See {ref}`Toggle Views <toggle-views>` for details.
 
 #### Applying Styles
 
 BrailleBlaster’s formatting is contextual, and the Styles conform to the
 rules laid out in [Braille Formats
 2016](http://www.brailleauthority.org/formats/formats2016.html). How
-each style functions in BrailleBlaster is detailed in the \[\[#Appendix
-A: Formatting Styles\|Style Appendix\]\].
+each style functions in BrailleBlaster is detailed in the {ref}`Style Appendix <appendix-a-formatting-styles>`.
 
 To apply a style:
 
@@ -1549,6 +1543,7 @@ To repeat the last style:
 **Note:** If no style has been applied, and this feature is used, a
 pop-up opens letting you know there is no style to repeat.
 
+(removing-a-style)=
 ##### Removing a Style
 
 In BrailleBlaster, you can replace any style with another style from the
@@ -1559,8 +1554,7 @@ and Prose.
 
 To remove a style:
 
-1.  Have Breadcrumbs displayed in the toolbar. See \[\[#Viewing Applied
-    Styles\|Viewing Applied Styles\]\] for instructions on how this is
+1.  Have Breadcrumbs displayed in the toolbar. See {ref}`Viewing Applied Styles <viewing-applied-styles>` for instructions on how this is
     done.
 2.  Place your cursor on the text you want to Unwrap.
 3.  Select the container button for the element in Breadcrumbs. The text
@@ -1720,6 +1714,7 @@ Once the style has been selected, it is immediately applied.
 Running Head or Guide Words, those lines are automatically skipped
 because they are applied to those elements.
 
+(creating-facing-pages)=
 ##### Creating Facing Pages
 
 Page Side is used to set which side of a page certain text needs to be
@@ -1728,7 +1723,7 @@ material that needs to appear on facing pages, such as tables or
 question and answer choices. When formatting decisions cause an element
 to move, the selected material continues to appear on the type of page
 selected. If the page side isn’t significant, and you just need a blank
-page added, see \[\[#Adding Blank Pages\|Adding Blank Pages\]\].
+page added, see {ref}`Adding Blank Pages <adding-blank-pages>`.
 
 To create facing pages:
 
@@ -1742,6 +1737,7 @@ To create facing pages:
     that page; but if it is not, it moves to the type of page you
     selected.
 
+(adding-blank-pages)=
 ##### Adding Blank Pages
 
 The style options New Pages Before and New Pages After are used to
@@ -1771,6 +1767,7 @@ efficiently.
 
 #### Adding Page Numbers
 
+(adding-print-page-numbers)=
 ##### Adding Print Page Numbers
 
 If Print page numbers have not automatically been added to your
@@ -1912,8 +1909,7 @@ To change braille page numbers:
 
 3.  Enter the appropriate braille page number for the current page.
 
-4.  Choose Yes for that page to have a \[\[#Setting a Running Head\|Running
-    Head\]\], or No if not.
+4.  Choose Yes for that page to have a {ref}`Running Head <setting-a-running-head>`, or No if not.
 
 Sometimes you may need to change the type of braille page number you
 want for your document.
@@ -1997,6 +1993,7 @@ page, or have none.
 
 ![settings window; page numbers tab; even and odd braille page numbers indicated with red arrows](settingspagenumbersbraille.png "settings window; page numbers tab; even and odd braille page numbers indicated with red arrows")
 
+(viewing-page-number-changes)=
 #### Viewing Page Number Changes
 
 Within the Page Number Dialog window, there is a Page Change List tab
@@ -2253,6 +2250,7 @@ To view past braille translation corrections:
 3.  Select Cancel to return to the Correct Braille Translation window
     without making any changes.
 
+(finding-and-replacing-text-and-styles)=
 ### Finding and Replacing Text and Styles
 
 The Find and Replace tool allows you to find and edit text and
@@ -2475,6 +2473,7 @@ Find and Replace window or make any changes.
 document. If your last search also included Replace information, your
 text is replaced when you move to the next item.
 
+(operations-specific-to-nimas-files)=
 ### Operations Specific To NIMAS Files
 
 Since BrailleBlaster is intended to work hand in hand with XML and NIMAS
@@ -2517,6 +2516,7 @@ All.
 
 3.  Click Apply to save your choice OR Cancel to leave the window.
 
+(navigating-a-nimas-file)=
 #### Navigating A NIMAS File
 
 The Book Tree allows navigation through NIMAS files via a list of nested
@@ -2565,18 +2565,15 @@ that document.
 kept in a container, including List, Poetry, and Boxes. The word
 CONTAINER appears before the style name in the breadcrumbs, and when
 clicked, selects all of the elements with that particular style
-contained in the container. Once selected, you can select \[\[#Removing
-a Style\|Unwrap Element\]\] from the tools menu to remove that style
+contained in the container. Once selected, you can select {ref}`Unwrap Element <removing-a-style>` from the tools menu to remove that style
 from the highlighted text, returning it to body text (3-1 margins). You
-can also search for particular containers in \[\[#Finding and Replacing
-Text and Styles\|Find and Replace\]\].
+can also search for particular containers in {ref}`Find and Replace <finding-and-replacing-text-and-styles>`.
 
 **Element:** Each section of text with a style applied to it is
 considered an element in BrailleBlaster. For example, every individual
 paragraph of Body Text or every individual line of a Poem is considered
 an element. You can navigate through each element, as described in
-\[\[#Navigating Through Text Elements\|Navigating Through Text
-Elements\]\] to review the formatting.
+Navigating Through Text Elements to review the formatting.
 
 **Exit** (Alt + F4): Closes the BrailleBlaster application, including
 any open documents but giving an opportunity to save if changes have
@@ -2587,8 +2584,7 @@ There are not enough shortcut key combinations available for every style
 in BrailleBlaster. As an alternative, you can configure the loadout to a
 particular style type and designate the style levels (as appropriate) to
 quickly change the formatting of your text, using shortcut keys rather
-than clicking with the mouse. See \[\[#Configuring Style
-Loadouts\|Configuring Style Loadouts\]\] for more information.
+than clicking with the mouse. See Configuring Style Loadouts for more information.
 
 **Set Cell Position:** Sets the indentation position of the text at your
 chosen cursor position. A dialog box opens in which you can type the
@@ -2621,16 +2617,14 @@ blank lines in your document. BrailleBlaster uses many different
 default layout of BrailleBlaster shows the style view on the left, so
 that the name of the style is in line with the corresponding print to
 the right. The complete detailed list of styles are found in the
-\[\[#Appendix A: Formatting Styles\|Appendix A: Formatting Styles\]\].  
+{ref}`Appendix A: Formatting Styles <appendix-a-formatting-styles>`.  
 **Note**: An asterisk next to a style name in the Style view represents
-an image in that element. More details are in the \[\[#Describing Images
-with the Image Describer\|Describing Images with the Image Describer\]\]
+an image in that element. More details are in the Describing Images with the Image Describer
 section.
 
 **TOC Builder:** The tool used to build the Table of Contents (TOC).
 Complete instructions on using this feature are available in
-\[\[#Building the Table of Contents (TOC)\|Building the Table of
-Contents\]\].  
+Building the Table of Contents.  
 Toggle: Turns something on or off. For example, clicking View \> Toggle
 Views \> Breadcrumbs turns off the Breadcrumbs, removing them from the
 toolbar. Clicking View \> Toggle Views \> Breadcrumbs a second time
@@ -2688,6 +2682,7 @@ changes to the translation, page settings, and font size. It is not
 recommended to use this feature unless first instructed to do so by an
 APH employee.
 
+(appendix-a-formatting-styles)=
 ## Appendix A: Formatting Styles
 
 Style menu items are found both in the Styles menu and as buttons on the
@@ -2750,8 +2745,7 @@ ranging from 1 to 11.
 These styles follow the hierarchy of headings according to [Braille
 Formats,
 2016](http://www.brailleauthority.org/formats/formats2016.html). For
-details on inserting a Running Head, see \[\[#Setting a Running
-Head\|Setting a Running Head\]\].
+details on inserting a Running Head, see {ref}`Setting a Running Head <setting-a-running-head>`.
 
 ![heading styles menu](headingbuttondropdown.jpg "heading styles menu")
 
@@ -2819,8 +2813,7 @@ Poetry styles are arranged in submenus based on the number of levels
 within the poem, ranging from 1 to 5. Each style begins with the word
 Poetry followed by the number for each level within the poem. After the
 number there is a letter indicating the separate margins in each level.
-For information about line numbered poetry, see \[\[#Line
-Numbering\|Line Numbering\]\].
+For information about line numbered poetry, see {ref}`Line Numbering <line-numbering>`.
 
 ![poetry styles menu](stylepoetrymenu.jpg "poetry styles menu")
 
@@ -2861,8 +2854,7 @@ word Glossary followed by the number for each level within the glossary.
 After the number there is a letter indicating the separate margins in
 each level. Typically, the publisher has identified the term and the
 definition within the file, allowing the term to be used as a Guide Word
-automatically. See \[\[#Working with Alphabetic References\|Working with
-Alphabetic References\]\] for more information.
+automatically. See Working with Alphabetic References for more information.
 
 ![glossary styles menu](styleglossarymenu.jpg "glossary styles menu")
 
@@ -2883,8 +2875,7 @@ Index styles are arranged in submenus based on the number of levels
 within the index, ranging from 1 to 5. Each style begins with the word
 Index followed by the number for each level within the index. After the
 number there is a letter indicating the separate margins in each level.
-See \[\[#Working with Alphabetic References\|Working with Alphabetic
-References\]\] for more information.
+See Working with Alphabetic References for more information.
 
 ![index styles menu](styleindexmenu.jpg "index styles menu")
 
