@@ -2160,20 +2160,20 @@ of text: Uncontracted and Direct.
 
 To change text translation:
 
-\# Highlight the section of text to change.
+1.  Highlight the section of text to change.
 
-\# Go to Tools \> Change Translation OR use the Change Translation
-toolbar button
-![change translation icon](changetranslation.jpg "change translation icon")
-OR right-click and Select Change Translation.
+2.  Go to Tools \> Change Translation OR use the Change Translation
+    toolbar button
+    ![change translation icon](changetranslation.jpg "change translation icon")
+    OR right-click and Select Change Translation.
 
-\# Select the appropriate translation for your document:
+3.  Select the appropriate translation for your document:
 
-- Uncontracted (Ctrl + Shift + T): Presents the selected text in grade 1
-  braille, without the use of contractions. The text is highlighted in
-  green in the braille view.
-- Direct (Ctrl + D): Presents the literal ASCII translation of the
-  selected text. The text is highlighted in purple in the print view.
+    - Uncontracted (Ctrl + Shift + T): Presents the selected text in grade 1
+      braille, without the use of contractions. The text is highlighted in
+      green in the braille view.
+    - Direct (Ctrl + D): Presents the literal ASCII translation of the
+      selected text. The text is highlighted in purple in the print view.
 
 **Note:** Direct translation is sometimes necessary when you need to
 force the translation to appear a certain way, but BrailleBlaster does
@@ -2297,31 +2297,31 @@ To find text in your document:
 
 To replace text in your document:
 
-\# Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-F).
+1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
+    F).
 
-\# Type the text you want to replace into the Find textbox.
+2.  Type the text you want to replace into the Find textbox.
 
-\# (Optional step) If appropriate, check the Match Case or Whole Word
-checkboxes.
+3.  (Optional step) If appropriate, check the Match Case or Whole Word
+    checkboxes.
 
-- Match Case: Only searches for the text as you type it in regard to
-  capitalization.  
-  (Optional step) Check the Match case checkbox to maintain the
-  capitalization of the original text.  
-  **Example:** If you enter “even” in the Find Text box and “odd” in the
-  Replace with box with Match case checked, “even” is replaced with
-  “odd,” “Even” is replaced with “Odd,” and “EVEN” with “ODD.”  
-  **Note:** Match case only works with lowercase, all uppercase, and
-  initial case but not with camel-capped words or oddly capped words
-  (e.g., BrailleBlaster or BrAiLLeBlASTer).
-- Whole Word: Only searches for instances of the text that are preceded
-  and followed by a space, rather than instances of the characters
-  within a longer word.  
-  **Example:** If you search for “the” with Whole Word checked,
-  BrailleBlaster only finds instances of “the” where it stands alone as
-  a word, and ignores results like “theater,” “them,” “bathe,” and so
-  on.
+    - Match Case: Only searches for the text as you type it in regard to
+      capitalization.  
+      (Optional step) Check the Match case checkbox to maintain the
+      capitalization of the original text.  
+      **Example:** If you enter “even” in the Find Text box and “odd” in the
+      Replace with box with Match case checked, “even” is replaced with
+      “odd,” “Even” is replaced with “Odd,” and “EVEN” with “ODD.”  
+      **Note:** Match case only works with lowercase, all uppercase, and
+      initial case but not with camel-capped words or oddly capped words
+      (e.g., BrailleBlaster or BrAiLLeBlASTer).
+    - Whole Word: Only searches for instances of the text that are preceded
+      and followed by a space, rather than instances of the characters
+      within a longer word.  
+      **Example:** If you search for “the” with Whole Word checked,
+      BrailleBlaster only finds instances of “the” where it stands alone as
+      a word, and ignores results like “theater,” “them,” “bathe,” and so
+      on.
 
 4.  Type the replacement text in the Replace With textbox.
 
@@ -2406,29 +2406,29 @@ in the text box.
 
 To replace formatted text:
 
-\# Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-F).
+1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
+    F).
 
-\# Click Formatting to open the Formatting window.  
-The two options of formatting that can be changed are:
+2.  Click Formatting to open the Formatting window.  
+    The two options of formatting that can be changed are:
 
-- Styles: Focuses on Styles of text and margins.
-- Text Attributes: Focuses on Emphasis and Translation of text.
+    - Styles: Focuses on Styles of text and margins.
+    - Text Attributes: Focuses on Emphasis and Translation of text.
 
-Both options have the Add button. Only Text Attributes has the Remove
-Radio button.
+    Both options have the Add button. Only Text Attributes has the Remove
+    Radio button.
 
-- Add: Adds the selected format to any instances of the specified text
-  in the Find and Replace window.  
-  **Example:** If you add “Heading 1” to the Replace box, your search
-  replaces the formatting of every instance of “The” to be within the
-  Heading 1 style.
+    - Add: Adds the selected format to any instances of the specified text
+      in the Find and Replace window.  
+      **Example:** If you add “Heading 1” to the Replace box, your search
+      replaces the formatting of every instance of “The” to be within the
+      Heading 1 style.
 
-<!-- -->
+    <!-- -->
 
-- Remove: You cannot remove a style, but you can replace it. You
-  indicate the style you are looking for in Find and the style you are
-  replacing with in Replace.
+    - Remove: You cannot remove a style, but you can replace it. You
+      indicate the style you are looking for in Find and the style you are
+      replacing with in Replace.
 
 3.  Styles and Text Attributes have lists of options. Select whatever
     Formatting is appropriate.
