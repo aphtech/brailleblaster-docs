@@ -2864,7 +2864,7 @@ See Working with Alphabetic References for more information.
 
 ### Note Styles
 
-The styles for notes include those for footnotes (BF 2016 Section 16),
+The styles for notes include those for footnotes (Braille Formats, 2016 Section 16),
 but this style can also be used for endnotes and notes to a simple
 table, as they have the same margins. If a footnote has multiple
 paragraphs, the second paragraph needs to be formatted separately in
@@ -2888,7 +2888,7 @@ To insert the Note Separation line:
     other Direct text.
 
 Incidental notes, with and without a heading, can also be used for cross
-references as they have the same margins (BF 2016 Section 9.6).
+references as they have the same margins (Braille Formats, 2016 Section 9.6).
 
 **Incidental Note without a Heading** can also be used for footnotes to
 a listed, linear, or stairstep table, and for speaker’s notes in a slide
@@ -2909,7 +2909,7 @@ designated separately as a Cell 7 Heading.
 
 Plays are formatted according to their type. There are two types of
 plays: Prose and Verse. A prose play is written in paragraph format,
-while Verse appears like poetry in print (BF 2016 Section 13).
+while Verse appears like poetry in print (Braille Formats, 2016 Section 13).
 
 ![play styles menu](styleplaysmenu.jpg "play styles menu")
 
