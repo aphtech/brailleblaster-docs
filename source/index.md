@@ -1353,9 +1353,9 @@ the settings to ensure the best translation.
   - Indent Columns: Formats each of the Matrix columns into a block and
     indents each column by two braille cells.
 
-**Note:** If you have the Indent Columns option selected, but only one
-cell is too long for a braille page, BrailleBlaster overrides this with
-Block and Blank Line formatting in order to fit the Matrix on the page.
+  **Note:** If you have the Indent Columns option selected, but only one
+  cell is too long for a braille page, BrailleBlaster overrides this with
+  Block and Blank Line formatting in order to fit the Matrix on the page.
 
 - Row & Column: Customizes the number of rows and columns for each
   Matrix, up to 9 for each.
