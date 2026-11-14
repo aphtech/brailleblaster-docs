@@ -197,7 +197,7 @@ open, the file opens in a new tab. See
 BrailleBlaster opens many different types of files. When you select Open
 in the File menu, a list of the recognized file types is displayed.
 
-**Note:** LaTeX will be converted into ASCII Math when opened in
+**Note:** LaTeX is converted into ASCII Math when opened in
 BrailleBlaster **except** in NIMAS XML, TXT, BRL, and ZIP file types.
 
 - BB XML (\*.bbx)
@@ -451,9 +451,9 @@ margins to be represented in inches or by cells or lines.
 The Page Size default is set to 11.5” x 11”; Margin defaults are
 top 0.5”, bottom 0.5”, left margin 1.25”, right margin 0.48”.
 
-The option Interpoint can be set to Yes or No. Setting it to Yes will
-emboss your file on both sides of the page. Setting it to No will
-emboss single-sided.
+The option Interpoint can be set to Yes or No. Setting it to Yes
+embosses your file on both sides of the page. Setting it to No
+embosses single-sided.
 
 Once you have chosen your desired settings for the Translation Settings,
 Page Numbers, and Page Properties, you can select OK or Make Default if
@@ -710,7 +710,7 @@ needs.
   braille](https://en.wikipedia.org/wiki/Braille_ASCII).
 
 - Uncontracted Translation is used when you need the braille to appear
-  without any braille contractions. It will still use your currently
+  without any braille contractions. It still uses your currently
   selected translation table, just without contractions.
 
 - Math Translation is used when you need to create linear math. For
@@ -1426,10 +1426,10 @@ required amount of space for a graphic within the text.
 
 1.  Place your cursor where you want to insert the blank lines.
 
-**Note:** The blank lines will be inserted into the document before the
+**Note:** The blank lines are inserted into the document before the
 cursor.
 
-3.  Go to Insert \> Image Placeholder. This action will bring up a window.
+3.  Go to Insert \> Image Placeholder. This action opens a window.
 
 4.  In the window, a textbox is shown with the label: Number of lines
     (\<25). Type the number of lines you need for the graphic, but it must
@@ -1733,11 +1733,11 @@ To add a blank page:
 2.  Go to Styles \> Options.
 3.  Click on the New Pages Before or New Pages After style option.
 
-If you chose New Pages Before, the highlighted element will move to a
+If you chose New Pages Before, the highlighted element moves to a
 new page. You can then press Ctrl + Enter before the element to add a
 blank page.  
 If you chose New Pages After, the text after the highlighted element
-will move to a new page. You can then press Ctrl + Enter after the element
+moves to a new page. You can then press Ctrl + Enter after the element
 to add a blank page.
 
 ### Working with Page Numbers
@@ -2126,7 +2126,7 @@ To use Six Key Mode:
 2.  Use the keyboard keys FDS and JKL as the six dots of braille to
     enter text into the Print View. The text that is created from six
     key entry is not translated by BrailleBlaster so what appears in the
-    Print View will also appear in the Braille View.
+    Print View also appears in the Braille View.
 3.  To exit out of Six Key Mode and return to regular keyboard entry, go
     back to Tools \> Six Key Mode or use the keyboard shortcut (Alt + X)
     again.
@@ -2931,7 +2931,7 @@ other categories.
 
 It includes the Transcriber’s Notes styles and Box styles. Note that
 these styles are special and require the user to select the entire set
-of text to which they will be applied first. Since the transcriber’s
+of text to which they are applied first. Since the transcriber’s
 note style adds the transcriber’s note symbols and the box styles add
 box lines, the program must know where the user wants those to appear
 and it learns this through the selection made by the user.
@@ -3077,7 +3077,7 @@ different options and some recommended values for some embosser models.
   the margins. It is recommended to set this to false and configure
   margins in your embosser’s internal settings.
 - Pad page: When set to true, for pages which do not have all lines used
-  by braille, BrailleBlaster will insert new line characters for each
+  by braille, BrailleBlaster inserts new line characters for each
   empty line at the end of the page. This option is most useful for
   embossers which do not use form feed characters to identify new pages
   and instead rely on counting number of lines. For most embossers you
@@ -3091,7 +3091,7 @@ different options and some recommended values for some embosser models.
 - End of page: The byte sequence for the end of a page. For many
   embossers this should be set to \f; however, some models may need a
   different value, see the below embosser-specific recommendations.
-- Header: A byte sequence which will be sent to the embosser before the
+- Header: A byte sequence which is sent to the embosser before the
   braille. This may be useful if your embosser needs a sequence of bytes
   to configure a mode/setting or simply state the start of an emboss
   job. In most cases it is recommended to keep this empty.
