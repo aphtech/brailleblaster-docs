@@ -2804,12 +2804,15 @@ For information about line numbered poetry, see {ref}`Line Numbering <line-numbe
 
 ### Caption Styles
 
-The Caption style does not include transcriber’s notes indicators. These
-need to be added to captions, when appropriate.
+The Caption style is for captions that are part of the print book. It
+does not add transcriber’s notes indicators, so add them to captions
+yourself when appropriate.
 
-Transcriber’s Notes are automatically applied to all descriptions. For
-this reason, the entire item must be highlighted before applying style
-so that TN symbols are applied in the correct location.
+The Description style is for descriptions written by the transcriber.
+BrailleBlaster automatically adds transcriber’s notes indicators to
+text in the Description style. For this reason, highlight the entire
+description before applying the style so that the TN symbols are
+placed in the correct location.
 
 ![caption styles menu](stylescaptionsmenu.jpg "caption styles menu")
 
