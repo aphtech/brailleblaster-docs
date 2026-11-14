@@ -701,17 +701,17 @@ Translation: You can use Direct Translation, Uncontracted Translation,
 or Math Translation to change the braille translation to suit your
 needs.
 
-\* Direct Translation is used when you have or need ASCII,
-pre-translated braille. An example would be \#id for number sign 14.
-This translation type is used to force the translation type using [ASCII
-braille](https://en.wikipedia.org/wiki/Braille_ASCII).
+- Direct Translation is used when you have or need ASCII,
+  pre-translated braille. An example would be \#id for number sign 14.
+  This translation type is used to force the translation type using [ASCII
+  braille](https://en.wikipedia.org/wiki/Braille_ASCII).
 
-\* Uncontracted Translation is used when you need the braille to appear
-without any braille contractions. It will still use your currently
-selected translation table, just without contractions.
+- Uncontracted Translation is used when you need the braille to appear
+  without any braille contractions. It will still use your currently
+  selected translation table, just without contractions.
 
-\* Math Translation is used when you need to create linear math. For
-this BrailleBlaster uses [ASCII Math](http://asciimath.org/).
+- Math Translation is used when you need to create linear math. For
+  this BrailleBlaster uses [ASCII Math](http://asciimath.org/).
 
 Note: The keyboard shortcuts for creating Emphasis and making
 Translation changes are the same in the Table Editor as they are in the
