@@ -1037,8 +1037,8 @@ LaTeX-to-HTML conversion tool. It integrates with the standard LaTeX
 compiler, thus offering very good LaTeX support.
 
 **Note:** XHTML files produced by TeX4ht have the .xht file extension.
-You must change the .xht extension to **.xhtml** so BrailleBlaster
-recognizes the file.
+BrailleBlaster opens .xht files directly, so you do not need to rename
+them.
 
 To install and use TeX4ht, go to the website [Producing HTML and MathML
 from LaTeX by using
