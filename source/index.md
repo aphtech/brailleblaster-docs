@@ -2787,10 +2787,6 @@ the right. The complete detailed list of styles are found in the
 **Note**: An asterisk next to a style name in the Style view represents
 an image in that element.
 
-**TOC Builder:** The tool used to build the Table of Contents (TOC).
-Complete instructions on using this feature are available in
-Building the Table of Contents.
-
 **Toggle:** Turns something on or off. For example, clicking View \> Toggle
 Views \> Breadcrumbs turns off the Breadcrumbs, removing them from the
 toolbar. Clicking View \> Toggle Views \> Breadcrumbs a second time
