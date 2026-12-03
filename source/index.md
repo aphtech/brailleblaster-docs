@@ -2653,10 +2653,6 @@ the print view where the file name appears (or New Document if you
 have not saved it with a new name yet) has the same result—closing only
 that document.
 
-**Contraction Relaxer:** A group on the Translation Settings tab that
-adds UEB contractions to uncontracted UEB one unit at a time. See
-{ref}`Allowing Some Contractions in Uncontracted UEB <contraction-relaxer>`.
-
 **Container:** BrailleBlaster automatically views some styles as being
 kept in a container, including List, Poetry, and Boxes. The word
 CONTAINER appears before the style name in the breadcrumbs, and when
@@ -2664,6 +2660,10 @@ clicked, selects all of the elements with that particular style
 contained in the container. Once selected, you can select {ref}`Unwrap Element <removing-a-style>` from the tools menu to remove that style
 from the highlighted text, returning it to body text (3-1 margins). You
 can also search for particular containers in {ref}`Find and Replace <finding-and-replacing-text-and-styles>`.
+
+**Contraction Relaxer:** A group on the Translation Settings tab that
+adds UEB contractions to uncontracted UEB one unit at a time. See
+{ref}`Allowing Some Contractions in Uncontracted UEB <contraction-relaxer>`.
 
 **Element:** Each section of text with a style applied to it is
 considered an element in BrailleBlaster. For example, every individual
