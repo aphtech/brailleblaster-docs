@@ -187,6 +187,7 @@ If you are creating a document from scratch, you can type your text
 directly into BrailleBlaster. Formatting and editing can be applied as
 you create your document.
 
+(opening-files)=
 #### Opening Files ![Open files icon](openicon.PNG "Open files icon")
 
 If you want to open a file in BrailleBlaster or continue working on a
@@ -3126,3 +3127,6 @@ different options and some recommended values for some embosser models.
 | BrailleBox V5 | \r\n        | \f          | \x1a   |
 | BrailleBox V4 | \r\n        | \f          | \x1a   |
 | Fanfold V5    | \r\n        | \f          | \x1a   |
+
+```{include} command_line.md
+```
