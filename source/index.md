@@ -3216,7 +3216,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Shift + Alt + 4 | Transcriber-Defined Typeform 4 |
 | Shift + Alt + 5 | Transcriber-Defined Typeform 5 |
 | LOADOUTS |  |
-| Ctrl + Shift + M | Set Miscellaneous style loadout |
+| Ctrl + Shift + 0 | Set Miscellaneous style loadout |
 | Ctrl + Shift + B | Set Basic style loadout |
 | Ctrl + Shift + C | Set Caption style loadout |
 | Ctrl + Shift + H | Set Heading style loadout |
