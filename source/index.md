@@ -2437,60 +2437,101 @@ To view past braille translation corrections:
 The Find and Replace tool allows you to find and edit text and
 formatting easily.
 
+To open Find and Replace, go to Edit \> Find... OR use the keyboard
+shortcut (Ctrl + F). The Find and Replace window has these parts:
+
+- Find: The textbox where you type the text you want to find, and a
+  Formatting button for finding formatted text. The box under it lists
+  any Find formatting you have chosen.
+- Replace With: The textbox where you type the replacement text, and a
+  Formatting button for changing formatting. The box under it lists any
+  Replace formatting you have chosen.
+- Direction: Down searches toward the end of the document and Up
+  searches toward the beginning. Down is selected unless you change it.
+- Match Case and Whole Word checkboxes.
+- Find Next, Replace, and Replace All buttons.
+- Reset and Close buttons.
+
+The Find and Replace With textboxes remember what you have typed in
+them. Select the arrow at the right side of either textbox to choose
+something you searched for earlier. When you open Find and Replace
+again, it shows your last search, including any formatting you chose.
+
+**Note:** A non-breaking space appears as a black square (■) in the
+Find and Replace With textboxes.
+
 #### Finding Text
 
 To find text in your document:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
+
 2.  Type the text you want to search for into the Find textbox.
 
-![find and replace window with example; find button selected](find.jpg "find and replace window with example; find button selected")
+    BrailleBlaster searches for exactly the characters you type,
+    including punctuation and symbols such as \$, ?, \*, and
+    parentheses. Any number of spaces in the Find textbox matches any
+    number of spaces in the document, and a straight apostrophe (') finds
+    a curly apostrophe (’) and the other way around. BrailleBlaster also
+    finds text that is only partly bold, italic, or in another text
+    attribute.
+
+![Find and Replace window with "the" in the Find textbox and Whole Word checked](find.png "Find and Replace window with \"the\" in the Find textbox and Whole Word checked")
 
 3.  (Optional step) Select one or both options to narrow down the search:
 
-- Match Case: Only searches for the text as you type it in regard to
-  capitalization.  
-  **Example:** If you search for “THE” with Match Case checked,
-  BrailleBlaster only finds instances of the fully capitalized
-  characters “THE” and ignores any others, like “The” or “the.”
+    - Match Case: Only finds the text with the same capitalization as you
+      typed it.  
+      **Example:** If you search for “THE” with Match Case checked,
+      BrailleBlaster only finds instances of the fully capitalized
+      characters “THE” and ignores any others, like “The” or “the.”
 
-- Whole Word: Only searches for instances of the text that are preceded
-  and followed by a space, rather than instances of the characters
-  within a longer word.  
-  **Example:** If you search for “the” with Whole Word checked,
-  BrailleBlaster only finds instances of “the” where it stands alone as
-  a word, and ignores results like “theater,” “them,” “bathe,” and so
-  on.
+    - Whole Word: Only finds the text when it is not part of a longer
+      word. A match cannot have a letter or number directly before or
+      after it, but it can have a space or punctuation.  
+      **Example:** If you search for “the” with Whole Word checked,
+      BrailleBlaster finds “the” where it stands alone as a word, even
+      in “the,” or “(the”, and ignores results like “theater,” “them,”
+      “bathe,” and so on.
 
-4.  Select the Find button to search for an instance of the text. The next
-    instance of the text is highlighted in the Print View.
+4.  (Optional step) Under Direction, select Down to search toward the
+    end of the document or Up to search toward the beginning.
 
-5.  (Optional step) Continue using the Find button to cycle through the
-    document. You can also cycle through the document forwards or backwards
-    by selecting one of those options.
+5.  Select the Find Next button. BrailleBlaster searches from the
+    cursor in the direction you chose and highlights the next instance of
+    the text in the Print View.
 
-6.  Select Close when finished.
+6.  (Optional step) Continue selecting Find Next to move through the
+    document.
+
+    When BrailleBlaster reaches the end of the document (or the
+    beginning, if you are searching Up), it tells you so. Select OK to
+    continue searching from the other end of the document, or Close to
+    stop. If you search Down from the beginning of the document and the
+    text is not there, BrailleBlaster shows Word Not Found.
+
+7.  Select Close when finished.
+
+**Note:** Find does not find text that runs across two paragraphs or
+other blocks of text.
 
 #### Replacing Text
 
 To replace text in your document:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
 
 2.  Type the text you want to replace into the Find textbox.
 
 3.  (Optional step) If appropriate, check the Match Case or Whole Word
-    checkboxes.
+    checkboxes, and choose a Direction.
 
-    - Match Case: Only searches for the text as you type it in regard to
-      capitalization.  
+    - Match Case: Only finds the text with the same capitalization as you
+      typed it.  
       **Example:** If you enter “even” in the Find textbox with Match Case
       checked, BrailleBlaster finds “even” but skips “Even” and “EVEN.”
-    - Whole Word: Only searches for instances of the text that are preceded
-      and followed by a space, rather than instances of the characters
-      within a longer word.  
+    - Whole Word: Only finds the text when it is not part of a longer
+      word.  
       **Example:** If you search for “the” with Whole Word checked,
       BrailleBlaster only finds instances of “the” where it stands alone as
       a word, and ignores results like “theater,” “them,” “bathe,” and so
@@ -2498,43 +2539,82 @@ To replace text in your document:
 
 4.  Type the replacement text in the Replace With textbox.
 
-5.  Select the Find button to search for instances of the text.
+    To delete the text instead, leave the Replace With textbox empty.
 
-6.  Select the Replace button to replace that instance of text in the Find
-    box.
+![Find and Replace window with "even" in the Find textbox, "odd" in the Replace With textbox, and Match Case checked](findreplace.png "Find and Replace window with \"even\" in the Find textbox, \"odd\" in the Replace With textbox, and Match Case checked")
 
-![find and replace window with example](findreplace.jpg "find and replace window with example")
+5.  Select Find Next to highlight the first instance of the text.
 
-7.  Pressing Replace again moves you to the next instance of the word in the
-    Find box and pressing it once more replaces the text. You can continue
-    that way, OR you can select Replace All, changing ALL of the instances
-    at once without clicking through each one.
+6.  Select Replace to replace the highlighted instance.
+    BrailleBlaster then highlights the next instance in the direction you
+    chose, so you can select Replace again to replace it or Find Next to
+    skip it.
+
+    If no instance is highlighted when you select Replace, BrailleBlaster
+    highlights the next instance first without changing it. Select
+    Replace again to replace it.
+
+7.  (Optional step) Select Replace All to replace every instance of the
+    text in the document at once, without stepping through them.
+    BrailleBlaster then tells you how many instances it replaced.
 
 8.  Select Close when you are finished.
+
+Replace and Replace All give the same result. How the capitalization of
+the replacement text is set depends on Match Case:
+
+- Match Case checked: The replacement text goes into the document
+  exactly as you typed it.
+- Match Case unchecked: The replacement text follows the capitalization
+  of the text it replaces.
+  - If the found text is all capital letters, the replacement text is
+    changed to all capital letters.
+  - If the found text starts with a capital letter, the replacement text
+    is changed to start with a capital letter.
+  - Otherwise, the replacement text goes in as you typed it.
+
+  Capital letters that you type in the Replace With textbox are never
+  changed to lowercase.
+
+  **Example:** With Match Case unchecked, if you find “even” and
+  replace it with “odd,” “even” becomes “odd,” “Even” becomes “Odd,”
+  and “EVEN” becomes “ODD.”
+
+When the found text is partly bold, italic, or in another text
+attribute, the replacement text goes where the found text starts, and
+the text around it keeps its formatting.
+
+**Note:** Replace and Replace All do not change text in tables. Replace
+shows a message when the highlighted text is in a table, and Replace
+All tells you how many instances it found in tables. Use the Table
+Editor to change text in a table.
+
+**Note:** To undo a Replace All, use Edit \> Undo (Ctrl + Z) once. Each
+Replace is undone one at a time.
 
 #### Finding Formatted Text
 
 In addition to changing text through the Find and Replace function, the
-formatting on text can also be located using the Formatting button in
-the Find and Replace window.
+formatting on text can also be located using the Formatting button
+beside the Find textbox.
 
 To find formatted text:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
-2.  Click Formatting to open the types of Formatting for Find and for
-    Replace.
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
+2.  Select the Formatting button beside the Find textbox. The Find
+    Formatting choices open below it, and the button changes to Close
+    Formatting.
 
 The three types of formatting that can be searched for are:
 
 - Styles: Focuses on Styles of text and margins.
+- Text Attributes: Focuses on Emphasis and Translation of text.
 - Containers: Focuses on other boxes of text such as a box or full color
   box.
-- Text Attributes: Focuses on Emphasis and Translation of text.
 
-![formatting window](findformat.jpg "formatting window")
+![Find and Replace window with the Formatting choices open for both Find and Replace With](findformat.png "Find and Replace window with the Formatting choices open for both Find and Replace With")
 
-The three options have an Add button and Not radio buttons.
+Each type has a Not checkbox, a list, and an Add button.
 
 - Add: Only finds the text you typed if it has the selected
   formatting.  
@@ -2542,105 +2622,127 @@ The three options have an Add button and Not radio buttons.
   to the Find box, your search only finds the word “The” if it appears
   within a Heading 1 style and ignores all other instances.
 
-- Not Radio Buttons: The behavior of the Not button is a little more
-  complicated. It finds all instances of the text unless it has the
+- Not checkbox: Finds all instances of the text unless they have the
   selected formatting.  
-  **Example:** If you type “The” in the Find textbox, select Not, and add
+  **Example:** If you type “The” in the Find textbox, check Not, and add
   “Heading 1,” the Find box shows “Not Heading 1,” and your search finds
   all instances of “The” that are not within Heading 1 styles.
 
-![formatting window with Heading 1 highlighted](findheading1.jpg "formatting window with Heading 1 highlighted")
+![Find and Replace window with Heading 1 added under Find](findheading1.png "Find and Replace window with Heading 1 added under Find")
 
-![formatting window with not Heading 1 highlighted](findnotheading1.jpg "formatting window with not Heading 1 highlighted")
+![Find and Replace window with Not Heading 1 added under Find](findnotheading1.png "Find and Replace window with Not Heading 1 added under Find")
 
-3.  Styles, Containers, and Text Attributes each have lists of options.
+3.  Styles, Text Attributes, and Containers each have lists of options.
     Select whatever Formatting is appropriate.
 
-4.  Click Add to add Styles, Containers or Text Attributes to the Find box.
+4.  Select Add to add the Style, Text Attribute, or Container to the
+    box under the Find textbox.
 
-    This action adds the selected item to the textbox under Find. If you
-    decide you do not want an item included in your Formatting, select Reset
-    to clear the Find box.
+    You can add more than one item. BrailleBlaster then only finds text
+    that matches all of them. If you decide you do not want an item
+    included in your Formatting, select Reset to clear it (Reset also
+    clears the rest of the search; see Resetting Find and Replace).
 
-**Note:** Only one style can be added or removed at a time. Clicking a
-different style and then the Add button only changes the style selected
-in the textbox.
+5.  Select Close Formatting to hide the Find Formatting choices. The
+    Formatting you have selected stays listed under the Find textbox.
 
-5.  Click Close Formatting to return to the Find and Replace window.
+6.  Select Find Next to find the formatted text.
 
-    The Formatting you have selected now appears in a textbox under Find
-    Text.
+7.  When finished, select Close to exit the Find and Replace window.
 
-6.  When finished, click Close to exit the Find and Replace window.
+You can leave the Find textbox empty to search for formatting alone.
+Each stretch of text with that formatting is then one match.
+
+**Example:** With the Find textbox empty and “Bold” added to the Find
+box, Find Next highlights each piece of bold text in turn.
 
 #### Replacing Formatted Text
 
 To replace formatted text:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
 
-2.  Click Formatting to open the Formatting window.  
-    The two options of formatting that can be changed are:
+2.  Type the text you want to change into the Find textbox, or add Find
+    formatting as described in Finding Formatted Text.
+
+3.  Select the Formatting button beside the Replace With textbox. The
+    Replace Formatting choices open below it.  
+    The two types of formatting that can be changed are:
 
     - Styles: Focuses on Styles of text and margins.
     - Text Attributes: Focuses on Emphasis and Translation of text.
 
-    Both options have the Add button. Only Text Attributes has the Remove
-    Radio button.
+    Both have an Add button. Only Text Attributes has the Remove
+    checkbox.
 
-    - Add: Adds the selected format to any instances of the specified text
-      in the Find and Replace window.  
-      **Example:** If you type “The” in the Find textbox and add “Heading 1”
-      to the Replace box, your search replaces the formatting of every
-      instance of “The” to be within the Heading 1 style.
+    - Add: Adds the selected format to the text BrailleBlaster finds.  
+      **Example:** If you type “even” in the Find textbox and add “Bold”
+      to the Replace box, each “even” becomes bold.
+    - Styles apply to the whole paragraph or block of text that contains
+      the found text.  
+      **Example:** If you type “The” in the Find textbox and add
+      “Heading 1” to the Replace box, each paragraph that contains “The”
+      changes to the Heading 1 style.
+    - Remove: Check Remove before selecting Add to take the selected
+      Text Attribute off the found text. You cannot remove a style, but
+      you can replace it. Indicate the style you are looking for in Find
+      and the style you are replacing it with in Replace.
 
-    - Remove: You cannot remove a style, but you can replace it. You
-      indicate the style you are looking for in Find and the style you are
-      replacing with in Replace.
+![Find and Replace window with "even" in the Find textbox and Bold added under Replace With](replaceformat.png "Find and Replace window with \"even\" in the Find textbox and Bold added under Replace With")
 
-3.  Styles and Text Attributes have lists of options. Select whatever
+4.  Styles and Text Attributes have lists of options. Select whatever
     Formatting is appropriate.
 
-4.  Click on the Add button to add the Styles or Text Attributes to the
-    Replace box.
+5.  Select the Add button to add the Style or Text Attribute to the box
+    under the Replace With textbox.
 
-    This action adds the selected item to the textbox under Replace. If you
-    decide you do not want an item included in your Formatting, select Reset
-    to clear the Replace box.
+    **Note:** You can add only one style under Replace With. To choose a
+    different style, select Reset and start again.
 
-    Note: Only one style can be added or removed at a time. Clicking a
-    different style and then the Add button simply replaces the style
-    selected in the bottom textbox.
+6.  Choose what happens to the text:
 
-5.  Select Close Formatting to return to the Find and Replace window.
+    - To change only the formatting, leave the Replace With textbox
+      empty. The found text stays as it is.
+    - To change the text too, type the new text in the Replace With
+      textbox. Text Attributes are added to the new text only, not to
+      the text around it.
 
-    The Formatting you have selected now appears in a textbox under Replace
-    with.
+7.  Select Close Formatting to hide the Replace Formatting choices.
+    The Formatting you have selected stays listed under the Replace With
+    textbox.
 
-6.  When finished, click Close to exit the Find and Replace window.
+8.  Select Find Next and then Replace, or select Replace All, as
+    described in Replacing Text.
+
+9.  When finished, select Close to exit the Find and Replace window.
+
+**Note:** If you search for formatting only (the Find textbox is empty),
+you must type Replace With text or add Replace formatting. Otherwise
+BrailleBlaster shows “Choose Replace With text or formatting!” and does
+not change anything. If you type Replace With text, each stretch of text
+with the Find formatting is replaced with it.
 
 #### Resetting Find and Replace
 
-Click Reset to clear all selected formatting options and checkboxes. The
-most recently searched text remains in the Find and Replace With
-fields.
+Select Reset to start a new search. Reset clears the Find and Replace
+With textboxes and all selected formatting, unchecks Match Case and
+Whole Word, and sets Direction back to Down. Your earlier searches are
+still listed in the Find and Replace With textboxes.
 
 #### Repeating the Last Search
 
-Repeat Last Search lets you repeat what you have searched for even after
-closing Find and Replace.
+You can repeat your last search even after closing Find and Replace:
 
-To repeat the last search, Go to Edit \> Repeat Last Search OR use the
-keyboard shortcut (F3).
+- F3: Finds the next instance of your last search, toward the end of
+  the document.
+- Shift + F3: Finds the previous instance of your last search, toward
+  the beginning of the document.
 
-This action searches the document for the last searched item from Find
-and Replace and highlights it in the Print View. It does not open the
-Find and Replace window or make any changes.
-
-**Note:** Continuing to use Repeat Last Search cycles you through the
-document. If your last search also included Replace information, your
-text is replaced when you move to the next item.
+Both keys search from the cursor and highlight the text in the Print
+View. They work with the Find and Replace window open or closed. They
+repeat the last search that found something, including its Match Case,
+Whole Word, and formatting choices. They only find text; they never
+replace it.
 
 (operations-specific-to-nimas-files)=
 ### Operations Specific to NIMAS Files
@@ -3182,7 +3284,8 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Ctrl + C | Copy the selected text |
 | Ctrl + V | Paste copied text |
 | Ctrl + F | Open the Find and Replace window |
-| F3 | Repeat the last search |
+| F3 | Find the next instance of the last search |
+| Shift + F3 | Find the previous instance of the last search |
 | Shift + Enter | Insert Line Break |
 | Ctrl + Enter | Insert Page Break |
 | Ctrl + 5 | Convert text to Print Page Number |
