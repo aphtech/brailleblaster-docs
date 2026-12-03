@@ -17,7 +17,7 @@ release = '3.0'
 extensions = ["myst_parser"]
 
 templates_path = ['_templates']
-exclude_patterns = []
+exclude_patterns = ['command_line.md']
 
 
 

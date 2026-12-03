@@ -187,6 +187,7 @@ If you are creating a document from scratch, you can type your text
 directly into BrailleBlaster. Formatting and editing can be applied as
 you create your document.
 
+(opening-files)=
 #### Opening Files ![Open files icon](openicon.PNG "Open files icon")
 
 If you want to open a file in BrailleBlaster or continue working on a
@@ -230,6 +231,33 @@ BrailleBlaster **except** in NIMAS XML, TXT, BRL, and ZIP file types.
 
 - NIMAS zipped files (\*.zip)
 
+(opening-word-files)=
+##### Opening Microsoft Word Files
+
+When you open a Microsoft Word file (DOCX), BrailleBlaster keeps as much
+of its layout as it can:
+
+- **Page breaks:** Manual page breaks, and paragraphs with "Page break
+  before" turned on, become braille page breaks, the same as using the
+  {ref}`Page Break <adding-braille-page-numbers>` tool.
+- **Unnumbered list styles:** Paragraphs in the Word styles List,
+  List 2 through List 9, List Continue, and List Paragraph (when Word
+  does not number them) become list items with 1-3 margins and no
+  bullet. Line breaks inside these paragraphs are kept.
+- **Bulleted and numbered lists:** Paragraphs that Word numbers or
+  bullets become list items with their bullets or numbers.
+- **Indent styles:** A Word paragraph style named after a braille
+  indent, such as "1-3" or "3-5", gets the
+  {ref}`numeric style <numeric-styles>` with the same name.
+- **Emphasis and capitals across paragraphs:** When bold, italic, or
+  other emphasis, or a passage in all capitals, continues from one
+  List Paragraph paragraph into the next, BrailleBlaster translates it
+  as one UEB passage instead of ending and starting the passage again
+  at each paragraph.
+
+Other paragraphs become Body Text (3-1 margins). Check the formatting
+after opening a Word file and apply styles where needed.
+
 ##### Using a NIMAS XML File
 
 Within a NIMAS XML file, some of the print may be automatically
@@ -245,6 +273,40 @@ the {ref}`Operations Specific to NIMAS Files section <operations-specific-to-nim
 If your file contains MathML, it is converted to ASCII Math and
 translated into your chosen math braille code.
 
+(opening-older-files)=
+##### Opening Files from Earlier Versions of BrailleBlaster
+
+BrailleBlaster opens BBX and BBZ files made with BrailleBlaster 1.x and
+BrailleBlaster 2.0. Open them the same way as any other file. As the
+file opens, BrailleBlaster converts it to the current format and shows a
+File converted message that tells you which version of BrailleBlaster
+made the file.
+
+Most of the document is converted with its formatting, including
+headings and other styles, emphasis, lists, poems, tables, print page
+numbers, volumes, images, line numbers, boxes, and page breaks. A part
+that cannot be converted exactly is added as Body Text. Its text is kept,
+but its formatting is not. The File converted message tells you how many
+items were added as Body Text. In files from BrailleBlaster 2.0, these
+are added as Body Text:
+
+- table of contents entries
+- spatial math
+- styles and items the current version does not have
+- tables that cannot be read
+- math that cannot be converted
+
+BrailleBlaster translates the converted document again with your current
+settings. Braille that was stored in the old file is not kept.
+
+Review the formatting before you emboss a converted document. Look for
+text that was added as Body Text and apply the correct style to it.
+
+Your original file is not changed. The document's tab shows the name
+"*name* (converted).bbz". The first time you save the document,
+BrailleBlaster opens the Save As window with that name suggested, so you
+keep the original file unless you choose its name.
+
 #### Saving Files ![Save files icon](saveicon.PNG "Save files icon")
 
 There are several unique file types that BrailleBlaster uses when saving
@@ -255,11 +317,10 @@ file type. It is a zipped NIMAS file set. When the ZIP file is saved, it
 saves as a BBZ. This allows images to remain in the file.
 
 **BrailleBlaster XML File (BBX):** XML stands for eXtensible Markup
-Language. BBX was the previous file standard for BrailleBlaster. Now it
-saves everything as a BBZ, see below. However, if you have a BBX
-document, it should be able to be opened in BrailleBlaster. Note that
-support for this feature is limited and a very complex BBX file may not
-open.
+Language. BBX was the previous file standard for BrailleBlaster. Now
+BrailleBlaster saves everything as a BBZ, see above. You can still open
+BBX files, including files made with BrailleBlaster 1.x and 2.0. See
+{ref}`Opening Files from Earlier Versions of BrailleBlaster <opening-older-files>`.
 
 **Braille Ready File (BRF):** BrailleBlaster allows files to be saved as
 a BRF. You can also save your file in the Portable Embosser Format
@@ -370,6 +431,24 @@ Go to Navigate \> End or use the keyboard shortcut (Ctrl + End). This
 places the cursor at the end of the file, after the last word on the
 last page.
 
+(navigating-through-text-elements)=
+##### Navigating Through Text Elements
+
+Each paragraph, heading, list item, or other block of text with its own
+style is an element. Moving from one element to the next is a quick way
+to review the formatting of your document, because the Style view shows
+the style of the element the cursor is in.
+
+- **Next element:** Go to Navigate \> Next Element or use the keyboard
+  shortcut (Ctrl + Down). The cursor moves to the beginning of the next
+  element.
+- **Previous element:** Go to Navigate \> Previous Element or use the
+  keyboard shortcut (Ctrl + Up). The cursor moves to the beginning of
+  the previous element.
+
+A table counts as one element: Next Element and Previous Element move
+past the whole table instead of stopping in each cell.
+
 ##### Navigating to a Particular Page
 
 Go to Page allows you to navigate to a specific page in your document.
@@ -418,14 +497,74 @@ braille lines per page, if you need a running head, and so on.
 
 Go to Settings \> Translation Settings
 
-![Settings window; Translation Settings tab](translationsettings.PNG "Settings window; Translation Settings tab")
+![Settings window; Translation Settings tab with UEB-UNCONTRACTED selected, showing the Contraction Relaxer group](translationsettings.PNG "Settings window; Translation Settings tab with UEB-UNCONTRACTED selected, showing the Contraction Relaxer group")
 
-The default translation setting for BrailleBlaster is UEB, but other
-translation options include: UEB Uncontracted, UEB with Nemeth
-(Contracted and Uncontracted), Spanish US (Uncontracted and
-Contracted), Cherokee Plus Nemeth, and EBAE (Contracted and
-Uncontracted). The EBAE options are older translations and are marked
-"(Legacy)" in the list.
+The default Braille Standard is UEB. The Braille Standard list has these
+choices:
+
+- CHEROKEE-PLUS-NEMETH
+- SPANISH-US-CONTRACTED
+- SPANISH-US
+- UEB-PLUS-NEMETH
+- UEB-UNCONTRACTED-PLUS-NEMETH
+- UEB-UNCONTRACTED
+- UEB
+- EBAE-UNCONTRACTED (Legacy)
+- EBAE (Legacy)
+
+The EBAE choices are older translations and are marked "(Legacy)" in
+the list.
+
+(contraction-relaxer)=
+##### Allowing Some Contractions in Uncontracted UEB (Contraction Relaxer)
+
+The Contraction Relaxer lets you add UEB contractions to uncontracted
+(grade 1) UEB a few at a time. This is useful for readers who are
+learning contractions one unit at a time: the braille uses only the
+contractions they have learned so far.
+
+The Contraction Relaxer is in the Contraction Relaxer group on the
+Translation Settings tab. It only works when the Braille Standard is
+UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH. For other standards
+it is unavailable (dimmed).
+
+To allow some contractions:
+
+1.  Go to Settings \> Translation Settings.
+2.  In Braille Standard, select UEB-UNCONTRACTED or
+    UEB-UNCONTRACTED-PLUS-NEMETH.
+3.  In the Relax Level list, select the last unit the reader has
+    learned. Each level includes the contractions of that unit and of
+    every unit above it in the list. The levels are:
+    - Fully Uncontracted (Grade 1 UEB), which adds no contractions
+    - Unit 2: Alphabetic Wordsigns
+    - Unit 3: Strong contractions and, for, of, the, with
+    - Unit 5: Shortform words ab, ac, af, ag, al, bl, ei, fr, ll
+    - Unit 6: Strong groupsigns, wordsigns, and shortform words ch, sh,
+      th, wh, ou, st
+    - Unit 7: Strong groupsigns and shortform words ar, ed, er, gh, ow,
+      ing
+    - Unit 9: Dot 5 initial-letter contractions
+    - Unit 11: Two-cell punctuation and shortform words
+    - Unit 12: Initial letter contractions for dots 4-5, 4-5-6
+    - Unit 14: Lower Wordsigns his, was, were, be, in, enough
+    - Unit 15: Lower Groupsigns be, con, dis, ea, bb, cc, ff, gg, in, en
+    - Unit 17: Final-letter groupsigns
+4.  To see which contractions the selected level allows, select View
+    Contractions. The Contraction List window opens. Close it to return
+    to the Settings window.
+5.  Select OK. The document is translated again with the contractions
+    you chose.
+
+To go back to fully uncontracted braille, select Fully Uncontracted
+(Grade 1 UEB) in the Relax Level list and select OK.
+
+**Note:** The relax level is a BrailleBlaster setting, not part of the
+document. BrailleBlaster stores the allowed contractions in the same
+local file as translation corrections saved with Save Translation
+Locally (see
+{ref}`Correcting the Braille Translation <correcting-the-braille-translation>`).
+Math contractions are not included.
 
 #### Setting Page Numbering
 
@@ -517,14 +656,20 @@ currently available.
 
 ![Settings window; Embosser tab](embossersettings.PNG "Settings window; Embosser tab")
 
-2.  Complete the fields in the Edit embosser configuration window to configure your
-    embosser profile.
-
-3.  Click OK to complete your embosser profile set up or click Cancel to
-    close the window without saving any changes.
+2.  Select Add... to add a new embosser, or select an embosser in the
+    list and select Edit... to change it. The Edit embosser configuration
+    window opens.
 
 ![Edit embosser configuration window](editembosser.PNG "Edit embosser configuration window")
 
+3.  Complete the fields in the Edit embosser configuration window to
+    configure your embosser profile. Each field is described in
+    {ref}`Edit Embosser Fields <edit-embosser-fields>` below.
+
+4.  Click OK to complete your embosser profile set up or click Cancel to
+    close the window without saving any changes.
+
+(edit-embosser-fields)=
 ##### Edit Embosser Fields
 
 **Name:** The name can be as long as you want to identify the embosser,
@@ -670,6 +815,7 @@ the Manage Embossers button, which opens the {ref}`Embosser Settings <setting-up
 The Table tool and Table Editor in BrailleBlaster can help you create
 and reformat braille tables.
 
+(inserting-creating-an-unformatted-table)=
 #### Inserting/Creating an Unformatted Table
 
 To create a table manually:
@@ -712,6 +858,13 @@ needs.
 
 - Math Translation is used when you need to create linear math. For
   this BrailleBlaster uses [ASCII Math](https://asciimath.org/).
+
+- Six Key Mode lets you type braille into the table entries with the
+  keyboard keys FDS and JKL. Turn it on or off with Translation \> Six
+  Key Mode or the keyboard shortcut (Alt + X). It is the same setting
+  as Tools \> Six Key Mode in the main window, so turning it on or off
+  in one place changes both. See
+  {ref}`Entering Braille Directly into a Document <entering-braille-directly-into-a-document>`.
 
 Note: The keyboard shortcuts for creating Emphasis and making
 Translation changes are the same in the Table Editor as they are in the
@@ -811,7 +964,10 @@ the drop-down menu labeled Simple Table Options.
       or 1 cell between each column. The default is 2.
     - Guide dots: Controls whether guide dots appear after material in
       columns. Choose either Enabled or Disabled. The default is
-      enabled.
+      enabled. When enabled, guide dots are only added where at least
+      two fit, and they are left out after an entry that runs over
+      onto another line (except in the first column, where the dots
+      follow the last line of the entry).
     - Row headings: Controls whether information in column 2 and beyond
       appears on the same line as any runovers in column 1. When
       enabled, materials in column 2 and beyond begin on the same line
@@ -819,7 +975,11 @@ the drop-down menu labeled Simple Table Options.
       in column 2 and beyond begins on the same line on which the heading
       starts. The default is enabled.
     - Columns widths: Allows control over the cell width of individual
-      columns. Choose either default or custom. When custom is selected,
+      columns. Choose either default or custom. With default, each
+      column is as wide as its widest entry. If the columns do not fit
+      on the line at that width, BrailleBlaster makes them narrower so
+      the entries and headings fit on as few lines as possible, never
+      narrower than the longest word in the column. When custom is selected,
       a set of editable fields appears below the drop-down menu, showing
       each column in the table. (More about column widths following step
       2.)
@@ -1552,6 +1712,42 @@ To adjust the number of styles:
 2.  Select the number of levels that you wish to view in the drop-down
     menus in the Styles toolbar.
 
+(configuring-style-loadouts)=
+##### Configuring Style Loadouts
+
+A loadout lets you apply the styles of one style category with the
+keyboard. Once a loadout is set, Alt + 1 through Alt + 8 apply the
+first eight styles of that category, in the order they appear in its
+Styles menu. For example, with the List loadout set for lists with 2
+levels, Alt + 1 applies List 2a and Alt + 2 applies List 2b.
+
+To set a loadout:
+
+1.  Go to Styles \> Configure \> Loadouts and select a category, or use
+    its keyboard shortcut:
+    - Basic (Ctrl + Shift + B)
+    - Captions (Ctrl + Shift + C)
+    - Heading (Ctrl + Shift + H)
+    - List (Ctrl + Shift + L)
+    - Poetry (Ctrl + Shift + P)
+    - Plays (Ctrl + Shift + A)
+    - Glossary (Ctrl + Shift + G)
+    - Exercise (Ctrl + Shift + E)
+    - Index (Ctrl + Shift + I)
+    - Numeric (Ctrl + Shift + U)
+    - Notes (Ctrl + Shift + N)
+    - Miscellaneous (Ctrl + Shift + 0)
+2.  If the category has styles for different numbers of levels, such as
+    List or Poetry, the Style Loadouts window opens and asks "How many
+    levels of nesting?" Select the number of levels (or press its
+    number key) and select OK.
+3.  Place the cursor in the text and press Alt plus the number of the
+    style you want to apply.
+
+The loadout stays set until you choose another one, and BrailleBlaster
+remembers it the next time you start the program. The name of the
+current loadout is shown in the lower right corner of the main window.
+
 #### Using Style Options
 
 Sometimes it is necessary for a braille document to have additional
@@ -1769,6 +1965,7 @@ To add a page change indicator:
     indicator to appear.
 2.  Select Insert \> Blank Print Page Indicator.
 
+(adding-braille-page-numbers)=
 ##### Adding Braille Page Numbers
 
 Braille page numbers are added automatically with BrailleBlaster. You
@@ -1802,7 +1999,7 @@ To edit a page number:
 The Page Number Dialog gives you several options to change both your
 print and braille pages.
 
-![page number dialog window; edit page number tab](pagenumberdialog.PNG "page number dialog window; edit page number tab")
+![page number dialog window; edit page number tab; print page indicator tab](pagenumberdialog.PNG "page number dialog window; edit page number tab; print page indicator tab")
 
 ##### Changing Print Page Indicators
 
@@ -2091,6 +2288,15 @@ inaccurate and needs to be changed. BrailleBlaster has several tools for
 correcting braille text in your current document and applying it to
 future documents.
 
+**Note:** In UEB, when a word or other unspaced text, such as a web
+address, is too long to fit on one braille line, BrailleBlaster divides
+it with the line continuation indicator (dot 5) at the end of the line.
+Where it can, it divides after a slash or hyphen, or before a period or
+@ sign. A long string that fits whole on the next line is moved there
+instead. Other braille codes divide long text at the end of the line
+without an indicator.
+
+(entering-braille-directly-into-a-document)=
 #### Entering Braille Directly into a Document
 
 Six Key Mode allows six key transcription within BrailleBlaster. When
@@ -2122,6 +2328,9 @@ To use Six Key Mode:
     back to Tools \> Six Key Mode or use the keyboard shortcut (Alt + X)
     again.
 
+Six Key Mode also works in the Table Editor. See
+{ref}`Inserting/Creating an Unformatted Table <inserting-creating-an-unformatted-table>`.
+
 #### Changing the Text Translation
 
 Even after you have designated your translation settings, you can change
@@ -2150,6 +2359,7 @@ To change text translation:
 force the translation to appear a certain way, but BrailleBlaster does
 not allow it otherwise.
 
+(correcting-the-braille-translation)=
 #### Correcting the Braille Translation
 
 Correct Braille Translation allows you to submit translation corrections
@@ -2227,60 +2437,101 @@ To view past braille translation corrections:
 The Find and Replace tool allows you to find and edit text and
 formatting easily.
 
+To open Find and Replace, go to Edit \> Find... OR use the keyboard
+shortcut (Ctrl + F). The Find and Replace window has these parts:
+
+- Find: The textbox where you type the text you want to find, and a
+  Formatting button for finding formatted text. The box under it lists
+  any Find formatting you have chosen.
+- Replace With: The textbox where you type the replacement text, and a
+  Formatting button for changing formatting. The box under it lists any
+  Replace formatting you have chosen.
+- Direction: Down searches toward the end of the document and Up
+  searches toward the beginning. Down is selected unless you change it.
+- Match Case and Whole Word checkboxes.
+- Find Next, Replace, and Replace All buttons.
+- Reset and Close buttons.
+
+The Find and Replace With textboxes remember what you have typed in
+them. Select the arrow at the right side of either textbox to choose
+something you searched for earlier. When you open Find and Replace
+again, it shows your last search, including any formatting you chose.
+
+**Note:** A non-breaking space appears as a black square (■) in the
+Find and Replace With textboxes.
+
 #### Finding Text
 
 To find text in your document:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
+
 2.  Type the text you want to search for into the Find textbox.
 
-![find and replace window with example; find button selected](find.jpg "find and replace window with example; find button selected")
+    BrailleBlaster searches for exactly the characters you type,
+    including punctuation and symbols such as \$, ?, \*, and
+    parentheses. Any number of spaces in the Find textbox matches any
+    number of spaces in the document, and a straight apostrophe (') finds
+    a curly apostrophe (’) and the other way around. BrailleBlaster also
+    finds text that is only partly bold, italic, or in another text
+    attribute.
+
+![Find and Replace window with "the" in the Find textbox and Whole Word checked](find.png "Find and Replace window with \"the\" in the Find textbox and Whole Word checked")
 
 3.  (Optional step) Select one or both options to narrow down the search:
 
-- Match Case: Only searches for the text as you type it in regard to
-  capitalization.  
-  **Example:** If you search for “THE” with Match Case checked,
-  BrailleBlaster only finds instances of the fully capitalized
-  characters “THE” and ignores any others, like “The” or “the.”
+    - Match Case: Only finds the text with the same capitalization as you
+      typed it.  
+      **Example:** If you search for “THE” with Match Case checked,
+      BrailleBlaster only finds instances of the fully capitalized
+      characters “THE” and ignores any others, like “The” or “the.”
 
-- Whole Word: Only searches for instances of the text that are preceded
-  and followed by a space, rather than instances of the characters
-  within a longer word.  
-  **Example:** If you search for “the” with Whole Word checked,
-  BrailleBlaster only finds instances of “the” where it stands alone as
-  a word, and ignores results like “theater,” “them,” “bathe,” and so
-  on.
+    - Whole Word: Only finds the text when it is not part of a longer
+      word. A match cannot have a letter or number directly before or
+      after it, but it can have a space or punctuation.  
+      **Example:** If you search for “the” with Whole Word checked,
+      BrailleBlaster finds “the” where it stands alone as a word, even
+      in “the,” or “(the”, and ignores results like “theater,” “them,”
+      “bathe,” and so on.
 
-4.  Select the Find button to search for an instance of the text. The next
-    instance of the text is highlighted in the Print View.
+4.  (Optional step) Under Direction, select Down to search toward the
+    end of the document or Up to search toward the beginning.
 
-5.  (Optional step) Continue using the Find button to cycle through the
-    document. You can also cycle through the document forwards or backwards
-    by selecting one of those options.
+5.  Select the Find Next button. BrailleBlaster searches from the
+    cursor in the direction you chose and highlights the next instance of
+    the text in the Print View.
 
-6.  Select Close when finished.
+6.  (Optional step) Continue selecting Find Next to move through the
+    document.
+
+    When BrailleBlaster reaches the end of the document (or the
+    beginning, if you are searching Up), it tells you so. Select OK to
+    continue searching from the other end of the document, or Close to
+    stop. If you search Down from the beginning of the document and the
+    text is not there, BrailleBlaster shows Word Not Found.
+
+7.  Select Close when finished.
+
+**Note:** Find does not find text that runs across two paragraphs or
+other blocks of text.
 
 #### Replacing Text
 
 To replace text in your document:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
 
 2.  Type the text you want to replace into the Find textbox.
 
 3.  (Optional step) If appropriate, check the Match Case or Whole Word
-    checkboxes.
+    checkboxes, and choose a Direction.
 
-    - Match Case: Only searches for the text as you type it in regard to
-      capitalization.  
+    - Match Case: Only finds the text with the same capitalization as you
+      typed it.  
       **Example:** If you enter “even” in the Find textbox with Match Case
       checked, BrailleBlaster finds “even” but skips “Even” and “EVEN.”
-    - Whole Word: Only searches for instances of the text that are preceded
-      and followed by a space, rather than instances of the characters
-      within a longer word.  
+    - Whole Word: Only finds the text when it is not part of a longer
+      word.  
       **Example:** If you search for “the” with Whole Word checked,
       BrailleBlaster only finds instances of “the” where it stands alone as
       a word, and ignores results like “theater,” “them,” “bathe,” and so
@@ -2288,43 +2539,82 @@ To replace text in your document:
 
 4.  Type the replacement text in the Replace With textbox.
 
-5.  Select the Find button to search for instances of the text.
+    To delete the text instead, leave the Replace With textbox empty.
 
-6.  Select the Replace button to replace that instance of text in the Find
-    box.
+![Find and Replace window with "even" in the Find textbox, "odd" in the Replace With textbox, and Match Case checked](findreplace.png "Find and Replace window with \"even\" in the Find textbox, \"odd\" in the Replace With textbox, and Match Case checked")
 
-![find and replace window with example](findreplace.jpg "find and replace window with example")
+5.  Select Find Next to highlight the first instance of the text.
 
-7.  Pressing Replace again moves you to the next instance of the word in the
-    Find box and pressing it once more replaces the text. You can continue
-    that way, OR you can select Replace All, changing ALL of the instances
-    at once without clicking through each one.
+6.  Select Replace to replace the highlighted instance.
+    BrailleBlaster then highlights the next instance in the direction you
+    chose, so you can select Replace again to replace it or Find Next to
+    skip it.
+
+    If no instance is highlighted when you select Replace, BrailleBlaster
+    highlights the next instance first without changing it. Select
+    Replace again to replace it.
+
+7.  (Optional step) Select Replace All to replace every instance of the
+    text in the document at once, without stepping through them.
+    BrailleBlaster then tells you how many instances it replaced.
 
 8.  Select Close when you are finished.
+
+Replace and Replace All give the same result. How the capitalization of
+the replacement text is set depends on Match Case:
+
+- Match Case checked: The replacement text goes into the document
+  exactly as you typed it.
+- Match Case unchecked: The replacement text follows the capitalization
+  of the text it replaces.
+  - If the found text is all capital letters, the replacement text is
+    changed to all capital letters.
+  - If the found text starts with a capital letter, the replacement text
+    is changed to start with a capital letter.
+  - Otherwise, the replacement text goes in as you typed it.
+
+  Capital letters that you type in the Replace With textbox are never
+  changed to lowercase.
+
+  **Example:** With Match Case unchecked, if you find “even” and
+  replace it with “odd,” “even” becomes “odd,” “Even” becomes “Odd,”
+  and “EVEN” becomes “ODD.”
+
+When the found text is partly bold, italic, or in another text
+attribute, the replacement text goes where the found text starts, and
+the text around it keeps its formatting.
+
+**Note:** Replace and Replace All do not change text in tables. Replace
+shows a message when the highlighted text is in a table, and Replace
+All tells you how many instances it found in tables. Use the Table
+Editor to change text in a table.
+
+**Note:** To undo a Replace All, use Edit \> Undo (Ctrl + Z) once. Each
+Replace is undone one at a time.
 
 #### Finding Formatted Text
 
 In addition to changing text through the Find and Replace function, the
-formatting on text can also be located using the Formatting button in
-the Find and Replace window.
+formatting on text can also be located using the Formatting button
+beside the Find textbox.
 
 To find formatted text:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
-2.  Click Formatting to open the types of Formatting for Find and for
-    Replace.
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
+2.  Select the Formatting button beside the Find textbox. The Find
+    Formatting choices open below it, and the button changes to Close
+    Formatting.
 
 The three types of formatting that can be searched for are:
 
 - Styles: Focuses on Styles of text and margins.
+- Text Attributes: Focuses on Emphasis and Translation of text.
 - Containers: Focuses on other boxes of text such as a box or full color
   box.
-- Text Attributes: Focuses on Emphasis and Translation of text.
 
-![formatting window](findformat.jpg "formatting window")
+![Find and Replace window with the Formatting choices open for both Find and Replace With](findformat.png "Find and Replace window with the Formatting choices open for both Find and Replace With")
 
-The three options have an Add button and Not radio buttons.
+Each type has a Not checkbox, a list, and an Add button.
 
 - Add: Only finds the text you typed if it has the selected
   formatting.  
@@ -2332,105 +2622,127 @@ The three options have an Add button and Not radio buttons.
   to the Find box, your search only finds the word “The” if it appears
   within a Heading 1 style and ignores all other instances.
 
-- Not Radio Buttons: The behavior of the Not button is a little more
-  complicated. It finds all instances of the text unless it has the
+- Not checkbox: Finds all instances of the text unless they have the
   selected formatting.  
-  **Example:** If you type “The” in the Find textbox, select Not, and add
+  **Example:** If you type “The” in the Find textbox, check Not, and add
   “Heading 1,” the Find box shows “Not Heading 1,” and your search finds
   all instances of “The” that are not within Heading 1 styles.
 
-![formatting window with Heading 1 highlighted](findheading1.jpg "formatting window with Heading 1 highlighted")
+![Find and Replace window with Heading 1 added under Find](findheading1.png "Find and Replace window with Heading 1 added under Find")
 
-![formatting window with not Heading 1 highlighted](findnotheading1.jpg "formatting window with not Heading 1 highlighted")
+![Find and Replace window with Not Heading 1 added under Find](findnotheading1.png "Find and Replace window with Not Heading 1 added under Find")
 
-3.  Styles, Containers, and Text Attributes each have lists of options.
+3.  Styles, Text Attributes, and Containers each have lists of options.
     Select whatever Formatting is appropriate.
 
-4.  Click Add to add Styles, Containers or Text Attributes to the Find box.
+4.  Select Add to add the Style, Text Attribute, or Container to the
+    box under the Find textbox.
 
-    This action adds the selected item to the textbox under Find. If you
-    decide you do not want an item included in your Formatting, select Reset
-    to clear the Find box.
+    You can add more than one item. BrailleBlaster then only finds text
+    that matches all of them. If you decide you do not want an item
+    included in your Formatting, select Reset to clear it (Reset also
+    clears the rest of the search; see Resetting Find and Replace).
 
-**Note:** Only one style can be added or removed at a time. Clicking a
-different style and then the Add button only changes the style selected
-in the textbox.
+5.  Select Close Formatting to hide the Find Formatting choices. The
+    Formatting you have selected stays listed under the Find textbox.
 
-5.  Click Close Formatting to return to the Find and Replace window.
+6.  Select Find Next to find the formatted text.
 
-    The Formatting you have selected now appears in a textbox under Find
-    Text.
+7.  When finished, select Close to exit the Find and Replace window.
 
-6.  When finished, click Close to exit the Find and Replace window.
+You can leave the Find textbox empty to search for formatting alone.
+Each stretch of text with that formatting is then one match.
+
+**Example:** With the Find textbox empty and “Bold” added to the Find
+box, Find Next highlights each piece of bold text in turn.
 
 #### Replacing Formatted Text
 
 To replace formatted text:
 
-1.  Go to Edit \> Find and Replace OR use the keyboard shortcut (Ctrl +
-    F).
+1.  Go to Edit \> Find... OR use the keyboard shortcut (Ctrl + F).
 
-2.  Click Formatting to open the Formatting window.  
-    The two options of formatting that can be changed are:
+2.  Type the text you want to change into the Find textbox, or add Find
+    formatting as described in Finding Formatted Text.
+
+3.  Select the Formatting button beside the Replace With textbox. The
+    Replace Formatting choices open below it.  
+    The two types of formatting that can be changed are:
 
     - Styles: Focuses on Styles of text and margins.
     - Text Attributes: Focuses on Emphasis and Translation of text.
 
-    Both options have the Add button. Only Text Attributes has the Remove
-    Radio button.
+    Both have an Add button. Only Text Attributes has the Remove
+    checkbox.
 
-    - Add: Adds the selected format to any instances of the specified text
-      in the Find and Replace window.  
-      **Example:** If you type “The” in the Find textbox and add “Heading 1”
-      to the Replace box, your search replaces the formatting of every
-      instance of “The” to be within the Heading 1 style.
+    - Add: Adds the selected format to the text BrailleBlaster finds.  
+      **Example:** If you type “even” in the Find textbox and add “Bold”
+      to the Replace box, each “even” becomes bold.
+    - Styles apply to the whole paragraph or block of text that contains
+      the found text.  
+      **Example:** If you type “The” in the Find textbox and add
+      “Heading 1” to the Replace box, each paragraph that contains “The”
+      changes to the Heading 1 style.
+    - Remove: Check Remove before selecting Add to take the selected
+      Text Attribute off the found text. You cannot remove a style, but
+      you can replace it. Indicate the style you are looking for in Find
+      and the style you are replacing it with in Replace.
 
-    - Remove: You cannot remove a style, but you can replace it. You
-      indicate the style you are looking for in Find and the style you are
-      replacing with in Replace.
+![Find and Replace window with "even" in the Find textbox and Bold added under Replace With](replaceformat.png "Find and Replace window with \"even\" in the Find textbox and Bold added under Replace With")
 
-3.  Styles and Text Attributes have lists of options. Select whatever
+4.  Styles and Text Attributes have lists of options. Select whatever
     Formatting is appropriate.
 
-4.  Click on the Add button to add the Styles or Text Attributes to the
-    Replace box.
+5.  Select the Add button to add the Style or Text Attribute to the box
+    under the Replace With textbox.
 
-    This action adds the selected item to the textbox under Replace. If you
-    decide you do not want an item included in your Formatting, select Reset
-    to clear the Replace box.
+    **Note:** You can add only one style under Replace With. To choose a
+    different style, select Reset and start again.
 
-    Note: Only one style can be added or removed at a time. Clicking a
-    different style and then the Add button simply replaces the style
-    selected in the bottom textbox.
+6.  Choose what happens to the text:
 
-5.  Select Close Formatting to return to the Find and Replace window.
+    - To change only the formatting, leave the Replace With textbox
+      empty. The found text stays as it is.
+    - To change the text too, type the new text in the Replace With
+      textbox. Text Attributes are added to the new text only, not to
+      the text around it.
 
-    The Formatting you have selected now appears in a textbox under Replace
-    with.
+7.  Select Close Formatting to hide the Replace Formatting choices.
+    The Formatting you have selected stays listed under the Replace With
+    textbox.
 
-6.  When finished, click Close to exit the Find and Replace window.
+8.  Select Find Next and then Replace, or select Replace All, as
+    described in Replacing Text.
+
+9.  When finished, select Close to exit the Find and Replace window.
+
+**Note:** If you search for formatting only (the Find textbox is empty),
+you must type Replace With text or add Replace formatting. Otherwise
+BrailleBlaster shows “Choose Replace With text or formatting!” and does
+not change anything. If you type Replace With text, each stretch of text
+with the Find formatting is replaced with it.
 
 #### Resetting Find and Replace
 
-Click Reset to clear all selected formatting options and checkboxes. The
-most recently searched text remains in the Find and Replace With
-fields.
+Select Reset to start a new search. Reset clears the Find and Replace
+With textboxes and all selected formatting, unchecks Match Case and
+Whole Word, and sets Direction back to Down. Your earlier searches are
+still listed in the Find and Replace With textboxes.
 
 #### Repeating the Last Search
 
-Repeat Last Search lets you repeat what you have searched for even after
-closing Find and Replace.
+You can repeat your last search even after closing Find and Replace:
 
-To repeat the last search, Go to Edit \> Repeat Last Search OR use the
-keyboard shortcut (F3).
+- F3: Finds the next instance of your last search, toward the end of
+  the document.
+- Shift + F3: Finds the previous instance of your last search, toward
+  the beginning of the document.
 
-This action searches the document for the last searched item from Find
-and Replace and highlights it in the Print View. It does not open the
-Find and Replace window or make any changes.
-
-**Note:** Continuing to use Repeat Last Search cycles you through the
-document. If your last search also included Replace information, your
-text is replaced when you move to the next item.
+Both keys search from the cursor and highlight the text in the Print
+View. They work with the Find and Replace window open or closed. They
+repeat the last search that found something, including its Match Case,
+Whole Word, and formatting choices. They only find text; they never
+replace it.
 
 (operations-specific-to-nimas-files)=
 ### Operations Specific to NIMAS Files
@@ -2528,11 +2840,16 @@ contained in the container. Once selected, you can select {ref}`Unwrap Element <
 from the highlighted text, returning it to body text (3-1 margins). You
 can also search for particular containers in {ref}`Find and Replace <finding-and-replacing-text-and-styles>`.
 
+**Contraction Relaxer:** A group on the Translation Settings tab that
+adds UEB contractions to uncontracted UEB one unit at a time. See
+{ref}`Allowing Some Contractions in Uncontracted UEB <contraction-relaxer>`.
+
 **Element:** Each section of text with a style applied to it is
 considered an element in BrailleBlaster. For example, every individual
 paragraph of Body Text or every individual line of a Poem is considered
 an element. You can navigate through each element, as described in
-Navigating Through Text Elements to review the formatting.
+{ref}`Navigating Through Text Elements <navigating-through-text-elements>`,
+to review the formatting.
 
 **Exit** (Alt + F4): Closes the BrailleBlaster application, including
 any open documents but giving an opportunity to save if changes have
@@ -2543,7 +2860,8 @@ There are not enough shortcut key combinations available for every style
 in BrailleBlaster. As an alternative, you can configure the loadout to a
 particular style type and designate the style levels (as appropriate) to
 quickly change the formatting of your text, using shortcut keys rather
-than clicking with the mouse. See Configuring Style Loadouts for more information.
+than clicking with the mouse. See
+{ref}`Configuring Style Loadouts <configuring-style-loadouts>` for more information.
 
 **Set Cell Position:** Sets the indentation position of the text at your
 chosen cursor position. A dialog box opens in which you can type the
@@ -2578,12 +2896,7 @@ that the name of the style is in line with the corresponding print to
 the right. The complete detailed list of styles are found in the
 {ref}`Appendix A: Formatting Styles <appendix-a-formatting-styles>`.  
 **Note**: An asterisk next to a style name in the Style view represents
-an image in that element. More details are in the Describing Images with the Image Describer
-section.
-
-**TOC Builder:** The tool used to build the Table of Contents (TOC).
-Complete instructions on using this feature are available in
-Building the Table of Contents.
+an image in that element.
 
 **Toggle:** Turns something on or off. For example, clicking View \> Toggle
 Views \> Breadcrumbs turns off the Breadcrumbs, removing them from the
@@ -2602,8 +2915,11 @@ use the program more effectively.
 The Help menu in BrailleBlaster covers several areas. Some things you
 can use Help for include:
 
-- Access a local copy of the BrailleBlaster User Guide OR use the
-  keyboard shortcut (F1).
+- Open this user guide with Help \> BrailleBlaster User Guide or the
+  keyboard shortcut (F1). The guide opens in your web browser from a
+  copy installed with BrailleBlaster, so it works without an internet
+  connection. The latest version is online at
+  <https://aphtech.github.io/brailleblaster-docs/>.
 - Check for Updates, for the most up-to-date version of the program.
 - Find which version of BrailleBlaster you are using, which is helpful
   for reporting errors to APH staff.
@@ -2681,6 +2997,7 @@ These styles include some of the simple styles common to transcription.
 | Displayed Blocked Text | Displayed blocked paragraph following blocked text (1-1) | 3-3 | Before & After |
 | Displayed Body Text | Displayed indented paragraph following body text (3-1) | 5-3 | Before & After |
 
+(numeric-styles)=
 ### Numeric Styles
 
 Numeric styles apply the margins selected based on the indentation of the
@@ -2817,7 +3134,7 @@ word Glossary followed by the number for each level within the glossary.
 After the number there is a letter indicating the separate margins in
 each level. Typically, the publisher has identified the term and the
 definition within the file, allowing the term to be used as a Guide Word
-automatically. See Working with Alphabetic References for more information.
+automatically.
 
 ![glossary styles menu](styleglossarymenu.jpg "glossary styles menu")
 
@@ -2838,7 +3155,6 @@ Index styles are arranged in submenus based on the number of levels
 within the index, ranging from 1 to 5. Each style begins with the word
 Index followed by the number for each level within the index. After the
 number there is a letter indicating the separate margins in each level.
-See Working with Alphabetic References for more information.
 
 ![index styles menu](styleindexmenu.jpg "index styles menu")
 
@@ -2968,7 +3284,8 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Ctrl + C | Copy the selected text |
 | Ctrl + V | Paste copied text |
 | Ctrl + F | Open the Find and Replace window |
-| F3 | Repeat the last search |
+| F3 | Find the next instance of the last search |
+| Shift + F3 | Find the previous instance of the last search |
 | Shift + Enter | Insert Line Break |
 | Ctrl + Enter | Insert Page Break |
 | Ctrl + 5 | Convert text to Print Page Number |
@@ -3005,7 +3322,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Shift + Alt + 4 | Transcriber-Defined Typeform 4 |
 | Shift + Alt + 5 | Transcriber-Defined Typeform 5 |
 | LOADOUTS |  |
-| Ctrl + Shift + M | Set Miscellaneous style loadout |
+| Ctrl + Shift + 0 | Set Miscellaneous style loadout |
 | Ctrl + Shift + B | Set Basic style loadout |
 | Ctrl + Shift + C | Set Caption style loadout |
 | Ctrl + Shift + H | Set Heading style loadout |
@@ -3126,3 +3443,6 @@ different options and some recommended values for some embosser models.
 | BrailleBox V5 | \r\n        | \f          | \x1a   |
 | BrailleBox V4 | \r\n        | \f          | \x1a   |
 | Fanfold V5    | \r\n        | \f          | \x1a   |
+
+```{include} command_line.md
+```
