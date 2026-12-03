@@ -2219,6 +2219,14 @@ inaccurate and needs to be changed. BrailleBlaster has several tools for
 correcting braille text in your current document and applying it to
 future documents.
 
+**Note:** In UEB, when a word or other unspaced text, such as a web
+address, is too long to fit on one braille line, BrailleBlaster divides
+it with the line continuation indicator (dot 5) at the end of the line.
+Where it can, it divides after a slash or hyphen, or before a period or
+@ sign. A long string that fits whole on the next line is moved there
+instead. Other braille codes divide long text at the end of the line
+without an indicator.
+
 (entering-braille-directly-into-a-document)=
 #### Entering Braille Directly into a Document
 
