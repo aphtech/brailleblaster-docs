@@ -2747,8 +2747,11 @@ use the program more effectively.
 The Help menu in BrailleBlaster covers several areas. Some things you
 can use Help for include:
 
-- Access a local copy of the BrailleBlaster User Guide OR use the
-  keyboard shortcut (F1).
+- Open this user guide with Help \> BrailleBlaster User Guide or the
+  keyboard shortcut (F1). The guide opens in your web browser from a
+  copy installed with BrailleBlaster, so it works without an internet
+  connection. The latest version is online at
+  <https://aphtech.github.io/brailleblaster-docs/>.
 - Check for Updates, for the most up-to-date version of the program.
 - Find which version of BrailleBlaster you are using, which is helpful
   for reporting errors to APH staff.
