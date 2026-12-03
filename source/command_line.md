@@ -112,7 +112,7 @@ choose whether to continue without opening the file.
 ### Converting Files
 
 The `export` command converts a document to braille and saves the
-result without opening the BrailleBlaster window for editing. Type
+result without opening any BrailleBlaster window or dialog. Type
 `export`, then the format (`brf`, `pef`, or `ebraille`), then the file
 to convert, then the name of the file to create.
 
@@ -139,6 +139,12 @@ opened it in BrailleBlaster, using:
 
 Opening a document for conversion does not change it. The input file is
 never saved or modified.
+
+Files made with BrailleBlaster 1.x or 2.0 can be converted too.
+BrailleBlaster converts them to the current format as it opens them, the
+same as when you open them in the editor, but the File converted message
+is not shown. See
+{ref}`Opening Files from Earlier Versions of BrailleBlaster <opening-older-files>`.
 
 #### Exporting to BRF
 
@@ -247,13 +253,23 @@ created. When it fails, a short message is printed:
 | `Unable to convert file`                          | The eBraille file could not be created.                       |
 | `No Braille profile of '<name>' exists.`          | The name given to `--braille-profile` is not a known profile. |
 
+If the input file cannot be found or read, a message explaining the
+problem is printed instead.
+
+If the BrailleBlaster license has never been accepted, nothing is
+converted and this message is printed:
+
+```text
+Start BrailleBlaster once and accept the licence before exporting from the command line.
+```
+
 Scripts can check the exit code to find out whether a command worked:
 
-| Exit code | Meaning                                                                              |
-|-----------|--------------------------------------------------------------------------------------|
-| `0`       | Success.                                                                             |
-| `1`       | The file could not be opened or converted, or the braille profile was not found.     |
-| `2`       | The command was typed incorrectly, such as a missing file name or an unknown option. |
+| Exit code | Meaning                                                                                                             |
+|-----------|---------------------------------------------------------------------------------------------------------------------|
+| `0`       | Success.                                                                                                            |
+| `1`       | The file could not be opened or converted, the braille profile was not found, or the license has not been accepted. |
+| `2`       | The command was typed incorrectly, such as a missing file name or an unknown option.                                |
 
 When a command is typed incorrectly, BrailleBlaster prints what was
 wrong followed by the help for that command.
@@ -261,15 +277,20 @@ wrong followed by the help for that command.
 ### Things to Know Before Converting from the Command Line
 
 - **Run BrailleBlaster normally at least once first.** The first time
-  BrailleBlaster runs it shows the first-run setup. Until setup is
-  finished, `export` commands do not convert anything.
-- **A desktop session is required.** BrailleBlaster loads the same
-  components for an export as it does when you open a file normally, so
-  commands must be run while you are logged in to a desktop. They do
-  not work over a text-only remote connection.
-- **Messages may appear on screen.** If the input file cannot be found
-  or read, a message window may appear and wait for a response, even
-  during an export.
+  BrailleBlaster runs it shows the first-run setup, where you accept the
+  license. `export` commands skip the first-run setup. Until the license
+  has been accepted, they print a message and do not convert anything.
+- **A desktop session is required.** No window is shown during an
+  export, but BrailleBlaster loads the same components as it does when
+  you open a file normally, so commands must be run while you are logged
+  in to a desktop. They do not work over a text-only remote connection.
+- **No windows or questions appear.** An export never stops to wait for
+  a response. Messages and errors are printed in the terminal and
+  written to the BrailleBlaster log.
+- **An export does not change your BrailleBlaster setup.** It does not
+  ask to save, does not change your saved window sizes, and leaves any
+  auto-save recovery for the next time you start BrailleBlaster
+  normally.
 - **Existing output files are replaced.** Choose output file names
   carefully, especially in scripts.
 
