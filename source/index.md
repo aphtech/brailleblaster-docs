@@ -629,14 +629,20 @@ currently available.
 
 ![Settings window; Embosser tab](embossersettings.PNG "Settings window; Embosser tab")
 
-2.  Complete the fields in the Edit embosser configuration window to configure your
-    embosser profile.
-
-3.  Click OK to complete your embosser profile set up or click Cancel to
-    close the window without saving any changes.
+2.  Select Add... to add a new embosser, or select an embosser in the
+    list and select Edit... to change it. The Edit embosser configuration
+    window opens.
 
 ![Edit embosser configuration window](editembosser.PNG "Edit embosser configuration window")
 
+3.  Complete the fields in the Edit embosser configuration window to
+    configure your embosser profile. Each field is described in
+    {ref}`Edit Embosser Fields <edit-embosser-fields>` below.
+
+4.  Click OK to complete your embosser profile set up or click Cancel to
+    close the window without saving any changes.
+
+(edit-embosser-fields)=
 ##### Edit Embosser Fields
 
 **Name:** The name can be as long as you want to identify the embosser,
