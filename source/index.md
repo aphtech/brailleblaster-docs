@@ -2785,8 +2785,7 @@ that the name of the style is in line with the corresponding print to
 the right. The complete detailed list of styles are found in the
 {ref}`Appendix A: Formatting Styles <appendix-a-formatting-styles>`.  
 **Note**: An asterisk next to a style name in the Style view represents
-an image in that element. More details are in the Describing Images with the Image Describer
-section.
+an image in that element.
 
 **TOC Builder:** The tool used to build the Table of Contents (TOC).
 Complete instructions on using this feature are available in
