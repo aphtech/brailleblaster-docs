@@ -1936,7 +1936,7 @@ To edit a page number:
 The Page Number Dialog gives you several options to change both your
 print and braille pages.
 
-![page number dialog window; edit page number tab](pagenumberdialog.PNG "page number dialog window; edit page number tab")
+![page number dialog window; edit page number tab; print page indicator tab](pagenumberdialog.PNG "page number dialog window; edit page number tab; print page indicator tab")
 
 ##### Changing Print Page Indicators
 
