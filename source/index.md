@@ -499,12 +499,21 @@ Go to Settings \> Translation Settings
 
 ![Settings window; Translation Settings tab with UEB-UNCONTRACTED selected, showing the Contraction Relaxer group](translationsettings.PNG "Settings window; Translation Settings tab with UEB-UNCONTRACTED selected, showing the Contraction Relaxer group")
 
-The default translation setting for BrailleBlaster is UEB, but other
-translation options include: UEB Uncontracted, UEB with Nemeth
-(Contracted and Uncontracted), Spanish US (Uncontracted and
-Contracted), Cherokee Plus Nemeth, and EBAE (Contracted and
-Uncontracted). The EBAE options are older translations and are marked
-"(Legacy)" in the list.
+The default Braille Standard is UEB. The Braille Standard list has these
+choices:
+
+- CHEROKEE-PLUS-NEMETH
+- SPANISH-US-CONTRACTED
+- SPANISH-US
+- UEB-PLUS-NEMETH
+- UEB-UNCONTRACTED-PLUS-NEMETH
+- UEB-UNCONTRACTED
+- UEB
+- EBAE-UNCONTRACTED (Legacy)
+- EBAE (Legacy)
+
+The EBAE choices are older translations and are marked "(Legacy)" in
+the list.
 
 (contraction-relaxer)=
 ##### Allowing Some Contractions in Uncontracted UEB (Contraction Relaxer)
