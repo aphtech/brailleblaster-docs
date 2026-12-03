@@ -431,6 +431,24 @@ Go to Navigate \> End or use the keyboard shortcut (Ctrl + End). This
 places the cursor at the end of the file, after the last word on the
 last page.
 
+(navigating-through-text-elements)=
+##### Navigating Through Text Elements
+
+Each paragraph, heading, list item, or other block of text with its own
+style is an element. Moving from one element to the next is a quick way
+to review the formatting of your document, because the Style view shows
+the style of the element the cursor is in.
+
+- **Next element:** Go to Navigate \> Next Element or use the keyboard
+  shortcut (Ctrl + Down). The cursor moves to the beginning of the next
+  element.
+- **Previous element:** Go to Navigate \> Previous Element or use the
+  keyboard shortcut (Ctrl + Up). The cursor moves to the beginning of
+  the previous element.
+
+A table counts as one element: Next Element and Previous Element move
+past the whole table instead of stopping in each cell.
+
 ##### Navigating to a Particular Page
 
 Go to Page allows you to navigate to a specific page in your document.
@@ -2683,7 +2701,8 @@ adds UEB contractions to uncontracted UEB one unit at a time. See
 considered an element in BrailleBlaster. For example, every individual
 paragraph of Body Text or every individual line of a Poem is considered
 an element. You can navigate through each element, as described in
-Navigating Through Text Elements to review the formatting.
+{ref}`Navigating Through Text Elements <navigating-through-text-elements>`,
+to review the formatting.
 
 **Exit** (Alt + F4): Closes the BrailleBlaster application, including
 any open documents but giving an opportunity to save if changes have
