@@ -782,6 +782,7 @@ the Manage Embossers button, which opens the {ref}`Embosser Settings <setting-up
 The Table tool and Table Editor in BrailleBlaster can help you create
 and reformat braille tables.
 
+(inserting-creating-an-unformatted-table)=
 #### Inserting/Creating an Unformatted Table
 
 To create a table manually:
@@ -824,6 +825,13 @@ needs.
 
 - Math Translation is used when you need to create linear math. For
   this BrailleBlaster uses [ASCII Math](https://asciimath.org/).
+
+- Six Key Mode lets you type braille into the table entries with the
+  keyboard keys FDS and JKL. Turn it on or off with Translation \> Six
+  Key Mode or the keyboard shortcut (Alt + X). It is the same setting
+  as Tools \> Six Key Mode in the main window, so turning it on or off
+  in one place changes both. See
+  {ref}`Entering Braille Directly into a Document <entering-braille-directly-into-a-document>`.
 
 Note: The keyboard shortcuts for creating Emphasis and making
 Translation changes are the same in the Table Editor as they are in the
@@ -2204,6 +2212,7 @@ inaccurate and needs to be changed. BrailleBlaster has several tools for
 correcting braille text in your current document and applying it to
 future documents.
 
+(entering-braille-directly-into-a-document)=
 #### Entering Braille Directly into a Document
 
 Six Key Mode allows six key transcription within BrailleBlaster. When
@@ -2234,6 +2243,9 @@ To use Six Key Mode:
 3.  To exit out of Six Key Mode and return to regular keyboard entry, go
     back to Tools \> Six Key Mode or use the keyboard shortcut (Alt + X)
     again.
+
+Six Key Mode also works in the Table Editor. See
+{ref}`Inserting/Creating an Unformatted Table <inserting-creating-an-unformatted-table>`.
 
 #### Changing the Text Translation
 
