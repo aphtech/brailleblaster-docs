@@ -4,7 +4,7 @@ BrailleBlaster can be started from a terminal or command prompt. From
 the command line you can:
 
 - Open BrailleBlaster with a file already loaded.
-- Convert a document to BRF, PEF, or eBraille without using the menus.
+- Convert a document to BRF or PEF without using the menus.
 - Choose which braille translation (braille profile) to use for a
   conversion.
 - Display the BrailleBlaster version or a summary of the available
@@ -37,9 +37,8 @@ by typing `brailleblaster-cli`.
 
 ```text
 brailleblaster-cli [-h] [-v] [<input-file>]
-brailleblaster-cli export brf      [--braille-profile <profile>] <input-file> <output-file>
-brailleblaster-cli export pef      [--braille-profile <profile>] <input-file> <output-file>
-brailleblaster-cli export ebraille [--braille-profile <profile>] <input-file> <output-file>
+brailleblaster-cli export brf [--braille-profile <profile>] <input-file> <output-file>
+brailleblaster-cli export pef [--braille-profile <profile>] <input-file> <output-file>
 ```
 
 | Command or option             | What it does                                                            |
@@ -50,7 +49,6 @@ brailleblaster-cli export ebraille [--braille-profile <profile>] <input-file> <o
 | `-v`, `--version`             | Shows the BrailleBlaster version, then exits.                           |
 | `export brf`                  | Converts a document to a Braille Ready File (BRF).                      |
 | `export pef`                  | Converts a document to a Portable Embosser Format file (PEF).           |
-| `export ebraille`             | Converts a document to an eBraille file.                                |
 | `--braille-profile <profile>` | Sets the braille translation for an export. See Braille Profiles below. |
 
 Command names and option names must be typed in lowercase.
@@ -113,7 +111,7 @@ choose whether to continue without opening the file.
 
 The `export` command converts a document to braille and saves the
 result without opening any BrailleBlaster window or dialog. Type
-`export`, then the format (`brf`, `pef`, or `ebraille`), then the file
+`export`, then the format (`brf` or `pef`), then the file
 to convert, then the name of the file to create.
 
 ```text
@@ -177,22 +175,6 @@ Example:
 brailleblaster-cli export pef science.bbz science-unit-3.pef
 ```
 
-#### Exporting to eBraille
-
-```text
-brailleblaster-cli export ebraille <input-file> <output-file>
-```
-
-Creates an eBraille file, the same as File \> Export to eBraille. Use
-the `.ebrl` extension for the output file. The title of the eBraille
-file is the output file name without its extension.
-
-Example:
-
-```text
-brailleblaster-cli export ebraille novel.epub novel.ebrl
-```
-
 ### Braille Profiles
 
 By default, an export uses the braille translation saved in the
@@ -250,7 +232,6 @@ created. When it fails, a short message is printed:
 | `Unable to open file`                             | The input file could not be opened.                           |
 | `There was a problem converting your file to BRF` | The BRF could not be created.                                 |
 | `Unable to convert to PEF`                        | The PEF could not be created.                                 |
-| `Unable to convert file`                          | The eBraille file could not be created.                       |
 | `No Braille profile of '<name>' exists.`          | The name given to `--braille-profile` is not a known profile. |
 
 If the input file cannot be found or read, a message explaining the
@@ -302,12 +283,11 @@ wrong followed by the help for that command.
 brailleblaster-cli export brf report.docx report.brf
 ```
 
-#### Convert One File to All Three Formats
+#### Convert One File to Both Formats
 
 ```text
 brailleblaster-cli export brf lesson.bbz lesson.brf
 brailleblaster-cli export pef lesson.bbz lesson.pef
-brailleblaster-cli export ebraille lesson.bbz lesson.ebrl
 ```
 
 #### Make an Uncontracted and a Contracted Copy
@@ -334,15 +314,6 @@ for %f in (*.docx) do brailleblaster-cli export brf "%f" "%~nf.brf"
 ```
 
 In a `.bat` file, type `%%f` and `%%~nf` instead of `%f` and `%~nf`.
-
-#### Convert Every EPUB in a Folder to eBraille (macOS or Linux)
-
-```bash
-for f in *.epub; do
-    brailleblaster-cli export ebraille "$f" "${f%.epub}.ebrl" \
-        || echo "Failed: $f" >&2
-done
-```
 
 #### Convert Spanish Documents to Contracted Spanish BRF (macOS or Linux)
 
