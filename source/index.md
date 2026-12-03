@@ -3023,7 +3023,7 @@ word Glossary followed by the number for each level within the glossary.
 After the number there is a letter indicating the separate margins in
 each level. Typically, the publisher has identified the term and the
 definition within the file, allowing the term to be used as a Guide Word
-automatically. See Working with Alphabetic References for more information.
+automatically.
 
 ![glossary styles menu](styleglossarymenu.jpg "glossary styles menu")
 
@@ -3044,7 +3044,6 @@ Index styles are arranged in submenus based on the number of levels
 within the index, ranging from 1 to 5. Each style begins with the word
 Index followed by the number for each level within the index. After the
 number there is a letter indicating the separate margins in each level.
-See Working with Alphabetic References for more information.
 
 ![index styles menu](styleindexmenu.jpg "index styles menu")
 
