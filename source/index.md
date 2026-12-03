@@ -231,6 +231,33 @@ BrailleBlaster **except** in NIMAS XML, TXT, BRL, and ZIP file types.
 
 - NIMAS zipped files (\*.zip)
 
+(opening-word-files)=
+##### Opening Microsoft Word Files
+
+When you open a Microsoft Word file (DOCX), BrailleBlaster keeps as much
+of its layout as it can:
+
+- **Page breaks:** Manual page breaks, and paragraphs with "Page break
+  before" turned on, become braille page breaks, the same as using the
+  {ref}`Page Break <adding-braille-page-numbers>` tool.
+- **Unnumbered list styles:** Paragraphs in the Word styles List,
+  List 2 through List 9, List Continue, and List Paragraph (when Word
+  does not number them) become list items with 1-3 margins and no
+  bullet. Line breaks inside these paragraphs are kept.
+- **Bulleted and numbered lists:** Paragraphs that Word numbers or
+  bullets become list items with their bullets or numbers.
+- **Indent styles:** A Word paragraph style named after a braille
+  indent, such as "1-3" or "3-5", gets the
+  {ref}`numeric style <numeric-styles>` with the same name.
+- **Emphasis and capitals across paragraphs:** When bold, italic, or
+  other emphasis, or a passage in all capitals, continues from one
+  List Paragraph paragraph into the next, BrailleBlaster translates it
+  as one UEB passage instead of ending and starting the passage again
+  at each paragraph.
+
+Other paragraphs become Body Text (3-1 margins). Check the formatting
+after opening a Word file and apply styles where needed.
+
 ##### Using a NIMAS XML File
 
 Within a NIMAS XML file, some of the print may be automatically
@@ -1854,6 +1881,7 @@ To add a page change indicator:
     indicator to appear.
 2.  Select Insert \> Blank Print Page Indicator.
 
+(adding-braille-page-numbers)=
 ##### Adding Braille Page Numbers
 
 Braille page numbers are added automatically with BrailleBlaster. You
@@ -2771,6 +2799,7 @@ These styles include some of the simple styles common to transcription.
 | Displayed Blocked Text | Displayed blocked paragraph following blocked text (1-1) | 3-3 | Before & After |
 | Displayed Body Text | Displayed indented paragraph following body text (3-1) | 5-3 | Before & After |
 
+(numeric-styles)=
 ### Numeric Styles
 
 Numeric styles apply the margins selected based on the indentation of the
