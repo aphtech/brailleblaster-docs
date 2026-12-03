@@ -479,7 +479,7 @@ braille lines per page, if you need a running head, and so on.
 
 Go to Settings \> Translation Settings
 
-![Settings window; Translation Settings tab](translationsettings.PNG "Settings window; Translation Settings tab")
+![Settings window; Translation Settings tab with UEB-UNCONTRACTED selected, showing the Contraction Relaxer group](translationsettings.PNG "Settings window; Translation Settings tab with UEB-UNCONTRACTED selected, showing the Contraction Relaxer group")
 
 The default translation setting for BrailleBlaster is UEB, but other
 translation options include: UEB Uncontracted, UEB with Nemeth
