@@ -461,6 +461,57 @@ Contracted), Cherokee Plus Nemeth, and EBAE (Contracted and
 Uncontracted). The EBAE options are older translations and are marked
 "(Legacy)" in the list.
 
+(contraction-relaxer)=
+##### Allowing Some Contractions in Uncontracted UEB (Contraction Relaxer)
+
+The Contraction Relaxer lets you add UEB contractions to uncontracted
+(grade 1) UEB a few at a time. This is useful for readers who are
+learning contractions one unit at a time: the braille uses only the
+contractions they have learned so far.
+
+The Contraction Relaxer is in the Contraction Relaxer group on the
+Translation Settings tab. It only works when the Braille Standard is
+UEB Uncontracted or UEB Uncontracted with Nemeth. For other standards
+it is unavailable (dimmed).
+
+To allow some contractions:
+
+1.  Go to Settings \> Translation Settings.
+2.  In Braille Standard, select UEB Uncontracted or UEB Uncontracted
+    with Nemeth.
+3.  In the Relax Level list, select the last unit the reader has
+    learned. Each level includes the contractions of that unit and of
+    every unit above it in the list. The levels are:
+    - Fully Uncontracted (Grade 1 UEB), which adds no contractions
+    - Unit 2: Alphabetic Wordsigns
+    - Unit 3: Strong contractions and, for, of, the, with
+    - Unit 5: Shortform words ab, ac, af, ag, al, bl, ei, fr, ll
+    - Unit 6: Strong groupsigns, wordsigns, and shortform words ch, sh,
+      th, wh, ou, st
+    - Unit 7: Strong groupsigns and shortform words ar, ed, er, gh, ow,
+      ing
+    - Unit 9: Dot 5 initial-letter contractions
+    - Unit 11: Two-cell punctuation and shortform words
+    - Unit 12: Initial letter contractions for dots 4-5, 4-5-6
+    - Unit 14: Lower Wordsigns his, was, were, be, in, enough
+    - Unit 15: Lower Groupsigns be, con, dis, ea, bb, cc, ff, gg, in, en
+    - Unit 17: Final-letter groupsigns
+4.  To see which contractions the selected level allows, select View
+    Contractions. The Contraction List window opens. Close it to return
+    to the Settings window.
+5.  Select OK. The document is translated again with the contractions
+    you chose.
+
+To go back to fully uncontracted braille, select Fully Uncontracted
+(Grade 1 UEB) in the Relax Level list and select OK.
+
+**Note:** The relax level is a BrailleBlaster setting, not part of the
+document. BrailleBlaster stores the allowed contractions in the same
+local file as translation corrections saved with Save Translation
+Locally (see
+{ref}`Correcting the Braille Translation <correcting-the-braille-translation>`).
+Math contractions are not included.
+
 #### Setting Page Numbering
 
 Go to Settings \> Page Numbers
@@ -2184,6 +2235,7 @@ To change text translation:
 force the translation to appear a certain way, but BrailleBlaster does
 not allow it otherwise.
 
+(correcting-the-braille-translation)=
 #### Correcting the Braille Translation
 
 Correct Braille Translation allows you to submit translation corrections
@@ -2553,6 +2605,10 @@ to View \> Toggle Views \> Breadcrumbs.
 the print view where the file name appears (or New Document if you
 have not saved it with a new name yet) has the same result—closing only
 that document.
+
+**Contraction Relaxer:** A group on the Translation Settings tab that
+adds UEB contractions to uncontracted UEB one unit at a time. See
+{ref}`Allowing Some Contractions in Uncontracted UEB <contraction-relaxer>`.
 
 **Container:** BrailleBlaster automatically views some styles as being
 kept in a container, including List, Poetry, and Boxes. The word
