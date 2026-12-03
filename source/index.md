@@ -246,6 +246,40 @@ the {ref}`Operations Specific to NIMAS Files section <operations-specific-to-nim
 If your file contains MathML, it is converted to ASCII Math and
 translated into your chosen math braille code.
 
+(opening-older-files)=
+##### Opening Files from Earlier Versions of BrailleBlaster
+
+BrailleBlaster opens BBX and BBZ files made with BrailleBlaster 1.x and
+BrailleBlaster 2.0. Open them the same way as any other file. As the
+file opens, BrailleBlaster converts it to the current format and shows a
+File converted message that tells you which version of BrailleBlaster
+made the file.
+
+Most of the document is converted with its formatting, including
+headings and other styles, emphasis, lists, poems, tables, print page
+numbers, volumes, images, line numbers, boxes, and page breaks. A part
+that cannot be converted exactly is added as Body Text. Its text is kept,
+but its formatting is not. The File converted message tells you how many
+items were added as Body Text. In files from BrailleBlaster 2.0, these
+are added as Body Text:
+
+- table of contents entries
+- spatial math
+- styles and items the current version does not have
+- tables that cannot be read
+- math that cannot be converted
+
+BrailleBlaster translates the converted document again with your current
+settings. Braille that was stored in the old file is not kept.
+
+Review the formatting before you emboss a converted document. Look for
+text that was added as Body Text and apply the correct style to it.
+
+Your original file is not changed. The document's tab shows the name
+"*name* (converted).bbz". The first time you save the document,
+BrailleBlaster opens the Save As window with that name suggested, so you
+keep the original file unless you choose its name.
+
 #### Saving Files ![Save files icon](saveicon.PNG "Save files icon")
 
 There are several unique file types that BrailleBlaster uses when saving
@@ -256,11 +290,10 @@ file type. It is a zipped NIMAS file set. When the ZIP file is saved, it
 saves as a BBZ. This allows images to remain in the file.
 
 **BrailleBlaster XML File (BBX):** XML stands for eXtensible Markup
-Language. BBX was the previous file standard for BrailleBlaster. Now it
-saves everything as a BBZ, see below. However, if you have a BBX
-document, it should be able to be opened in BrailleBlaster. Note that
-support for this feature is limited and a very complex BBX file may not
-open.
+Language. BBX was the previous file standard for BrailleBlaster. Now
+BrailleBlaster saves everything as a BBZ, see above. You can still open
+BBX files, including files made with BrailleBlaster 1.x and 2.0. See
+{ref}`Opening Files from Earlier Versions of BrailleBlaster <opening-older-files>`.
 
 **Braille Ready File (BRF):** BrailleBlaster allows files to be saved as
 a BRF. You can also save your file in the Portable Embosser Format
