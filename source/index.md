@@ -498,14 +498,14 @@ contractions they have learned so far.
 
 The Contraction Relaxer is in the Contraction Relaxer group on the
 Translation Settings tab. It only works when the Braille Standard is
-UEB Uncontracted or UEB Uncontracted with Nemeth. For other standards
+UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH. For other standards
 it is unavailable (dimmed).
 
 To allow some contractions:
 
 1.  Go to Settings \> Translation Settings.
-2.  In Braille Standard, select UEB Uncontracted or UEB Uncontracted
-    with Nemeth.
+2.  In Braille Standard, select UEB-UNCONTRACTED or
+    UEB-UNCONTRACTED-PLUS-NEMETH.
 3.  In the Relax Level list, select the last unit the reader has
     learned. Each level includes the contractions of that unit and of
     every unit above it in the list. The levels are:
