@@ -1703,6 +1703,42 @@ To adjust the number of styles:
 2.  Select the number of levels that you wish to view in the drop-down
     menus in the Styles toolbar.
 
+(configuring-style-loadouts)=
+##### Configuring Style Loadouts
+
+A loadout lets you apply the styles of one style category with the
+keyboard. Once a loadout is set, Alt + 1 through Alt + 8 apply the
+first eight styles of that category, in the order they appear in its
+Styles menu. For example, with the List loadout set for lists with 2
+levels, Alt + 1 applies List 2a and Alt + 2 applies List 2b.
+
+To set a loadout:
+
+1.  Go to Styles \> Configure \> Loadouts and select a category, or use
+    its keyboard shortcut:
+    - Basic (Ctrl + Shift + B)
+    - Captions (Ctrl + Shift + C)
+    - Heading (Ctrl + Shift + H)
+    - List (Ctrl + Shift + L)
+    - Poetry (Ctrl + Shift + P)
+    - Plays (Ctrl + Shift + A)
+    - Glossary (Ctrl + Shift + G)
+    - Exercise (Ctrl + Shift + E)
+    - Index (Ctrl + Shift + I)
+    - Numeric (Ctrl + Shift + U)
+    - Notes (Ctrl + Shift + N)
+    - Miscellaneous (Ctrl + Shift + 0)
+2.  If the category has styles for different numbers of levels, such as
+    List or Poetry, the Style Loadouts window opens and asks "How many
+    levels of nesting?" Select the number of levels (or press its
+    number key) and select OK.
+3.  Place the cursor in the text and press Alt plus the number of the
+    style you want to apply.
+
+The loadout stays set until you choose another one, and BrailleBlaster
+remembers it the next time you start the program. The name of the
+current loadout is shown in the lower right corner of the main window.
+
 #### Using Style Options
 
 Sometimes it is necessary for a braille document to have additional
@@ -2713,7 +2749,8 @@ There are not enough shortcut key combinations available for every style
 in BrailleBlaster. As an alternative, you can configure the loadout to a
 particular style type and designate the style levels (as appropriate) to
 quickly change the formatting of your text, using shortcut keys rather
-than clicking with the mouse. See Configuring Style Loadouts for more information.
+than clicking with the mouse. See
+{ref}`Configuring Style Loadouts <configuring-style-loadouts>` for more information.
 
 **Set Cell Position:** Sets the indentation position of the text at your
 chosen cursor position. A dialog box opens in which you can type the
