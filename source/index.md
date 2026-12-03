@@ -931,7 +931,10 @@ the drop-down menu labeled Simple Table Options.
       or 1 cell between each column. The default is 2.
     - Guide dots: Controls whether guide dots appear after material in
       columns. Choose either Enabled or Disabled. The default is
-      enabled.
+      enabled. When enabled, guide dots are only added where at least
+      two fit, and they are left out after an entry that runs over
+      onto another line (except in the first column, where the dots
+      follow the last line of the entry).
     - Row headings: Controls whether information in column 2 and beyond
       appears on the same line as any runovers in column 1. When
       enabled, materials in column 2 and beyond begin on the same line
@@ -939,7 +942,11 @@ the drop-down menu labeled Simple Table Options.
       in column 2 and beyond begins on the same line on which the heading
       starts. The default is enabled.
     - Columns widths: Allows control over the cell width of individual
-      columns. Choose either default or custom. When custom is selected,
+      columns. Choose either default or custom. With default, each
+      column is as wide as its widest entry. If the columns do not fit
+      on the line at that width, BrailleBlaster makes them narrower so
+      the entries and headings fit on as few lines as possible, never
+      narrower than the longest word in the column. When custom is selected,
       a set of editable fields appears below the drop-down menu, showing
       each column in the table. (More about column widths following step
       2.)
