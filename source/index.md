@@ -1673,8 +1673,8 @@ To change an image placeholder:
     **Note:** If your cursor is already on an image placeholder when you
     open the Image Manager, the button is labeled Update from the start.
 
-3.  Change the number of lines, select Select Image to choose a
-    different image, or edit the alt text.
+3.  Change the number of lines, use the Select Image button to choose
+    a different image, or edit the alt text.
 
 4.  Select Update to save your changes, or select Cancel to close the
     window without changing the image placeholder.
