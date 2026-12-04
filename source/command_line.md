@@ -104,8 +104,13 @@ brailleblaster-cli ~/books/history.bbz
 Put quotation marks around a file name that contains spaces.
 
 If the file cannot be found, is a folder, or cannot be read,
-BrailleBlaster shows a message explaining the problem and lets you
-choose whether to continue without opening the file.
+BrailleBlaster shows an Unable to Open File window. The message starts
+with "Failed to open file" followed by the file name and the reason. The
+window has two buttons:
+
+- **Continue** starts BrailleBlaster with a blank new document.
+- **Exit** closes BrailleBlaster with exit code `1`. Closing the window
+  any other way, such as pressing Escape, also exits.
 
 ### Converting Files
 
@@ -274,6 +279,10 @@ wrong followed by the help for that command.
   normally.
 - **Existing output files are replaced.** Choose output file names
   carefully, especially in scripts.
+- **Java 25 or later is required.** If you run BrailleBlaster with a
+  Java installation of your own, it must be Java 25 or later. Earlier
+  versions of Java cannot start BrailleBlaster. To see which version
+  you have, type `java -version`.
 
 ### Examples
 

@@ -177,8 +177,15 @@ If another document is already open, it stays open in its own tab. See
 
 You can copy text from another document and paste it into
 BrailleBlaster, including special symbols not available on the keyboard.
-All of the text automatically formats into the Body Text style (3-1
-margins). Add additional formatting and print page numbers to your
+Text pasted from another program automatically formats into the Body
+Text style (3-1 margins), with each line as its own paragraph.
+
+Text copied from a BrailleBlaster document keeps its styles when you
+paste it into the same document or into another open BrailleBlaster
+document. The paragraph you paste into takes the style of the first
+paragraph you copied.
+
+Add additional formatting and print page numbers to your
 document using {ref}`Styles <formatting-styles>` the {ref}`Page <adding-print-page-numbers>` tool.
 
 ##### Creating an Original Document
@@ -273,6 +280,26 @@ the {ref}`Operations Specific to NIMAS Files section <operations-specific-to-nim
 If your file contains MathML, it is converted to ASCII Math and
 translated into your chosen math braille code.
 
+If an image in the file has alt text, BrailleBlaster puts the alt text
+in a new 7-5 paragraph right after the image, marked with Transcriber
+Note Symbols. If the image is inside a paragraph, the note goes after
+that paragraph. Review these notes and edit or delete them as needed.
+
+BrailleBlaster also recognizes some extra NIMAS markup that publishers
+and transcribers can add to a file:
+
+| Markup | Imported as |
+|----|----|
+| List item with class `bai-exercise` | Exercise Material style |
+| List item with class `bai-index` | Index style |
+| List item with class `bai-toc-entry` | TOC style |
+| List item with class `bai-toc-center` | TOC Centered Heading |
+| `bai-script` | Script emphasis |
+| `bai-trans1` to `bai-trans5` | Transcriber-Defined Typeforms 1 to 5 |
+| `bai-play` with level 0 or 1 | Prose Play 1-3 or Prose Play 5-3 |
+| `bai-verse` with level 0 or 1 | Verse Play 1-5 or Verse Play 3-5 |
+| `bai-stage` with level 0 or 1 | Stage Directions 7-7 or Stage Directions 9-7 |
+
 (opening-older-files)=
 ##### Opening Files from Earlier Versions of BrailleBlaster
 
@@ -352,10 +379,15 @@ To open another document while one is already open, use any of these:
 
 - **File \> New (Ctrl + N)** opens a new blank document.
 - **File \> Open (Ctrl + O)** opens a file you choose.
-- **File \> Recent Documents** opens a file you used recently.
+- **File \> Recent Document** opens a file you used recently.
 
 The document you open becomes the active document, and keyboard focus
 moves to its Print view. The documents that were already open stay open.
+
+If a file in the File \> Recent Document list has been moved, renamed,
+or deleted, BrailleBlaster cannot open it. A File unavailable window
+asks whether you want to remove the file from the recent documents
+list. Select Yes to remove it, or No to keep it in the list.
 
 **Note:** If the only open document is a blank new document that you
 have not changed, BrailleBlaster closes it when you open a file.
@@ -966,8 +998,10 @@ the drop-down menu labeled Simple Table Options.
       columns. Choose either Enabled or Disabled. The default is
       enabled. When enabled, guide dots are only added where at least
       two fit, and they are left out after an entry that runs over
-      onto another line (except in the first column, where the dots
-      follow the last line of the entry).
+      onto another line. The exception is the first column when Row
+      headings is enabled: there, the dots follow the last line of the
+      entry. An empty cell in the last column is filled with guide dots
+      across the width of the column.
     - Row headings: Controls whether information in column 2 and beyond
       appears on the same line as any runovers in column 1. When
       enabled, materials in column 2 and beyond begin on the same line
@@ -1319,6 +1353,14 @@ To make a linear equation:
     of math that was made with your current entry. Select Previous Math or
     Next Math to navigate through the math elements in your document.
 
+**Note:** BrailleBlaster handles spaces the same way as standard ASCII
+Math. Spaces you type between symbols only separate them and do not
+appear in the math, so `x + y` and `x+y` give the same result. To put a
+space in the math, type a backslash followed by a space (`\ `), for
+example `a\ b`. Earlier versions of BrailleBlaster handled spaces the
+opposite way, so check the spacing when you edit math made in an earlier
+version.
+
 **Note:** You can also make the ASCII Math Hub full screen by choosing
 Full Screen in the Settings drop-down menu.
 
@@ -1570,40 +1612,83 @@ options:
 
 ### Working with Tactile Graphics
 
+(creating-blank-space-for-a-tactile-graphic)=
 #### Creating Blank Space for a Tactile Graphic
 
-The Image Placeholder allows you to insert blank lines to leave the
-required amount of space for a graphic within the text.
+An image placeholder is a set of blank lines that leaves room for a
+tactile graphic within the text. Each image placeholder is linked to an
+image file and has alt text that describes the image. You create and
+edit image placeholders in the Image Manager.
 
-1.  Place your cursor where you want to insert the blank lines.
+To insert an image placeholder:
 
-**Note:** The blank lines are inserted into the document before the
-cursor.
+1.  Place your cursor where you want to insert the blank lines.  
+    **Note:** The blank lines are inserted into the document before the
+    cursor.
 
-2.  Go to Insert \> Image Placeholder. This action opens a window.
+2.  Go to Insert \> Image Manager. This action opens the Insert Image
+    Placeholder window.
 
-3.  In the window, a textbox is shown with the label: Number of lines
-    (\<25). Type the number of lines you need for the graphic, but it must
-    be a number less than 25.
+3.  In the textbox labeled Number of lines, type the number of blank
+    lines you need for the graphic. The label shows the largest number
+    you should use, for example Number of lines (\<25):. This number is
+    the number of braille lines on a page with your current page
+    settings, so it changes when you change the page size or margins.
+    Type a number smaller than it so the graphic fits on one page.
 
-4.  Once you have typed the number you need, select Submit to add in the
-    lines or Cancel to go back to the document without making any changes.
+4.  Select the Select Image button. In the window that opens, choose the
+    image file on your computer and select Open. Only files ending in
+    .jpg, .jpeg, .png, .pdf, or .svg are shown. The full path of the file
+    you chose appears in the window. Until you choose a file, it says No
+    image selected.
+
+5.  In the Alt Text textbox, type a description of the image.
+
+6.  Select Insert to add the image placeholder, or select Cancel to go
+    back to the document without making any changes.
+
+All three are required: the number of lines, an image, and alt text. If
+one is missing when you select Insert, BrailleBlaster shows this
+message: “Please provide a number of lines, an image path, and alt text
+to insert an image placeholder.”
 
 See also the sections on {ref}`Creating Facing Pages <creating-facing-pages>` and {ref}`Adding Blank Pages <adding-blank-pages>`, as these
 are important for adding tactile graphics to interpoint documents.
 
+(attaching-images-to-image-placeholders)=
 #### Attaching Images to Image Placeholders
 
-Blank lines can be associated with an image.
+The Insert Image Placeholder window also lists every image placeholder
+in the document by its file name. Use the list to find and change an
+image placeholder you have already inserted.
 
-Go to Insert \> Image Placeholder and insert the number of blank lines
-in the dialog box to account for the graphic.
+To change an image placeholder:
 
-Use the Insert Image Location button to choose a file from your computer
-to associate with that set of blank lines. When the association is made,
-the braille and graphics can be embossed together to a supported
-embosser. Currently, only ViewPlus graphics embossers are supported;
-however, more are planned for the future.
+1.  Go to Insert \> Image Manager.
+
+2.  In the list of images, double-click the image you want to change.
+    BrailleBlaster moves the cursor to that image placeholder and fills
+    in its number of lines, image path, and alt text. The Insert button
+    changes to Update.  
+    **Note:** If your cursor is already on an image placeholder when you
+    open the Image Manager, the button is labeled Update from the start.
+
+3.  Change the number of lines, use the Select Image button to choose
+    a different image, or edit the alt text.
+
+4.  Select Update to save your changes, or select Cancel to close the
+    window without changing the image placeholder.
+
+To view the image attached to an image placeholder, hold down Ctrl and
+click the image placeholder in the document (Ctrl + Click). The image
+opens in the program your computer uses for that type of file.
+
+When you save the braille as a PEF file (File \> Export \> Save
+BRF/PEF), the images attached to image placeholders are included in the PEF file, in the
+space the blank lines leave for them. The braille and graphics can also
+be embossed together to a supported embosser. Currently, only ViewPlus
+graphics embossers are supported; however, more are planned for the
+future.
 
 ## Other Editing Tools and Features
 
@@ -1637,7 +1722,9 @@ leading up to that specific piece of text.
 Within the default Settings, the Style View for BrailleBlaster is
 located at the left-most section of the document view. This view shows
 what style has been applied to the selection of text in the Print View.
-This is helpful for viewing types of formatting in the document. You can
+This is helpful for viewing types of formatting in the document. The
+Style View also shows the label Page Break on the last blank line before
+each page break added with Edit \> Page Break (Ctrl + Enter). You can
 change where this view is located on the screen, as well as turn it on
 and off. See {ref}`Toggle Views <toggle-views>` for details.
 
@@ -1981,7 +2068,8 @@ To add braille page numbers:
 
 The break is inserted after the cursor, forcing all text after the
 cursor to the next braille page. You can continue to use this feature to
-create more braille pages as needed.
+create more braille pages as needed. In the Style view, the label Page
+Break appears on the last blank line before each page break you add.
 
 #### Editing Page Numbers
 
@@ -2185,10 +2273,18 @@ Typeforms](https://www.brailleauthority.org/formats/formats2016.html).
 
 #### Adding Emphasis
 
-In BrailleBlaster, emphasis can only be applied to text that has already
-been created. Highlight a selection of text and add the desired emphasis
-using the appropriate keyboard shortcut or toolbar button, or go to the
-Emphasis menu.
+In BrailleBlaster, emphasis is applied to text that has already been
+created. To add emphasis, use the appropriate keyboard shortcut or
+toolbar button, or go to the Emphasis menu:
+
+- If text is selected, the emphasis is added to the selection.
+- If no text is selected, the emphasis is added to the word the cursor
+  is in. The cursor can be anywhere in the word or just after its last
+  letter. If that whole word already has the emphasis, the command
+  removes it instead. If the cursor is not in or next to a word, nothing
+  happens.
+
+To emphasize more than one word, highlight the text first.
 
 - Bold (Ctrl + B): Adds Bold to a symbol, word, or passage.
 - Italics (Ctrl + I): Adds Italics to a symbol, word, or passage.
@@ -2218,7 +2314,9 @@ Emphasis menu.
 #### Removing Emphasis
 
 Emphasis can be removed by highlighting the text that is emphasized and
-selecting the same emphasis option that is currently applied to it.
+selecting the same emphasis option that is currently applied to it. To
+remove emphasis from one word, place the cursor in the word and select
+the same emphasis option, without highlighting anything.
 BrailleBlaster also has tools to make the removal of emphasis easier
 from larger pieces of text with more than one applied emphasis style.
 
@@ -2744,6 +2842,118 @@ repeat the last search that found something, including its Match Case,
 Whole Word, and formatting choices. They only find text; they never
 replace it.
 
+(working-with-links-and-bookmarks)=
+### Working with Links and Bookmarks
+
+A link connects text in your document to a web address, an email
+address, a file, or a place in the same document. A bookmark marks a
+place in the document so that a link can point to it.
+
+(inserting-a-link)=
+#### Inserting a Link
+
+The Insert Link command only works when text is selected or the cursor
+is already in a link. If no text is selected and the cursor is not in a
+link, nothing happens.
+
+To link text to a web address, email address, or file:
+
+1.  Highlight the text you want to turn into a link. The text must be
+    in one paragraph and have the same emphasis throughout.
+
+2.  Go to Insert \> Insert Link OR use the keyboard shortcut (Ctrl + K).
+    You can also right-click and select Insert Link from the context
+    menu. This action opens the Insert Link window.
+
+3.  On the External Links tab, type the address in the textbox.
+
+4.  Press Enter or select the Insert Link button to add the link. Select
+    Cancel or press Escape to close the window without making any
+    changes.
+
+To link text to a bookmark in the same document:
+
+1.  Add a bookmark where you want the link to go. See
+    {ref}`Adding and Using Bookmarks <adding-and-using-bookmarks>`.
+
+2.  Highlight the text you want to turn into a link.
+
+3.  Go to Insert \> Insert Link OR use the keyboard shortcut (Ctrl + K).
+
+4.  Select the Internal Links tab. It lists every bookmark in the
+    document.
+
+5.  Select a bookmark from the list, then press Enter or select the Set
+    Internal Link button.
+
+In the Print view, links appear as blue underlined text. When the cursor
+is in a link, the status bar at the bottom of the window shows the
+address of the link.
+
+#### Editing, Removing, and Following Links
+
+To change or remove a link:
+
+1.  Place the cursor in the link.
+
+2.  Go to Insert \> Insert Link OR use the keyboard shortcut (Ctrl + K).
+    The Insert Link window opens on the tab for that kind of link. For
+    an external link, the textbox shows its current address.
+
+3.  To change the link, type a new address on the External Links tab
+    and select Insert Link, or choose a different bookmark on the
+    Internal Links tab and select Set Internal Link.
+
+4.  To remove the link, select Remove Link on the External Links tab or
+    Remove Internal Link on the Internal Links tab. The text stays in the
+    document; only the link is removed.
+
+To follow a link, hold down Ctrl and click the link (Ctrl + Click). An
+external link opens in your web browser or in the program your computer
+uses for that address. An internal link moves the cursor to its
+bookmark.
+
+(adding-and-using-bookmarks)=
+#### Adding and Using Bookmarks
+
+A bookmark is a name you give to a paragraph or other element in the
+document. Internal links point to bookmarks. To manage bookmarks, go to
+Navigate \> Bookmarks OR use the keyboard shortcut (Ctrl + Shift + K).
+You can also right-click and select Bookmarks from the context menu.
+
+The Bookmarks window has a textbox for a new bookmark name, a list of
+every bookmark in the document, and these buttons:
+
+- Add Bookmark at Cursor: Adds a bookmark with the name in the textbox
+  to the element the cursor is in.
+- Remove Selected Bookmark: Removes the bookmark selected in the list.
+- Go To Selected Bookmark: Moves the cursor to the bookmark selected in
+  the list.
+- Clear Selection: Clears the selection in the list.
+
+To add a bookmark:
+
+1.  Place the cursor in the paragraph you want to bookmark.
+
+2.  Go to Navigate \> Bookmarks OR use the keyboard shortcut (Ctrl +
+    Shift + K).
+
+3.  Type a name for the bookmark in the textbox. Each bookmark must have
+    a different name. If the textbox is empty or the name is already
+    used, no bookmark is added.
+
+4.  Press Enter or select Add Bookmark at Cursor.
+
+To go to a bookmark, open the Bookmarks window, then double-click the
+bookmark in the list, or select it and press Enter or select Go To
+Selected Bookmark.
+
+When the cursor is in an element that has a bookmark, the status bar
+shows Bookmark ID: followed by the bookmark name.
+
+**Note:** Removing a bookmark does not remove links that point to it.
+Those links no longer go anywhere until you change or remove them.
+
 (operations-specific-to-nimas-files)=
 ### Operations Specific to NIMAS Files
 
@@ -2817,6 +3027,13 @@ page numbers, selecting a section takes you to that page in the file.
 NIMAS files can be navigated using the Book Tree, which shows the
 Section tags and headings applied by the publisher.
 
+**Bookmarks** (Ctrl + Shift + K): Opens the Bookmarks window from
+Navigate \> Bookmarks, where you can add, remove, and go to bookmarks.
+A bookmark names a place in the document so that an internal link can
+point to it. See
+{ref}`Adding and Using Bookmarks <adding-and-using-bookmarks>` for more
+information.
+
 **Breadcrumb:** The breadcrumbs feature shows different levels of styles
 applied to a piece of text. They are visible in the bottom section of
 the toolbar and show any containers and section tags. Clicking on one of
@@ -2855,6 +3072,20 @@ to review the formatting.
 any open documents but giving an opportunity to save if changes have
 been made.
 
+**Image Placeholder:** A set of blank lines that leaves room for a
+tactile graphic. Each image placeholder has a number of lines, an image
+file, and alt text. Insert and edit image placeholders with Insert \>
+Image Manager. See
+{ref}`Creating Blank Space for a Tactile Graphic <creating-blank-space-for-a-tactile-graphic>`
+for more information.
+
+**Insert Link** (Ctrl + K): Opens the Insert Link window from Insert \>
+Insert Link, where you can link the selected text to a web address,
+email address, file, or bookmark, or change or remove the link the
+cursor is in. Nothing happens if no text is selected and the cursor is
+not in a link. See {ref}`Inserting a Link <inserting-a-link>` for more
+information.
+
 **Loadouts:** Loadouts allow you to create shortcut keys for styles.
 There are not enough shortcut key combinations available for every style
 in BrailleBlaster. As an alternative, you can configure the loadout to a
@@ -2869,24 +3100,6 @@ cell number where the text at the cursor should start. If you type in a
 number lower than the cell the text is currently on, it moves to the
 next line and begins in that cell. It does not work if the cursor is at
 the end of a line.
-
-**Spell Check** (F7): Reviews the print document for spelling errors.
-There are many options within Spell Check to make changes to the errors
-found:
-
-- Add to Dictionary: Adds the word to the dictionary so that it is no
-  longer considered a spelling error in the current document and future
-  documents.
-- Ignore Word: Ignores the misspelled word and any other time it appears
-  in the current document.
-- Replace: Replaces the selected instance of the word with a suggested
-  word from the list or with a word you type into the textbox.
-- Replace All: Replaces all instances of the word within the document
-  with a suggested word from the list or with a word you type into the
-  textbox.
-- Skip: Makes no change to the word and moves on to the next misspelled
-  word. BrailleBlaster continues to recognize the word as a spelling error,
-  should you use Spell Check again.
 
 **Styles:** Styles impact the margins of the braille and the use of
 blank lines in your document. BrailleBlaster uses many different
@@ -2922,7 +3135,9 @@ can use Help for include:
   <https://aphtech.github.io/brailleblaster-docs/>.
 - Check for Updates, for the most up-to-date version of the program.
 - Find which version of BrailleBlaster you are using, which is helpful
-  for reporting errors to APH staff.
+  for reporting errors to APH staff. Help \> About BrailleBlaster shows
+  the versions of BrailleBlaster, LibLouis, Pandoc, and Java, and the
+  name and version of your operating system.
 - Open the BrailleBlaster website to find additional information.
 - Report errors with View Log or Reset BB.
 
@@ -3289,7 +3504,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Shift + Enter | Insert Line Break |
 | Ctrl + Enter | Insert Page Break |
 | Ctrl + 5 | Convert text to Print Page Number |
-| F7 | Spell check |
+| Ctrl + K | Insert or edit a link |
 | Ctrl + Space | Insert non-breaking space (represented as a white rectangle with a black outline in the print view) |
 | Ctrl + R | Repeat last style applied |
 | Ctrl + T | Correct Braille translation |
@@ -3311,6 +3526,8 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Page Down | Next Page |
 | F6 | Go to the next open document |
 | Shift + F6 | Go to the previous open document |
+| Ctrl + Shift + K | Open Bookmarks |
+| Ctrl + Click | Open a link or image placeholder |
 | TYPEFORMS |  |
 | Ctrl + B | Bold |
 | Ctrl + I | Italic |
