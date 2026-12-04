@@ -3457,6 +3457,7 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Shift + Enter | Insert Line Break |
 | Ctrl + Enter | Insert Page Break |
 | Ctrl + 5 | Convert text to Print Page Number |
+| Ctrl + K | Insert or edit a link |
 | Ctrl + Space | Insert non-breaking space (represented as a white rectangle with a black outline in the print view) |
 | Ctrl + R | Repeat last style applied |
 | Ctrl + T | Correct Braille translation |
@@ -3478,6 +3479,8 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Page Down | Next Page |
 | F6 | Go to the next open document |
 | Shift + F6 | Go to the previous open document |
+| Ctrl + Shift + K | Open Bookmarks |
+| Ctrl + Click | Open a link or image placeholder |
 | TYPEFORMS |  |
 | Ctrl + B | Bold |
 | Ctrl + I | Italic |
