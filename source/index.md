@@ -280,6 +280,26 @@ the {ref}`Operations Specific to NIMAS Files section <operations-specific-to-nim
 If your file contains MathML, it is converted to ASCII Math and
 translated into your chosen math braille code.
 
+If an image in the file has alt text, BrailleBlaster puts the alt text
+in a new 7-5 paragraph right after the image, marked with Transcriber
+Note Symbols. If the image is inside a paragraph, the note goes after
+that paragraph. Review these notes and edit or delete them as needed.
+
+BrailleBlaster also recognizes some extra NIMAS markup that publishers
+and transcribers can add to a file:
+
+| Markup | Imported as |
+|----|----|
+| List item with class `bai-exercise` | Exercise Material style |
+| List item with class `bai-index` | Index style |
+| List item with class `bai-toc-entry` | TOC style |
+| List item with class `bai-toc-center` | TOC Centered Heading |
+| `bai-script` | Script emphasis |
+| `bai-trans1` to `bai-trans5` | Transcriber-Defined Typeforms 1 to 5 |
+| `bai-play` with level 0 or 1 | Prose Play 1-3 or Prose Play 5-3 |
+| `bai-verse` with level 0 or 1 | Verse Play 1-5 or Verse Play 3-5 |
+| `bai-stage` with level 0 or 1 | Stage Directions 7-7 or Stage Directions 9-7 |
+
 (opening-older-files)=
 ##### Opening Files from Earlier Versions of BrailleBlaster
 
