@@ -352,10 +352,15 @@ To open another document while one is already open, use any of these:
 
 - **File \> New (Ctrl + N)** opens a new blank document.
 - **File \> Open (Ctrl + O)** opens a file you choose.
-- **File \> Recent Documents** opens a file you used recently.
+- **File \> Recent Document** opens a file you used recently.
 
 The document you open becomes the active document, and keyboard focus
 moves to its Print view. The documents that were already open stay open.
+
+If a file in the File \> Recent Document list has been moved, renamed,
+or deleted, BrailleBlaster cannot open it. A File unavailable window
+asks whether you want to remove the file from the recent documents
+list. Select Yes to remove it, or No to keep it in the list.
 
 **Note:** If the only open document is a blank new document that you
 have not changed, BrailleBlaster closes it when you open a file.
