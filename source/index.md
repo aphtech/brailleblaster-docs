@@ -1351,6 +1351,14 @@ To make a linear equation:
     of math that was made with your current entry. Select Previous Math or
     Next Math to navigate through the math elements in your document.
 
+**Note:** BrailleBlaster handles spaces the same way as standard ASCII
+Math. Spaces you type between symbols only separate them and do not
+appear in the math, so `x + y` and `x+y` give the same result. To put a
+space in the math, type a backslash followed by a space (`\ `), for
+example `a\ b`. Earlier versions of BrailleBlaster handled spaces the
+opposite way, so check the spacing when you edit math made in an earlier
+version.
+
 **Note:** You can also make the ASCII Math Hub full screen by choosing
 Full Screen in the Settings drop-down menu.
 
