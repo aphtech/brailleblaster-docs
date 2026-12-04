@@ -2870,24 +2870,6 @@ number lower than the cell the text is currently on, it moves to the
 next line and begins in that cell. It does not work if the cursor is at
 the end of a line.
 
-**Spell Check** (F7): Reviews the print document for spelling errors.
-There are many options within Spell Check to make changes to the errors
-found:
-
-- Add to Dictionary: Adds the word to the dictionary so that it is no
-  longer considered a spelling error in the current document and future
-  documents.
-- Ignore Word: Ignores the misspelled word and any other time it appears
-  in the current document.
-- Replace: Replaces the selected instance of the word with a suggested
-  word from the list or with a word you type into the textbox.
-- Replace All: Replaces all instances of the word within the document
-  with a suggested word from the list or with a word you type into the
-  textbox.
-- Skip: Makes no change to the word and moves on to the next misspelled
-  word. BrailleBlaster continues to recognize the word as a spelling error,
-  should you use Spell Check again.
-
 **Styles:** Styles impact the margins of the braille and the use of
 blank lines in your document. BrailleBlaster uses many different
 “styles” to convey to the braille reader how the print is formatted. The
@@ -3289,7 +3271,6 @@ Within the Miscellaneous Styles are several options for Boxes.
 | Shift + Enter | Insert Line Break |
 | Ctrl + Enter | Insert Page Break |
 | Ctrl + 5 | Convert text to Print Page Number |
-| F7 | Spell check |
 | Ctrl + Space | Insert non-breaking space (represented as a white rectangle with a black outline in the print view) |
 | Ctrl + R | Repeat last style applied |
 | Ctrl + T | Correct Braille translation |
