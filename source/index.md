@@ -2228,10 +2228,18 @@ Typeforms](https://www.brailleauthority.org/formats/formats2016.html).
 
 #### Adding Emphasis
 
-In BrailleBlaster, emphasis can only be applied to text that has already
-been created. Highlight a selection of text and add the desired emphasis
-using the appropriate keyboard shortcut or toolbar button, or go to the
-Emphasis menu.
+In BrailleBlaster, emphasis is applied to text that has already been
+created. To add emphasis, use the appropriate keyboard shortcut or
+toolbar button, or go to the Emphasis menu:
+
+- If text is selected, the emphasis is added to the selection.
+- If no text is selected, the emphasis is added to the word the cursor
+  is in. The cursor can be anywhere in the word or just after its last
+  letter. If that whole word already has the emphasis, the command
+  removes it instead. If the cursor is not in or next to a word, nothing
+  happens.
+
+To emphasize more than one word, highlight the text first.
 
 - Bold (Ctrl + B): Adds Bold to a symbol, word, or passage.
 - Italics (Ctrl + I): Adds Italics to a symbol, word, or passage.
@@ -2261,7 +2269,9 @@ Emphasis menu.
 #### Removing Emphasis
 
 Emphasis can be removed by highlighting the text that is emphasized and
-selecting the same emphasis option that is currently applied to it.
+selecting the same emphasis option that is currently applied to it. To
+remove emphasis from one word, place the cursor in the word and select
+the same emphasis option, without highlighting anything.
 BrailleBlaster also has tools to make the removal of emphasis easier
 from larger pieces of text with more than one applied emphasis style.
 
