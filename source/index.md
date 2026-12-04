@@ -3133,7 +3133,9 @@ can use Help for include:
   <https://aphtech.github.io/brailleblaster-docs/>.
 - Check for Updates, for the most up-to-date version of the program.
 - Find which version of BrailleBlaster you are using, which is helpful
-  for reporting errors to APH staff.
+  for reporting errors to APH staff. Help \> About BrailleBlaster shows
+  the versions of BrailleBlaster, LibLouis, Pandoc, and Java, and the
+  name and version of your operating system.
 - Open the BrailleBlaster website to find additional information.
 - Report errors with View Log or Reset BB.
 
