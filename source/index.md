@@ -2797,6 +2797,118 @@ repeat the last search that found something, including its Match Case,
 Whole Word, and formatting choices. They only find text; they never
 replace it.
 
+(working-with-links-and-bookmarks)=
+### Working with Links and Bookmarks
+
+A link connects text in your document to a web address, an email
+address, a file, or a place in the same document. A bookmark marks a
+place in the document so that a link can point to it.
+
+(inserting-a-link)=
+#### Inserting a Link
+
+The Insert Link command only works when text is selected or the cursor
+is already in a link. If no text is selected and the cursor is not in a
+link, nothing happens.
+
+To link text to a web address, email address, or file:
+
+1.  Highlight the text you want to turn into a link. The text must be
+    in one paragraph and have the same emphasis throughout.
+
+2.  Go to Insert \> Insert Link OR use the keyboard shortcut (Ctrl + K).
+    You can also right-click and select Insert Link from the context
+    menu. This action opens the Insert Link window.
+
+3.  On the External Links tab, type the address in the textbox.
+
+4.  Press Enter or select the Insert Link button to add the link. Select
+    Cancel or press Escape to close the window without making any
+    changes.
+
+To link text to a bookmark in the same document:
+
+1.  Add a bookmark where you want the link to go. See
+    {ref}`Adding and Using Bookmarks <adding-and-using-bookmarks>`.
+
+2.  Highlight the text you want to turn into a link.
+
+3.  Go to Insert \> Insert Link OR use the keyboard shortcut (Ctrl + K).
+
+4.  Select the Internal Links tab. It lists every bookmark in the
+    document.
+
+5.  Select a bookmark from the list, then press Enter or select the Set
+    Internal Link button.
+
+In the Print view, links appear as blue underlined text. When the cursor
+is in a link, the status bar at the bottom of the window shows the
+address of the link.
+
+#### Editing, Removing, and Following Links
+
+To change or remove a link:
+
+1.  Place the cursor in the link.
+
+2.  Go to Insert \> Insert Link OR use the keyboard shortcut (Ctrl + K).
+    The Insert Link window opens on the tab for that kind of link. For
+    an external link, the textbox shows its current address.
+
+3.  To change the link, type a new address on the External Links tab
+    and select Insert Link, or choose a different bookmark on the
+    Internal Links tab and select Set Internal Link.
+
+4.  To remove the link, select Remove Link on the External Links tab or
+    Remove Internal Link on the Internal Links tab. The text stays in the
+    document; only the link is removed.
+
+To follow a link, hold down Ctrl and click the link (Ctrl + Click). An
+external link opens in your web browser or in the program your computer
+uses for that address. An internal link moves the cursor to its
+bookmark.
+
+(adding-and-using-bookmarks)=
+#### Adding and Using Bookmarks
+
+A bookmark is a name you give to a paragraph or other element in the
+document. Internal links point to bookmarks. To manage bookmarks, go to
+Navigate \> Bookmarks OR use the keyboard shortcut (Ctrl + Shift + K).
+You can also right-click and select Bookmarks from the context menu.
+
+The Bookmarks window has a textbox for a new bookmark name, a list of
+every bookmark in the document, and these buttons:
+
+- Add Bookmark at Cursor: Adds a bookmark with the name in the textbox
+  to the element the cursor is in.
+- Remove Selected Bookmark: Removes the bookmark selected in the list.
+- Go To Selected Bookmark: Moves the cursor to the bookmark selected in
+  the list.
+- Clear Selection: Clears the selection in the list.
+
+To add a bookmark:
+
+1.  Place the cursor in the paragraph you want to bookmark.
+
+2.  Go to Navigate \> Bookmarks OR use the keyboard shortcut (Ctrl +
+    Shift + K).
+
+3.  Type a name for the bookmark in the textbox. Each bookmark must have
+    a different name. If the textbox is empty or the name is already
+    used, no bookmark is added.
+
+4.  Press Enter or select Add Bookmark at Cursor.
+
+To go to a bookmark, open the Bookmarks window, then double-click the
+bookmark in the list, or select it and press Enter or select Go To
+Selected Bookmark.
+
+When the cursor is in an element that has a bookmark, the status bar
+shows Bookmark ID: followed by the bookmark name.
+
+**Note:** Removing a bookmark does not remove links that point to it.
+Those links no longer go anywhere until you change or remove them.
+
 (operations-specific-to-nimas-files)=
 ### Operations Specific to NIMAS Files
 
@@ -2870,6 +2982,13 @@ page numbers, selecting a section takes you to that page in the file.
 NIMAS files can be navigated using the Book Tree, which shows the
 Section tags and headings applied by the publisher.
 
+**Bookmarks** (Ctrl + Shift + K): Opens the Bookmarks window from
+Navigate \> Bookmarks, where you can add, remove, and go to bookmarks.
+A bookmark names a place in the document so that an internal link can
+point to it. See
+{ref}`Adding and Using Bookmarks <adding-and-using-bookmarks>` for more
+information.
+
 **Breadcrumb:** The breadcrumbs feature shows different levels of styles
 applied to a piece of text. They are visible in the bottom section of
 the toolbar and show any containers and section tags. Clicking on one of
@@ -2914,6 +3033,13 @@ file, and alt text. Insert and edit image placeholders with Insert \>
 Image Manager. See
 {ref}`Creating Blank Space for a Tactile Graphic <creating-blank-space-for-a-tactile-graphic>`
 for more information.
+
+**Insert Link** (Ctrl + K): Opens the Insert Link window from Insert \>
+Insert Link, where you can link the selected text to a web address,
+email address, file, or bookmark, or change or remove the link the
+cursor is in. Nothing happens if no text is selected and the cursor is
+not in a link. See {ref}`Inserting a Link <inserting-a-link>` for more
+information.
 
 **Loadouts:** Loadouts allow you to create shortcut keys for styles.
 There are not enough shortcut key combinations available for every style
