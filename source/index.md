@@ -1570,40 +1570,83 @@ options:
 
 ### Working with Tactile Graphics
 
+(creating-blank-space-for-a-tactile-graphic)=
 #### Creating Blank Space for a Tactile Graphic
 
-The Image Placeholder allows you to insert blank lines to leave the
-required amount of space for a graphic within the text.
+An image placeholder is a set of blank lines that leaves room for a
+tactile graphic within the text. Each image placeholder is linked to an
+image file and has alt text that describes the image. You create and
+edit image placeholders in the Image Manager.
 
-1.  Place your cursor where you want to insert the blank lines.
+To insert an image placeholder:
 
-**Note:** The blank lines are inserted into the document before the
-cursor.
+1.  Place your cursor where you want to insert the blank lines.  
+    **Note:** The blank lines are inserted into the document before the
+    cursor.
 
-2.  Go to Insert \> Image Placeholder. This action opens a window.
+2.  Go to Insert \> Image Manager. This action opens the Insert Image
+    Placeholder window.
 
-3.  In the window, a textbox is shown with the label: Number of lines
-    (\<25). Type the number of lines you need for the graphic, but it must
-    be a number less than 25.
+3.  In the textbox labeled Number of lines, type the number of blank
+    lines you need for the graphic. The label shows the largest number
+    you should use, for example Number of lines (\<25):. This number is
+    the number of braille lines on a page with your current page
+    settings, so it changes when you change the page size or margins.
+    Type a number smaller than it so the graphic fits on one page.
 
-4.  Once you have typed the number you need, select Submit to add in the
-    lines or Cancel to go back to the document without making any changes.
+4.  Select the Select Image button. In the window that opens, choose the
+    image file on your computer and select Open. Only files ending in
+    .jpg, .jpeg, .png, .pdf, or .svg are shown. The full path of the file
+    you chose appears in the window. Until you choose a file, it says No
+    image selected.
+
+5.  In the Alt Text textbox, type a description of the image.
+
+6.  Select Insert to add the image placeholder, or select Cancel to go
+    back to the document without making any changes.
+
+All three are required: the number of lines, an image, and alt text. If
+one is missing when you select Insert, BrailleBlaster shows this
+message: “Please provide a number of lines, an image path, and alt text
+to insert an image placeholder.”
 
 See also the sections on {ref}`Creating Facing Pages <creating-facing-pages>` and {ref}`Adding Blank Pages <adding-blank-pages>`, as these
 are important for adding tactile graphics to interpoint documents.
 
+(attaching-images-to-image-placeholders)=
 #### Attaching Images to Image Placeholders
 
-Blank lines can be associated with an image.
+The Insert Image Placeholder window also lists every image placeholder
+in the document by its file name. Use the list to find and change an
+image placeholder you have already inserted.
 
-Go to Insert \> Image Placeholder and insert the number of blank lines
-in the dialog box to account for the graphic.
+To change an image placeholder:
 
-Use the Insert Image Location button to choose a file from your computer
-to associate with that set of blank lines. When the association is made,
-the braille and graphics can be embossed together to a supported
-embosser. Currently, only ViewPlus graphics embossers are supported;
-however, more are planned for the future.
+1.  Go to Insert \> Image Manager.
+
+2.  In the list of images, double-click the image you want to change.
+    BrailleBlaster moves the cursor to that image placeholder and fills
+    in its number of lines, image path, and alt text. The Insert button
+    changes to Update.  
+    **Note:** If your cursor is already on an image placeholder when you
+    open the Image Manager, the button is labeled Update from the start.
+
+3.  Change the number of lines, select Select Image to choose a
+    different image, or edit the alt text.
+
+4.  Select Update to save your changes, or select Cancel to close the
+    window without changing the image placeholder.
+
+To view the image attached to an image placeholder, hold down Ctrl and
+click the image placeholder in the document (Ctrl + Click). The image
+opens in the program your computer uses for that type of file.
+
+When you save the braille as a PEF file (File \> Export \> Save
+BRF/PEF), the images attached to image placeholders are included in the PEF file, in the
+space the blank lines leave for them. The braille and graphics can also
+be embossed together to a supported embosser. Currently, only ViewPlus
+graphics embossers are supported; however, more are planned for the
+future.
 
 ## Other Editing Tools and Features
 
@@ -2854,6 +2897,13 @@ to review the formatting.
 **Exit** (Alt + F4): Closes the BrailleBlaster application, including
 any open documents but giving an opportunity to save if changes have
 been made.
+
+**Image Placeholder:** A set of blank lines that leaves room for a
+tactile graphic. Each image placeholder has a number of lines, an image
+file, and alt text. Insert and edit image placeholders with Insert \>
+Image Manager. See
+{ref}`Creating Blank Space for a Tactile Graphic <creating-blank-space-for-a-tactile-graphic>`
+for more information.
 
 **Loadouts:** Loadouts allow you to create shortcut keys for styles.
 There are not enough shortcut key combinations available for every style
