@@ -279,6 +279,10 @@ wrong followed by the help for that command.
   normally.
 - **Existing output files are replaced.** Choose output file names
   carefully, especially in scripts.
+- **Java 25 or later is required.** If you run BrailleBlaster with a
+  Java installation of your own, it must be Java 25 or later. Earlier
+  versions of Java cannot start BrailleBlaster. To see which version
+  you have, type `java -version`.
 
 ### Examples
 
