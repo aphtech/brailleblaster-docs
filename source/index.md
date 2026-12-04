@@ -998,8 +998,10 @@ the drop-down menu labeled Simple Table Options.
       columns. Choose either Enabled or Disabled. The default is
       enabled. When enabled, guide dots are only added where at least
       two fit, and they are left out after an entry that runs over
-      onto another line (except in the first column, where the dots
-      follow the last line of the entry).
+      onto another line. The exception is the first column when Row
+      headings is enabled: there, the dots follow the last line of the
+      entry. An empty cell in the last column is filled with guide dots
+      across the width of the column.
     - Row headings: Controls whether information in column 2 and beyond
       appears on the same line as any runovers in column 1. When
       enabled, materials in column 2 and beyond begin on the same line
