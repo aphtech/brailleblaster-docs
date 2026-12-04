@@ -1680,7 +1680,9 @@ leading up to that specific piece of text.
 Within the default Settings, the Style View for BrailleBlaster is
 located at the left-most section of the document view. This view shows
 what style has been applied to the selection of text in the Print View.
-This is helpful for viewing types of formatting in the document. You can
+This is helpful for viewing types of formatting in the document. The
+Style View also shows the label Page Break on the last blank line before
+each page break added with Edit \> Page Break (Ctrl + Enter). You can
 change where this view is located on the screen, as well as turn it on
 and off. See {ref}`Toggle Views <toggle-views>` for details.
 
@@ -2024,7 +2026,8 @@ To add braille page numbers:
 
 The break is inserted after the cursor, forcing all text after the
 cursor to the next braille page. You can continue to use this feature to
-create more braille pages as needed.
+create more braille pages as needed. In the Style view, the label Page
+Break appears on the last blank line before each page break you add.
 
 #### Editing Page Numbers
 
