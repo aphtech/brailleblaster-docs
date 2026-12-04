@@ -177,8 +177,15 @@ If another document is already open, it stays open in its own tab. See
 
 You can copy text from another document and paste it into
 BrailleBlaster, including special symbols not available on the keyboard.
-All of the text automatically formats into the Body Text style (3-1
-margins). Add additional formatting and print page numbers to your
+Text pasted from another program automatically formats into the Body
+Text style (3-1 margins), with each line as its own paragraph.
+
+Text copied from a BrailleBlaster document keeps its styles when you
+paste it into the same document or into another open BrailleBlaster
+document. The paragraph you paste into takes the style of the first
+paragraph you copied.
+
+Add additional formatting and print page numbers to your
 document using {ref}`Styles <formatting-styles>` the {ref}`Page <adding-print-page-numbers>` tool.
 
 ##### Creating an Original Document
